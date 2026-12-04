@@ -1,0 +1,32 @@
+schema_version: 1
+id: src-RCRPj2JmqCY
+video_id: RCRPj2JmqCY
+video_url: https://www.youtube.com/watch?v=RCRPj2JmqCY
+title: How to Optimise Google Ads Search Campaigns [Updated for 2026]
+title_provenance: Supplied by user in preceding conversation; not independently verified.
+collection_status: collected_only
+speakers:
+- name: Aaron Young
+  expertise_evidence: Self-identifies as Aaron Young from Define Digital Academy at the end of the supplied
+    transcript; independently unverified.
+channel: Define Digital Academy (transcript self-identification; official channel not independently verified)
+published_on: null
+captured_on: '2026-12-04'
+language: en
+transcript:
+  path: knowledge-base/sources/how-to-optimise-google-ads-search-campaigns-updated-for-2026/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 540
+  sha256: 10488a6b85d5156c56ce45aa63e641785a0cf7940097d80ae99deed320919df7
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - No separate chapter overview supplied.
+  - Referenced checklist, tools, linked videos, and visual account evidence were not supplied or retrieved.
+metadata_gaps:
+- Exact publication date, official channel, and transcript generation method unverified.
+- Updated for 2026 is supplied title wording, not a verified publication date or freshness assessment.
+independence_notes: Same self-identified speaker and organization as src-F4RMNthmyLk; these videos do
+  not represent independent expert agreement.
+revision_notes: []

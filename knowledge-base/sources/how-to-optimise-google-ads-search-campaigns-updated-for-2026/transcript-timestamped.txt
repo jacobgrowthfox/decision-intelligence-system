@@ -1,0 +1,540 @@
+[00:00:00] If you need better results with your
+[00:00:02] Google Ads search campaigns, in this
+[00:00:04] video I'm going to walk you through the
+[00:00:05] exact optimization process that we use
+[00:00:09] to drastically increase the performance
+[00:00:12] of Google search campaigns for our
+[00:00:14] community members and also for our
+[00:00:16] clients as and businesses like yours.
+[00:00:20] Now, when it comes to optimizing your
+[00:00:21] Google search campaigns, it's important
+[00:00:23] to note that there's four key levers
+[00:00:26] that you can do or four key focus areas
+[00:00:29] that you can use in order to increase of
+[00:00:32] your Google Ads search campaigns. And I
+[00:00:34] call this my STAB framework for
+[00:00:37] optimizing Google Ads. And what the STAB
+[00:00:39] framework is is if you take all of the
+[00:00:42] hundreds of different optimization
+[00:00:43] actions that you can complete inside of
+[00:00:45] a Google Ads search campaign, it's
+[00:00:47] important to note that they are all
+[00:00:49] broken down into four core categories.
+[00:00:51] And let me grab my iPad so I can show
+[00:00:53] you what these are. So, when we look at
+[00:00:55] it here, as I said, we call this our
+[00:00:56] STAB method for optimizing. And the
+[00:00:58] first thing is our spending and
+[00:01:00] segmentation. And what you're looking at
+[00:01:02] doing here is people like to
+[00:01:04] overcomplicate Google Ads, but let's be
+[00:01:07] honest, the easiest way to see success
+[00:01:09] with Google Ads is find what's working
+[00:01:11] and then spend more money in those
+[00:01:12] areas, find where you're wasting money
+[00:01:15] and stop spending money in those areas.
+[00:01:16] Now, the way that you could do that is
+[00:01:18] if you find a winning campaign, purely
+[00:01:20] just increase the budget. But then if
+[00:01:22] you find inside of that campaign you've
+[00:01:23] got three or four ad groups and one of
+[00:01:25] those ad groups is just not working, you
+[00:01:28] know, you're spending a lot of money
+[00:01:29] with no conversions, you can just turn
+[00:01:30] off that spending and that's what we
+[00:01:31] call in our spending and segmentation.
+[00:01:34] And that's where we're really looking to
+[00:01:35] find the winners and find the losers.
+[00:01:38] Spend more money on the winners and then
+[00:01:39] also stop spending money on the losers.
+[00:01:42] Sometimes when we get more advanced, we
+[00:01:43] might want to break out new campaigns,
+[00:01:45] but that's purely what we're doing with
+[00:01:47] the spending and segmentation. The next
+[00:01:49] part is our targeting, and that's red on
+[00:01:51] red, so I know that's a little bit hard
+[00:01:52] to see, but you can see the red section
+[00:01:54] there. And this is all about things like
+[00:01:57] what keywords or what user search terms
+[00:01:59] are triggering our ads. Also as well
+[00:02:01] remember it's not just about the
+[00:02:03] keywords, you can also adjust the
+[00:02:05] targeting by your different locations,
+[00:02:07] also by your different audiences, and
+[00:02:10] also by your different devices. Now it
+[00:02:11] is important to note that especially
+[00:02:13] with targeting, when you do move into
+[00:02:15] the world of smart bidding, so if you're
+[00:02:17] using maximize conversions or maximize
+[00:02:19] conversion value, they will override
+[00:02:22] some of these settings, not the keyword
+[00:02:24] targeting
+[00:02:25] any existing bid adjustments you had.
+[00:02:27] So, it's just important to note that
+[00:02:29] yes, while you can go through in the
+[00:02:31] early days and add in different bid
+[00:02:32] adjustments, that when you move over to
+[00:02:34] smart bidding smart bidding is going to
+[00:02:36] take over any of those bid adjustments
+[00:02:38] you had. So that's why the main movement
+[00:02:40] we're going to be focusing on is your
+[00:02:41] keyword targeting. Then the next part is
+[00:02:43] your ads and landing pages, and what you
+[00:02:46] really want to be looking at in through
+[00:02:48] here is with your ads we're going to be
+[00:02:50] focusing on your click-through ratio,
+[00:02:52] how many times people see an ad versus
+[00:02:53] how many times they click on it. But
+[00:02:55] with your landing pages and with Google
+[00:02:57] Ads success in general, remember it's
+[00:02:59] not just about them clicking on your ad,
+[00:03:01] that for success with Google Ads they
+[00:03:03] also need to be moving over to a high
+[00:03:05] converting landing page. So, if you are
+[00:03:08] not seeing results with Google Ads,
+[00:03:10] don't just blame Google, remember it
+[00:03:12] could be your landing page. And then
+[00:03:14] finally is your smart bidding, which are
+[00:03:16] those bidding strategies that you can
+[00:03:17] use inside of your Google Ads campaign.
+[00:03:19] So, in this video I'm going to take you
+[00:03:21] through these four areas. Now, now what
+[00:03:23] you're seeing here is my optimization
+[00:03:24] checklist. And that has actually been
+[00:03:27] downloaded well over 120,000 times by
+[00:03:30] different businesses and a lot of
+[00:03:31] agencies who are using that as a guide
+[00:03:34] way for how they can optimize their
+[00:03:36] Google Ads campaigns, and it's
+[00:03:37] completely free. And if you would like
+[00:03:39] access to that checklist, just follow
+[00:03:41] that link in the description below. Also
+[00:03:43] will add as well when you're in the
+[00:03:44] description you will also see a form
+[00:03:47] where you can get extra help from Define
+[00:03:49] Digital Academy. And just in case we
+[00:03:50] haven't met yet, my name is Aaron and
+[00:03:52] I'm the founder of Define Digital
+[00:03:53] Academy. And we started DDA for one
+[00:03:57] reason, which which was to help business
+[00:03:59] owners like you and brand owners like
+[00:04:01] you get better results with their Google
+[00:04:03] Ads campaigns. And regardless of whether
+[00:04:05] you're just starting or whether you're
+[00:04:06] spending well over $100,000 a month
+[00:04:08] inside of Google Ads, we've got
+[00:04:10] different options and programs that can
+[00:04:11] help you in your and your in-house teams
+[00:04:13] to see better results with Google Ads.
+[00:04:15] And if that's you, just fill out that
+[00:04:17] how can we help you form and one of my
+[00:04:19] team members will be in contact with you
+[00:04:20] as soon as possible. All right. So, with
+[00:04:22] all of that said now, let's jump into a
+[00:04:24] screen share because I do want to make
+[00:04:25] this super super practical and I'm going
+[00:04:27] to show you how we walk through that
+[00:04:28] STAB framework, spending and
+[00:04:31] segmentation, targeting, ads and landing
+[00:04:33] pages, and also bidding so you can get
+[00:04:35] better results with your Google Ads
+[00:04:36] campaigns. Let's go.
+[00:04:38] All righty. So, we are now inside of my
+[00:04:41] of a Google search campaign and let's
+[00:04:42] start with that first option, which was
+[00:04:44] the S, the spending and segmentation.
+[00:04:46] Let me firstly focus on spending and
+[00:04:49] what you can see from here, this is the
+[00:04:50] easiest way to optimize a Google Ads
+[00:04:53] campaign or see better results. And
+[00:04:54] that's simply when you got a campaign
+[00:04:56] that's working, just increase the
+[00:04:58] budget. And you can see from here, with
+[00:04:59] this individual search campaign, we've
+[00:05:01] been able to increase their spend from
+[00:05:04] $300 a month all the way up to where
+[00:05:07] they're sitting at four or four and a
+[00:05:08] half and you can see the conversions uh
+[00:05:11] have gone at the same pace. Now,
+[00:05:12] obviously there were other optimizations
+[00:05:14] that we completed, which we're going to
+[00:05:15] go through now, but that's just a pure
+[00:05:17] example of the you know, sometimes we
+[00:05:20] want to overcomplicate it. If you're
+[00:05:21] happy with the results you're getting,
+[00:05:22] just increase that budget. Now, there
+[00:05:24] are some important guidelines.
+[00:05:26] When it comes to increasing your budget
+[00:05:28] inside of Google Ads, you do want to
+[00:05:30] follow what I call the 20% rule. And
+[00:05:32] that is where you increase your budget
+[00:05:34] by an increment of 20% every 5 to 7
+[00:05:37] days. So, if for example, on $100,
+[00:05:40] increase to 120, wait 5 to 7 days,
+[00:05:43] increase it again by another 20%. The
+[00:05:46] only thing I would add is if you're
+[00:05:47] coming off a really, really low base, so
+[00:05:49] like $5 or $10, I'm happy for you to go
+[00:05:51] up in increments of five or $10, even if
+[00:05:53] it's over that 20% rule. But, one other
+[00:05:55] thing you do want to look at, and this
+[00:05:56] is what I call the you just want to
+[00:05:58] review the search impression share. Now,
+[00:06:00] what your search impression share metric
+[00:06:02] is is your search impression share is
+[00:06:05] it's a score out of 100, and it's given
+[00:06:07] in percentage format. And if you see a
+[00:06:09] search impression share of, say for
+[00:06:10] example here, 37%, that means that out
+[00:06:13] of every 100 searches your ads are
+[00:06:15] currently appearing on 37 of them. But,
+[00:06:17] what I want to show you in through here
+[00:06:19] is you can see with this business as we
+[00:06:21] started increasing their budget, it was
+[00:06:22] quite easy cuz they had a very low
+[00:06:25] search impression share. But, as you can
+[00:06:27] start to see that as we started to
+[00:06:29] increase that search impression share,
+[00:06:32] the CPC started to increase. And really,
+[00:06:34] once it started getting above that
+[00:06:35] 45-50%, it really started skyrocketing.
+[00:06:38] So, there is a limit to how much you can
+[00:06:40] increase your your budgets. Generally,
+[00:06:42] if your search impression share is under
+[00:06:44] 40%, you can increase your budget by
+[00:06:46] 20%, and you're going to see pretty much
+[00:06:48] the same conversion metrics, which is
+[00:06:50] what you saw in this period through
+[00:06:52] here.
+[00:06:53] So, when it comes to that next part
+[00:06:55] where you just can't simply increase
+[00:06:58] your budget, you can do the second part
+[00:07:00] of that S or the the stab method, which
+[00:07:02] is adding in some segmentation. Now,
+[00:07:05] what you're doing with segmentation is
+[00:07:07] you're essentially breaking out a new
+[00:07:09] campaign. And the reason why you're
+[00:07:11] doing this is you need to remember
+[00:07:12] inside of Google Ads your budget is set
+[00:07:15] at the campaign level. So, and there's
+[00:07:17] two core ways that you could do this.
+[00:07:18] One, you can break it out by different
+[00:07:20] product categories, or you can break it
+[00:07:22] out by location. So, let me show you
+[00:07:24] both examples. This is This is an
+[00:07:26] e-commerce brand, and they've got four
+[00:07:29] core product categories. So, what we've
+[00:07:31] done through here is we did two things.
+[00:07:32] One, this is one product category, and
+[00:07:34] we've broken out a secondary campaign,
+[00:07:37] which is targeting five particular
+[00:07:39] states in the in the US. And what that's
+[00:07:41] allowed us to do is as you can see from
+[00:07:43] here, it's allowed us to continue
+[00:07:45] increasing this spend while also
+[00:07:47] maintaining their conversions. But what
+[00:07:50] they've also done from here as well is
+[00:07:52] that we also broke out three other
+[00:07:55] campaigns, which are these ones in here.
+[00:07:57] And what they are are they are for
+[00:07:59] different product categories. So, the
+[00:08:01] way that you're thinking about it there
+[00:08:03] is that you can have different campaigns
+[00:08:04] for different product categories. A
+[00:08:05] perfect example would be is let's just
+[00:08:07] say you've got one search campaign that
+[00:08:10] has four different product categories,
+[00:08:11] and you see that within that and they're
+[00:08:13] all based by different ad groups, and
+[00:08:15] you can see that of those four ad
+[00:08:17] groups, two of them they're getting some
+[00:08:19] conversions, but Google isn't spending
+[00:08:21] much money there. Is what you can do is
+[00:08:22] that's when you then break out that
+[00:08:24] segmentation campaign. And what that
+[00:08:26] allows you to do is force Google to
+[00:08:28] spend money where you know it's
+[00:08:29] converting, just Google isn't spending
+[00:08:31] there. And that's another way that you
+[00:08:32] can increase the performance of your
+[00:08:34] Google Ads campaign. So, that's the S.
+[00:08:36] The next way to optimize your Google Ads
+[00:08:38] search campaigns is by targeting. Now,
+[00:08:40] as I said, you can go through and also
+[00:08:42] do this by locations and bid adjustments
+[00:08:44] and audiences, but because now for
+[00:08:47] success with Google Ads you're very much
+[00:08:48] leaning into smart bidding strategies,
+[00:08:50] and smart bidding strategies will
+[00:08:52] override a lot of those bid adjustments.
+[00:08:54] So, what you really want to be looking
+[00:08:56] at is by cleaning up the search terms
+[00:08:59] which your keywords are triggering for.
+[00:09:01] And the way that you do that is that if
+[00:09:03] you go into one of your individual
+[00:09:04] campaigns, go into insights and reports,
+[00:09:07] and then go into your search terms. I
+[00:09:08] generally like to do this once every 7
+[00:09:12] days. Now, if you've got a a new
+[00:09:14] campaign, you may want to do this twice
+[00:09:15] a week. But the reason for why I don't
+[00:09:17] want to do it every single day is
+[00:09:19] because what you can do is that you can
+[00:09:21] also use what we call the change
+[00:09:23] history. So, if you go too far with
+[00:09:25] these optimizations, what you can do is
+[00:09:27] you can pull up the change history. And
+[00:09:29] sorry, because we've got the last 30
+[00:09:31] days, we're not seeing it there. But
+[00:09:32] what you can actually do is you can
+[00:09:34] start to see what is happening in there,
+[00:09:36] and if you need to undo any of these
+[00:09:38] changes, you can go through and undo
+[00:09:40] them. So, what we generally do, get the
+[00:09:43] last 7 days. Now, I've had to pause a
+[00:09:45] lot of these just for um privacy
+[00:09:47] concerns, but what you're essentially
+[00:09:49] doing is you're getting the search
+[00:09:50] terms, and what you want to do is you
+[00:09:53] want to add any as negative keywords
+[00:09:55] which are irrelevant. Now, I'm going to
+[00:09:58] do this with a individual ad group. I do
+[00:10:00] like to do it at the ad group level, and
+[00:10:03] what you really want to be looking at is
+[00:10:05] you want to be looking at it. So, let's
+[00:10:06] just say for example, this is a keyword
+[00:10:08] that we want to add as a negative
+[00:10:10] keyword. We would select it and then add
+[00:10:12] it as a negative keyword. So, that's
+[00:10:13] [snorts] the easiest way of going about
+[00:10:15] it and going through and refining your
+[00:10:17] negative keywords. You can also add that
+[00:10:20] at the campaign level, or if you wanted
+[00:10:21] to, you can also add that as a negative
+[00:10:23] keyword list. The benefit of a negative
+[00:10:25] keyword list is that you can just
+[00:10:27] continue to grow that list, and then if
+[00:10:29] you break out another campaign, so let's
+[00:10:31] just say for example, you want to use
+[00:10:32] that location segmentation, you can just
+[00:10:34] assign that list to multiple different
+[00:10:36] campaigns. So, that's the best way of
+[00:10:38] going through and doing your doing your
+[00:10:40] targeting. Now, that optimization
+[00:10:42] checklist which I got showed you before,
+[00:10:44] which is this one over here, it does
+[00:10:45] have a lot of different other things
+[00:10:46] that you can do, which has got
+[00:10:48] everything in there for you here,
+[00:10:49] especially if you go into the search
+[00:10:50] campaign.
+[00:10:52] Now, let me take you through the big one
+[00:10:53] which which is your ads. Now, when it
+[00:10:55] comes to your landing pages as well,
+[00:10:57] it's important to remember that what's
+[00:10:59] happening outside of Google Ads is just
+[00:11:01] as important what's is what's happening
+[00:11:03] inside of Google Ads.
+[00:11:05] With your landing page Now, if you are
+[00:11:07] if you do have a Google Ads campaign
+[00:11:09] which is not converting, I am going to
+[00:11:11] show you another video that you can go
+[00:11:13] through and watch at the end of this
+[00:11:14] video because that goes more into how to
+[00:11:16] review your your landing pages. But,
+[00:11:19] what you want to be doing with your ads
+[00:11:20] is that you want to be going through and
+[00:11:23] running proper split testing. So, what
+[00:11:25] you can see from here, this is in one ad
+[00:11:27] group, and what we do, as you can see,
+[00:11:29] we've got just over the last couple of
+[00:11:31] months, we've been going through and
+[00:11:33] we've paused this ad. Now, the reason
+[00:11:35] why we paused this ad is if you look at
+[00:11:36] the core metrics,
+[00:11:38] especially the cost per conversion,
+[00:11:39] these other two ads had a cost per
+[00:11:41] conversion of $50, this one was 47, this
+[00:11:44] one was $200. The And also as well, you
+[00:11:47] can see the click-through ratio was a
+[00:11:49] little bit lower. Now, when it comes to
+[00:11:51] testing your ads, the framework that we
+[00:11:53] use is that we like to have two ads
+[00:11:56] running in an ad group at the same time.
+[00:11:58] And the core differences is that you
+[00:12:00] only want one difference between these
+[00:12:03] two ads. So, let me just go through to
+[00:12:05] the last 30 days. Now, the reason for
+[00:12:08] why we don't test um more than three
+[00:12:10] ads, so we've only got two ads running
+[00:12:12] at the same time, is that we've found
+[00:12:13] that if you're inside of a search
+[00:12:15] campaign, as soon as you start running
+[00:12:17] three or four ads, Google very much just
+[00:12:20] puts the spending to the top two ads.
+[00:12:21] So, that's why we run two at a time.
+[00:12:23] But, you do need to make sure that with
+[00:12:25] this testing is that you've only got one
+[00:12:27] core difference. And the reason for that
+[00:12:29] is because, especially the way ads are
+[00:12:31] structured now with 15 different
+[00:12:33] headlines and four different
+[00:12:34] descriptions, you really want to do some
+[00:12:35] hard testing to know what's happening.
+[00:12:37] The way that we frame this is that we
+[00:12:39] would generally start with these ads,
+[00:12:42] and you can see from here,
+[00:12:43] these ads are actually exactly the same.
+[00:12:45] The only difference is is that one of
+[00:12:48] these ads has a a keyword uh one of
+[00:12:51] these ads has one of the headlines
+[00:12:52] pinned into position one. So, that's
+[00:12:53] generally what we go through is we'll
+[00:12:56] start by pinning one of the headlines,
+[00:12:57] seeing if we're getting a better result.
+[00:12:59] Uh and then we can start going through
+[00:13:01] and pinning uh call to actions in
+[00:13:03] position two to see what's again what
+[00:13:05] gets the best result. Most important
+[00:13:06] thing is is that you're only testing one
+[00:13:08] thing at a time. Otherwise, you don't
+[00:13:10] know what the driver is. The other thing
+[00:13:12] that I would add in there as well is
+[00:13:13] that people I want to know, you know,
+[00:13:14] how much data do you want to be getting
+[00:13:16] before you make that change? You can see
+[00:13:17] here we've got a current test running.
+[00:13:19] As a general rule, the test needs to run
+[00:13:21] for at least 4 weeks, but in most cases
+[00:13:24] we're finding it needs to run for about
+[00:13:25] 8 to 10 weeks.
+[00:13:27] And you we would like to see at least
+[00:13:29] 1,000 impressions on the ad before we
+[00:13:31] make a decision.
+[00:13:32] >> [snorts]
+[00:13:32] >> And what the two metrics we're really
+[00:13:34] looking at is our click-through ratio
+[00:13:36] and our conversion metrics. So,
+[00:13:38] ultimately for me inside of a business,
+[00:13:40] if we're able to pick a winner now,
+[00:13:42] um even though this ad has a lower
+[00:13:44] click-through ratio, remembering we're
+[00:13:46] not in the business of getting clicks,
+[00:13:47] we're in the business of getting
+[00:13:48] conversions. And you can see this ad is
+[00:13:50] already performing to be the better ad
+[00:13:52] because it's got a conversion rate which
+[00:13:54] is 5% higher, and that cost per
+[00:13:56] conversion metric is at $34. Let's just
+[00:13:59] go to the last 7 days to see if Google
+[00:14:02] has started prioritizing that one. Now,
+[00:14:04] Google is still prioritizing this uh
+[00:14:06] winning ad. Once again, it's it's
+[00:14:07] slipping around here. Let's go 14 days.
+[00:14:10] Yeah, so this ad is still the winning
+[00:14:12] ad. Um as I said, just be just based on
+[00:14:15] the pure conversion rates. But if we
+[00:14:16] start to find that Google is showing
+[00:14:20] another ad even though for us this one's
+[00:14:22] getting better conversions or better
+[00:14:23] conversion metrics, we will just do a
+[00:14:25] hard test and just pause that ad so that
+[00:14:27] we can then run with this other ad uh in
+[00:14:29] there. So, it is important to note that
+[00:14:31] you do uh really use your own business
+[00:14:34] sense in it. Remembering conversions is
+[00:14:36] the name of the game, and that's the
+[00:14:37] core driving factor that we look at. Um
+[00:14:40] people do ask what are some general
+[00:14:41] metrics that you should be looking at.
+[00:14:43] For search campaigns in 2026, you want
+[00:14:45] to have a click-through ratio above sort
+[00:14:47] of 6%, and you want to have a conversion
+[00:14:49] rate of at least 5%. Now, we've been
+[00:14:51] working with this business for well over
+[00:14:53] 12 months now, so that's why we've been
+[00:14:54] really drive up these numbers to a
+[00:14:56] click-through ratio above 14% and a
+[00:14:58] conversion rate of above 10%. But as you
+[00:15:00] can see from here, this one just didn't
+[00:15:02] work. It was a really, really low
+[00:15:04] conversion rate. So, that's why it's
+[00:15:05] important to make sure you continually
+[00:15:07] with your testing. So, that's how you go
+[00:15:10] through your ad copy split testing. And
+[00:15:12] now, let's focus on the last thing,
+[00:15:14] which is your bidding. So, this is a big
+[00:15:17] topic, and I'm going to actually also
+[00:15:19] include a video where you can actually
+[00:15:20] see this uh see some extra teaching
+[00:15:23] about bidding. But, what I do want to
+[00:15:24] let you know is that I just want to show
+[00:15:26] you how bidding can affect a campaign.
+[00:15:29] You can see from here, we made two core
+[00:15:32] changes in October last year. We went
+[00:15:34] from maximize clicks to maximize
+[00:15:35] conversions. And then in February this
+[00:15:37] year, we added in a target CPA. Now,
+[00:15:40] what I'm going to show you in through
+[00:15:41] here is how that actually affected the
+[00:15:44] campaign or affected the account. So,
+[00:15:46] remember in October last year is when we
+[00:15:48] added in the the cost we added in went
+[00:15:52] from maximize clicks to maximize
+[00:15:53] conversions. And what I really want you
+[00:15:56] to show through here is that it does
+[00:15:57] actually affect your CPC. So, you can
+[00:15:59] see from here, our CPC went up from $3
+[00:16:02] up to $4.80. So, it was a big jump. But,
+[00:16:06] let's look at the cost per conversion
+[00:16:08] cuz once again, but you can see once we
+[00:16:11] added in that maximize conversions in
+[00:16:13] October, this cost per conversion really
+[00:16:16] started to drive down. So, one thing I
+[00:16:18] do really want to stress here is that
+[00:16:20] when you do move over to a maximize
+[00:16:21] conversion bidding strategy, it is going
+[00:16:23] to increase your CPC. But, CPC is not
+[00:16:25] the name of the game anymore. It's this
+[00:16:27] cost per conversions that you're really
+[00:16:28] looking at focusing on. And then in
+[00:16:30] February is when we added in that target
+[00:16:32] CPA. But, what I really want you to
+[00:16:34] focus on is remember our target CPA was
+[00:16:36] set at $75. Is it that's what the
+[00:16:38] account was telling us it was performing
+[00:16:40] at. So, some businesses get some
+[00:16:42] business owners get stuck in that they
+[00:16:44] want to set a target CPA too early. But,
+[00:16:47] as you can see from here is that we were
+[00:16:48] able to drive down that target CPA Uh
+[00:16:51] let me just bring it down to a weekly
+[00:16:52] basis through here cuz remember we
+[00:16:55] didn't introduce that target CPA until
+[00:16:58] mid-February. So, as you can see, we
+[00:17:00] were able to bring it down and then we
+[00:17:01] introduced it because we were seeing
+[00:17:02] some uh really really stable results in
+[00:17:05] through here. All right. Thank you so
+[00:17:07] much for joining me. I know there's a
+[00:17:08] lot there to cover. So, there's some
+[00:17:10] extra teaching you you can get right
+[00:17:11] now. If you want to learn more about
+[00:17:13] Google Ads smart bidding strategies, I
+[00:17:15] want you to go through and watch this
+[00:17:16] video right here. Or if you want to
+[00:17:18] learn more about our ad copy process and
+[00:17:20] how we do proper ad copy split tests, I
+[00:17:22] want you to go through and watch this
+[00:17:23] video right here. Hey, thank you so much
+[00:17:25] for joining me. My name is Aaron Young
+[00:17:27] from Define Digital Academy. And
+[00:17:28] remember, if you want to get access to
+[00:17:30] our Google Ads optimization checklist or
+[00:17:32] any of our clawed AI generated
+[00:17:34] optimization tools, or drop us a form
+[00:17:36] and let us know how we can help you
+[00:17:38] further with your business in 2026 with
+[00:17:41] Google Ads, just follow that link in the
+[00:17:42] description below. Thanks for joining
+[00:17:44] me. See you next time.

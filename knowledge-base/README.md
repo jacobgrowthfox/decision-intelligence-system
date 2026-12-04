@@ -45,6 +45,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [Google Ads Keyword Match Types and Bidding 2027 - Surfside PPC Podcast Episode 35](sources/google-ads-keyword-match-types-and-bidding-2027-surfside-ppc-podcast-episode-35/README.md) — collected only; timestamped transcript and metadata.
 
+- [How to Optimise Google Ads Search Campaigns — Updated for 2026](sources/how-to-optimise-google-ads-search-campaigns-updated-for-2026/README.md) — collected only; timestamped transcript and metadata.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

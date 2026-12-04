@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-PPDBldQMWc0-budget-pacing
+status: proposed
+production_eligible: false
+scenario_ids:
+- scn-PPDBldQMWc0-budget-pacing
+principle_ids: []
+claims:
+- id: proposal
+  statement: 'Create a human review task: Compare month-to-date spend with the client’s actual budget
+    and month progress; investigate overpacing before overspend. Some accounts instead have performance
+    goals without a fixed budget.'
+  attribution: extractor_proposal
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: all I'm looking at is am I pacing to my budget?
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [5732, 5779) (zero-based Python string indices)
+    chapter_start_seconds: 310
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=310s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: Not all of them. Some of them just have performance goals and they have basically infinite
+      budget.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [6069, 6167) (zero-based Python string indices)
+    chapter_start_seconds: 310
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=310s
+    relationship: supports
+required_inputs:
+- Account ID, account timezone, source-system data timestamp, and relevant campaign or asset IDs.
+- Relevant metric history and current configuration; explicit business constraints.
+preconditions:
+- Relevant data is accessible and sufficiently fresh; applicability confirmed by a human.
+exclusions:
+- 'Missing or unreliable data: flag unknown rather than recommend a setting change.'
+- No automatic budget, bid, targeting, tag, or asset mutations.
+proposed_effect: Surface a diagnostic review task; no measured performance improvement claimed.
+risks:
+- False positives, incomplete attribution, stale data, and account-context mismatch.
+safeguards:
+- Human confirms underlying evidence and selects any intervention.
+- Define account-specific triggers before implementation; no universal numeric threshold inferred.
+validation_plan:
+- Replay a known issue and confirm the review task identifies supporting evidence.
+- Replay a normal or irrelevant case and confirm no unsupported intervention is proposed.
+- Verify stale or missing inputs produce an explicit unknown.
+- Have a domain reviewer approve applicability and a separate production change before any integration.
+unresolved_questions:
+- Exact input field mapping, freshness window, severity, thresholds, and current platform API support.
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

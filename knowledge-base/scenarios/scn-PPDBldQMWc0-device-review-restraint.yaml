@@ -1,0 +1,60 @@
+schema_version: 1
+id: scn-PPDBldQMWc0-device-review-restraint
+status: draft
+source_ids:
+- src-PPDBldQMWc0
+cadence: quarterly
+context:
+  campaign_type: See claim; ecommerce-heavy account demonstration, with some general search guidance.
+  objective: Manage existing correctly structured Google Ads accounts; speaker advice, not independently
+    validated.
+  constraints:
+  - Actual budget, margins, tracking integrity, and account applicability must be verified before intervention.
+  measurement_window: As stated in the evidence; cadence does not prescribe a universal decision window.
+claims:
+- id: decision-logic
+  kind: reasoning
+  statement: Review device performance over a longer window; the speaker considers tablet exclusion but
+    explicitly chooses no change in this demonstrated account. Do not convert personal device preferences
+    into a universal exclusion rule.
+  attribution: extractor_interpretation
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: I'm usually going to look at at least a three-month time frame
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [59267, 59329) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3419
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3419s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: But here, I wouldn't actually make a change.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [60513, 60557) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3419
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3419s
+    relationship: supports
+assumptions: []
+unknowns:
+- No independently measured treatment effect or validated universal trigger threshold.
+exceptions:
+- Do not generalize an account illustration into a universal rule.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

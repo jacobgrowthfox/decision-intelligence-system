@@ -12,7 +12,7 @@ A research workspace for extracting Google Ads specialists’ decision-making lo
 
 ## Workflow
 
-1. **Register a source.** Create `sources/src-<youtube-video-id>/`. Copy `schemas/source.template.yaml` to `metadata.yaml`; preserve the original transcript as `transcript.vtt`, `transcript.srt`, or `transcript.txt`. Record the original video URL, speaker, channel, publication date, capture date, transcript method, and expertise evidence. Retain original timing and wording; store corrections separately. Record missing metadata as `null` with an explanation rather than inventing it.
+1. **Register a source.** Create `sources/<video-title-slug>/` (append the video ID if needed to avoid collisions); keep `src-<youtube-video-id>` as the stable metadata ID. Copy `schemas/source.template.yaml` to `metadata.yaml`; preserve the original transcript as `transcript.vtt`, `transcript.srt`, or `transcript.txt`. Record the original video URL, speaker, channel, publication date, capture date, transcript method, and expertise evidence. Retain original timing and wording; store corrections separately. Record missing metadata as `null` with an explanation rather than inventing it.
 2. **Extract decisions.** Copy the scenario template to `scenarios/scn-<slug>.yaml`. Capture what the expert observed, why it mattered, what they chose, alternatives, assumptions, and expected versus observed results. Separate explicit expert statements from extractor interpretation. Do not invent thresholds or infer causality from an anecdote.
 3. **Synthesize patterns.** Copy the principle template to `principles/prn-<slug>.yaml`. Link supporting scenarios and direct original-source evidence. Require at least two independent sources before describing a principle as recurring. Repeated clips from one expert or syndicated content do not establish independence. Preserve contradictory advice and scope differences.
 4. **Propose actions.** Copy the candidate template to `candidate-actions/cand-<slug>.yaml`. Specify conditions, required data, exclusions, risks, safeguards, expected effects, and validation needs. All candidates remain research proposals, including those approved for further evaluation.
@@ -30,3 +30,7 @@ Use stable, unique IDs and repository-relative paths. Do not reuse IDs when cont
 ## Scope and readiness
 
 This scaffold requires only a text editor and Git. YAML templates document a shared record format; validation is currently manual using the checklist, not enforced by an automated schema validator. No application services, credentials, or dependency installation are needed for this workflow. Collect transcripts only when available and permitted; record access or transcription limitations instead of fabricating content.
+
+## Imported sources
+
+- [How to ACTUALLY Optimize Google Ads (Ultimate Checklist)](sources/how-to-actually-optimize-google-ads-ultimate-checklist/README.md) — 33 draft scenarios, four single-source hypotheses, and six proposed diagnostic review actions.

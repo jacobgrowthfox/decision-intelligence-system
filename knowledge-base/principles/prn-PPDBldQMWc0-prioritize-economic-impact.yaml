@@ -1,0 +1,74 @@
+schema_version: 1
+id: prn-PPDBldQMWc0-prioritize-economic-impact
+status: hypothesis
+scenario_ids:
+- scn-PPDBldQMWc0-budget-allocation
+- scn-PPDBldQMWc0-product-performance
+- scn-PPDBldQMWc0-campaign-consolidation
+independent_source_ids:
+- src-PPDBldQMWc0
+independence_rationale: Repeated within one video only; additional independent sources required for recurring
+  status.
+claims:
+- id: pattern
+  statement: Prioritize economically important constrained winners and persistent losers, with budget,
+    margin, and structural context.
+  attribution: extractor_synthesis
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: Whatever is ultimately making you the most money though, why don't you maximize that?
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [12671, 12756) (zero-based Python string
+      indices)
+    chapter_start_seconds: 690
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=690s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: I'm always making sure my top products a aren't being hindered by budget.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [40576, 40649) (zero-based Python string
+      indices)
+    chapter_start_seconds: 2232
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=2232s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: I tend to like to see at least 30 plus conversions in a 30-day time frame
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [36759, 36832) (zero-based Python string
+      indices)
+    chapter_start_seconds: 2075
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=2075s
+    relationship: supports
+applicability:
+- Existing Google Ads account management; validate against current platform behavior.
+exceptions:
+- Economic constraints and account-specific evidence override checklist generalizations.
+conflicting_claims: []
+unknowns:
+- No cross-source contradiction search completed.
+validation_needed:
+- Review complete passages and compare independent specialists before acceptance.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

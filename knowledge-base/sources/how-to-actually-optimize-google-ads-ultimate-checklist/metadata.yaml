@@ -1,0 +1,28 @@
+schema_version: 1
+id: src-PPDBldQMWc0
+video_id: PPDBldQMWc0
+video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+title: How to ACTUALLY Optimize Google Ads (Ultimate Checklist)
+title_provenance: Supplied by user; not independently verified.
+speakers:
+- name: Austin (surname unverified)
+  expertise_evidence: Transcript self-identifies as Austin, references Grow My Ads and claims over ten
+    years managing budgets; independently unverified.
+channel: null
+published_on: null
+captured_on: '2026-12-04'
+language: en
+transcript:
+  path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+  method: supplied transcript
+  timestamps_available: false
+  sha256: 307f4aa7180ad1d250fb72e58a78e36b4fbe740c02db8b46727a7137a30e64a2
+  limitations:
+  - Original text preserved byte-for-byte, including apparent recognition errors such as rorowaz and G4.
+  - No embedded cue timestamps; supplied chapter anchors are stored separately.
+  - Client account names and some visual evidence are unavailable; outcomes are speaker reports, not independently
+    measured results.
+metadata_gaps:
+- Official channel identity, surname, publication date, and transcript generation method unverified.
+independence_notes: One video and one apparent speaker; chapter repetitions are not independent sources.
+revision_notes: []

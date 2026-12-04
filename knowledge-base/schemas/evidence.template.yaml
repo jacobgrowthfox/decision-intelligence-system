@@ -1,7 +1,7 @@
 # Copy this object into each claim's evidence list. Replace all placeholders.
 source_id: "src-<youtube-video-id>"
 video_url: "https://www.youtube.com/watch?v=<youtube-video-id>"
-transcript_path: "knowledge-base/sources/src-<youtube-video-id>/transcript.vtt"
+transcript_path: "knowledge-base/sources/<video-title-slug>/transcript.vtt"
 excerpt: "<verbatim supporting words>"
 start_seconds: null
 end_seconds: null
@@ -10,3 +10,6 @@ timestamp_url: null
 timing_unavailable_reason: "<required only when timestamps are unavailable>"
 transcript_locator: "<cue ID, line range, or paragraph ID>"
 relationship: "supports" # supports | contradicts | qualifies
+# Optional navigation only: use when a supplied chapter is known but exact quote timing is not.
+chapter_start_seconds: null
+chapter_url: null

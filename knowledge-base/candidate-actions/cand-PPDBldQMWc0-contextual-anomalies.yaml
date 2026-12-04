@@ -1,0 +1,68 @@
+schema_version: 1
+id: cand-PPDBldQMWc0-contextual-anomalies
+status: proposed
+production_eligible: false
+scenario_ids:
+- scn-PPDBldQMWc0-contextual-anomalies
+principle_ids: []
+claims:
+- id: proposal
+  statement: 'Create a human review task: Compare recent performance with the account’s normal day pattern;
+    investigate unexpected drops and disapprovals, while allowing normal weekend dips.'
+  attribution: extractor_proposal
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: These dips that you see here are on the weekends. That's very normal for this account.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [4257, 4343) (zero-based Python string indices)
+    chapter_start_seconds: 190
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=190s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: And if not, I then go explore what the heck just happened, right? Did the feed get disapproved?
+      Did an ad get disapproved? the conversion tracking break.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [4878, 5031) (zero-based Python string indices)
+    chapter_start_seconds: 190
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=190s
+    relationship: supports
+required_inputs:
+- Account ID, account timezone, source-system data timestamp, and relevant campaign or asset IDs.
+- Relevant metric history and current configuration; explicit business constraints.
+preconditions:
+- Relevant data is accessible and sufficiently fresh; applicability confirmed by a human.
+exclusions:
+- 'Missing or unreliable data: flag unknown rather than recommend a setting change.'
+- No automatic budget, bid, targeting, tag, or asset mutations.
+proposed_effect: Surface a diagnostic review task; no measured performance improvement claimed.
+risks:
+- False positives, incomplete attribution, stale data, and account-context mismatch.
+safeguards:
+- Human confirms underlying evidence and selects any intervention.
+- Define account-specific triggers before implementation; no universal numeric threshold inferred.
+validation_plan:
+- Replay a known issue and confirm the review task identifies supporting evidence.
+- Replay a normal or irrelevant case and confirm no unsupported intervention is proposed.
+- Verify stale or missing inputs produce an explicit unknown.
+- Have a domain reviewer approve applicability and a separate production change before any integration.
+unresolved_questions:
+- Exact input field mapping, freshness window, severity, thresholds, and current platform API support.
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

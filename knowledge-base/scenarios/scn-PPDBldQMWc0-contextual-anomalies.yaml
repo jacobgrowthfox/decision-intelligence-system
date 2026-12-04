@@ -1,0 +1,58 @@
+schema_version: 1
+id: scn-PPDBldQMWc0-contextual-anomalies
+status: draft
+source_ids:
+- src-PPDBldQMWc0
+cadence: daily
+context:
+  campaign_type: See claim; ecommerce-heavy account demonstration, with some general search guidance.
+  objective: Manage existing correctly structured Google Ads accounts; speaker advice, not independently
+    validated.
+  constraints:
+  - Actual budget, margins, tracking integrity, and account applicability must be verified before intervention.
+  measurement_window: As stated in the evidence; cadence does not prescribe a universal decision window.
+claims:
+- id: decision-logic
+  kind: reasoning
+  statement: Compare recent performance with the account’s normal day pattern; investigate unexpected
+    drops and disapprovals, while allowing normal weekend dips.
+  attribution: extractor_interpretation
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: These dips that you see here are on the weekends. That's very normal for this account.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [4257, 4343) (zero-based Python string indices)
+    chapter_start_seconds: 190
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=190s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: And if not, I then go explore what the heck just happened, right? Did the feed get disapproved?
+      Did an ad get disapproved? the conversion tracking break.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [4878, 5031) (zero-based Python string indices)
+    chapter_start_seconds: 190
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=190s
+    relationship: supports
+assumptions: []
+unknowns:
+- No independently measured treatment effect or validated universal trigger threshold.
+exceptions:
+- Do not generalize an account illustration into a universal rule.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

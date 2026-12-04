@@ -1,0 +1,88 @@
+schema_version: 1
+id: prn-PPDBldQMWc0-diagnose-before-changing
+status: hypothesis
+scenario_ids:
+- scn-PPDBldQMWc0-contextual-anomalies
+- scn-PPDBldQMWc0-bid-strategy-diagnosis
+- scn-PPDBldQMWc0-impression-share-diagnosis
+- scn-PPDBldQMWc0-pmax-drilldown
+independent_source_ids:
+- src-PPDBldQMWc0
+independence_rationale: Repeated within one video only; additional independent sources required for recurring
+  status.
+claims:
+- id: pattern
+  statement: Treat unexpected metrics as investigation prompts before selecting a bid, budget, or exclusion
+    change.
+  attribution: extractor_synthesis
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: These dips that you see here are on the weekends. That's very normal for this account.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [4257, 4343) (zero-based Python string indices)
+    chapter_start_seconds: 190
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=190s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: I would keep increasing budget little by little here.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [17745, 17798) (zero-based Python string
+      indices)
+    chapter_start_seconds: 993
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=993s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: I do not bid for impression share.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [24061, 24095) (zero-based Python string
+      indices)
+    chapter_start_seconds: 1322
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=1322s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: The conversion rate's really bad compared to the average.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [49445, 49502) (zero-based Python string
+      indices)
+    chapter_start_seconds: 2762
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=2762s
+    relationship: supports
+applicability:
+- Existing Google Ads account management; validate against current platform behavior.
+exceptions:
+- Economic constraints and account-specific evidence override checklist generalizations.
+conflicting_claims: []
+unknowns:
+- No cross-source contradiction search completed.
+validation_needed:
+- Review complete passages and compare independent specialists before acceptance.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

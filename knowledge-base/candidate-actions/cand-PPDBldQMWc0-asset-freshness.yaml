@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-PPDBldQMWc0-asset-freshness
+status: proposed
+production_eligible: false
+scenario_ids:
+- scn-PPDBldQMWc0-asset-freshness
+principle_ids: []
+claims:
+- id: proposal
+  statement: 'Create a human review task: Review missing and stale assets, destination links, and advertised
+    prices against the current website.'
+  attribution: extractor_proposal
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: you guys are advertising prices that don't even exist anymore in that price asset.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [68098, 68180) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3879
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3879s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: are they stale, outdated and need to be updated.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [68806, 68854) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3879
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3879s
+    relationship: supports
+required_inputs:
+- Account ID, account timezone, source-system data timestamp, and relevant campaign or asset IDs.
+- Relevant metric history and current configuration; explicit business constraints.
+preconditions:
+- Relevant data is accessible and sufficiently fresh; applicability confirmed by a human.
+exclusions:
+- 'Missing or unreliable data: flag unknown rather than recommend a setting change.'
+- No automatic budget, bid, targeting, tag, or asset mutations.
+proposed_effect: Surface a diagnostic review task; no measured performance improvement claimed.
+risks:
+- False positives, incomplete attribution, stale data, and account-context mismatch.
+safeguards:
+- Human confirms underlying evidence and selects any intervention.
+- Define account-specific triggers before implementation; no universal numeric threshold inferred.
+validation_plan:
+- Replay a known issue and confirm the review task identifies supporting evidence.
+- Replay a normal or irrelevant case and confirm no unsupported intervention is proposed.
+- Verify stale or missing inputs produce an explicit unknown.
+- Have a domain reviewer approve applicability and a separate production change before any integration.
+unresolved_questions:
+- Exact input field mapping, freshness window, severity, thresholds, and current platform API support.
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

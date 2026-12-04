@@ -1,0 +1,58 @@
+schema_version: 1
+id: scn-PPDBldQMWc0-budget-pacing
+status: draft
+source_ids:
+- src-PPDBldQMWc0
+cadence: daily
+context:
+  campaign_type: See claim; ecommerce-heavy account demonstration, with some general search guidance.
+  objective: Manage existing correctly structured Google Ads accounts; speaker advice, not independently
+    validated.
+  constraints:
+  - Actual budget, margins, tracking integrity, and account applicability must be verified before intervention.
+  measurement_window: As stated in the evidence; cadence does not prescribe a universal decision window.
+claims:
+- id: decision-logic
+  kind: reasoning
+  statement: Compare month-to-date spend with the client’s actual budget and month progress; investigate
+    overpacing before overspend. Some accounts instead have performance goals without a fixed budget.
+  attribution: extractor_interpretation
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: all I'm looking at is am I pacing to my budget?
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [5732, 5779) (zero-based Python string indices)
+    chapter_start_seconds: 310
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=310s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: Not all of them. Some of them just have performance goals and they have basically infinite
+      budget.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [6069, 6167) (zero-based Python string indices)
+    chapter_start_seconds: 310
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=310s
+    relationship: supports
+assumptions: []
+unknowns:
+- No independently measured treatment effect or validated universal trigger threshold.
+exceptions:
+- Do not generalize an account illustration into a universal rule.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

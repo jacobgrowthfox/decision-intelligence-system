@@ -1,0 +1,76 @@
+schema_version: 1
+id: prn-PPDBldQMWc0-review-for-staleness
+status: hypothesis
+scenario_ids:
+- scn-PPDBldQMWc0-automation-strategy-conflict
+- scn-PPDBldQMWc0-schedule-geo-review
+- scn-PPDBldQMWc0-asset-freshness
+independent_source_ids:
+- src-PPDBldQMWc0
+independence_rationale: Repeated within one video only; additional independent sources required for recurring
+  status.
+claims:
+- id: pattern
+  statement: Periodically revisit settings and automation that may have become stale after business or
+    strategy changes.
+  attribution: extractor_synthesis
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: this is you might pivot the a bid strategy of a campaign and forget that there was a rule
+      set up that now works against that.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [54681, 54806) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3070
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3070s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: they're running 24 hours. That makes sense for this business. I wouldn't change anything
+      there.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [63418, 63513) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3665
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3665s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: you guys are advertising prices that don't even exist anymore in that price asset.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [68098, 68180) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3879
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3879s
+    relationship: supports
+applicability:
+- Existing Google Ads account management; validate against current platform behavior.
+exceptions:
+- Economic constraints and account-specific evidence override checklist generalizations.
+conflicting_claims: []
+unknowns:
+- No cross-source contradiction search completed.
+validation_needed:
+- Review complete passages and compare independent specialists before acceptance.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

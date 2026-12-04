@@ -1,0 +1,90 @@
+schema_version: 1
+id: prn-PPDBldQMWc0-close-coverage-and-learning-gaps
+status: hypothesis
+scenario_ids:
+- scn-PPDBldQMWc0-keyword-discovery
+- scn-PPDBldQMWc0-analytics-integrity-and-gaps
+- scn-PPDBldQMWc0-expansion-and-competitors
+- scn-PPDBldQMWc0-quarterly-strategy
+independent_source_ids:
+- src-PPDBldQMWc0
+independence_rationale: Repeated within one video only; additional independent sources required for recurring
+  status.
+claims:
+- id: pattern
+  statement: Combine account data with website and business context, then translate gaps into tracked
+    tests and a strategic plan.
+  attribution: extractor_synthesis
+  evidence:
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: are any of these search categories or terms something I'm not bidding on in my standard search
+      campaigns.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [15112, 15217) (zero-based Python string
+      indices)
+    chapter_start_seconds: 813
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=813s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: I'm not using G4 as my tracking.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [44702, 44734) (zero-based Python string
+      indices)
+    chapter_start_seconds: 2552
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=2552s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: Could be a budget constraint. Could be we've tried in the past, didn't it work
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [69742, 69820) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3923
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3923s
+    relationship: supports
+  - source_id: src-PPDBldQMWc0
+    video_url: https://www.youtube.com/watch?v=PPDBldQMWc0
+    transcript_path: knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt
+    excerpt: Evaluate what worked and what didn't.
+    start_seconds: null
+    end_seconds: null
+    timestamp_url: null
+    timing_unavailable_reason: Supplied transcript has no cue timing; chapter anchor below is navigation
+      only.
+    transcript_locator: UTF-8 decoded text character offsets [55122, 55159) (zero-based Python string
+      indices)
+    chapter_start_seconds: 3198
+    chapter_url: https://www.youtube.com/watch?v=PPDBldQMWc0&t=3198s
+    relationship: supports
+applicability:
+- Existing Google Ads account management; validate against current platform behavior.
+exceptions:
+- Economic constraints and account-specific evidence override checklist generalizations.
+conflicting_claims: []
+unknowns:
+- No cross-source contradiction search completed.
+validation_needed:
+- Review complete passages and compare independent specialists before acceptance.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

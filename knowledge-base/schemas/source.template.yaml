@@ -11,7 +11,7 @@ published_on: null
 captured_on: "<YYYY-MM-DD>"
 language: "<language code>"
 transcript:
-  path: "knowledge-base/sources/src-<youtube-video-id>/transcript.vtt"
+  path: "knowledge-base/sources/<video-title-slug>/transcript.vtt"
   method: "<manual captions | automatic captions | supplied transcript>"
   timestamps_available: true
   limitations: []

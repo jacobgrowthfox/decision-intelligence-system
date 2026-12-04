@@ -39,6 +39,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [Google Ads Bidding Strategies: The Only Guide You'll Ever Need (With Free Cheat Sheet)](sources/google-ads-bidding-strategies-the-only-guide-youll-ever-need-with-free-cheat-sheet/README.md) — collected only; approximately three years old per user, freshness review required.
 
+- [Google Ads Optimization Checklist (2026 Edition)](sources/google-ads-optimization-checklist-2026-edition/README.md) — collected only; timestamped transcript and metadata.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

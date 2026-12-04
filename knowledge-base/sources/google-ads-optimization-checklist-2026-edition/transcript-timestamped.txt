@@ -1,0 +1,454 @@
+[00:00:00] If you're running Google Ads and you're
+[00:00:01] not following this checklist, you're
+[00:00:02] probably leaving money on the table.
+[00:00:04] This is the optimization process that we
+[00:00:06] use to take campaigns from break even to
+[00:00:08] highly profitable. And in this video,
+[00:00:10] I'm breaking it down step by step so
+[00:00:12] that you can start using it right now.
+[00:00:14] So, the first thing I need to mention is
+[00:00:15] that optimization is where the real
+[00:00:17] money is made, not just in the campaign
+[00:00:20] setup. Google's AI is incredibly
+[00:00:22] powerful, but you need to make the right
+[00:00:23] adjustments and you need to guide it and
+[00:00:26] give it the right parameters so that it
+[00:00:27] can go out and get you the clients, the
+[00:00:29] customers, leads, sales, etc. that you
+[00:00:31] want. And you can absolutely take a
+[00:00:33] Google ad campaign that's performing
+[00:00:35] quite poorly and get to the point where
+[00:00:37] it's performing really, really well and
+[00:00:38] you can scale it by optimizing it over
+[00:00:41] time. And I know I've pulled my audience
+[00:00:43] before and known that optimization is
+[00:00:45] one of the things that Google
+[00:00:46] advertisers struggle with the most. They
+[00:00:47] sort of feel like it's very much
+[00:00:48] guesswork. they don't really know what
+[00:00:50] to do and that's the purpose of this
+[00:00:51] video. You can just go ahead and follow
+[00:00:53] a proven process. So, the first thing
+[00:00:55] you want to do is absolutely make sure
+[00:00:58] that you've got your conversion tracking
+[00:00:59] set up and set up properly. You do not
+[00:01:02] want to be in a situation where you've
+[00:01:04] got conversion events firing
+[00:01:06] incorrectly. That will massively mess up
+[00:01:09] how the campaign optimizes. It could not
+[00:01:11] only hurt your potential to get really
+[00:01:13] good performance, but completely wreck
+[00:01:15] your Google ad campaign. If for example
+[00:01:17] a lead or a purchase conversion event is
+[00:01:19] being triggered when it's not actually
+[00:01:20] happening, Google will then optimize
+[00:01:22] those actions. Absolute disaster. So you
+[00:01:24] want to make sure all conversions
+[00:01:25] actions are set up and firing correctly.
+[00:01:27] Like I said, remove or disable any
+[00:01:30] irrelevant or incorrect conversions. A
+[00:01:32] really important part of that. And just
+[00:01:34] always remember that the quality of the
+[00:01:36] data that you give Google likely is
+[00:01:38] going to impact the quality of the
+[00:01:40] results that you generate. and more and
+[00:01:42] more so as we move more towards a system
+[00:01:44] where AI is doing a lot of the work for
+[00:01:46] us. Step number two is to review your
+[00:01:48] search terms. If you are advertising on
+[00:01:50] the search network, of course, so you
+[00:01:52] want to go through all the searches that
+[00:01:54] have caused your ads to be shown and
+[00:01:56] some you'll see are completely
+[00:01:57] irrelevant. You can go ahead and add
+[00:01:58] those as negative keywords. There might
+[00:02:00] be searches that are actually performing
+[00:02:01] really well that you haven't added to
+[00:02:03] your campaign. You can go ahead and and
+[00:02:05] make sure Google focuses on those and
+[00:02:07] add those in as exact match keywords,
+[00:02:09] for example. and just watch out. This is
+[00:02:11] a process you want to do repeatedly.
+[00:02:12] I'll give you a how often you want to do
+[00:02:14] each one of these things later on. This
+[00:02:15] is something you want to do repeatedly
+[00:02:17] to make sure that Google's AI doesn't
+[00:02:18] get a bit too creative and start putting
+[00:02:20] your ads in front of people that you
+[00:02:22] know are just never going to convert,
+[00:02:24] right? You can provide the guard rails
+[00:02:25] for that happening and doesn't take too
+[00:02:27] long to do. Well worth doing. Step
+[00:02:29] number three is an asset performance
+[00:02:31] review. And this applies to, you know,
+[00:02:32] responsive search ads if you're running
+[00:02:33] search campaigns, but also to asset
+[00:02:36] groups within performance max campaigns
+[00:02:38] or demand gen or other aspects of of
+[00:02:39] Google advertising. So firstly, take a
+[00:02:41] look at your headlines and descriptions
+[00:02:42] and replace the low performers. The ones
+[00:02:45] that aren't doing well, get rid of
+[00:02:46] those. Add in new ones that you will
+[00:02:48] hope will beat the ones that are
+[00:02:50] performing well. You might stumble
+[00:02:51] across winners that can massively
+[00:02:53] improve performance. Then you can go
+[00:02:54] through the same process with your
+[00:02:56] creatives. Obviously, this applies not
+[00:02:58] really to the search network, but to
+[00:02:59] most other parts of of Google
+[00:03:01] advertising, right? You want to replace
+[00:03:02] creatives to try and beat performance,
+[00:03:04] but you also want to do so to keep
+[00:03:06] things fresh. So, every two to four
+[00:03:08] weeks would usually be a typical
+[00:03:10] cadence. We look to introduce new ad
+[00:03:12] creatives, new imagery, new videos to
+[00:03:14] keep things fresh going out to an
+[00:03:15] audience. You don't want the same ads to
+[00:03:16] be put in front of the same people too
+[00:03:18] many times. Results will really drop
+[00:03:20] off. That two to four week for
+[00:03:22] introducing new creatives cadence is
+[00:03:25] sort of a good benchmark, but you do
+[00:03:26] have to adjust that based on your
+[00:03:27] business. If you're spending a lot
+[00:03:29] burning through your audience really
+[00:03:30] quickly, you might need to introduce new
+[00:03:32] ad creatives every week. If you're just
+[00:03:34] barely scratching the surface of your
+[00:03:35] audience size, you might be able to run
+[00:03:37] with the same ad creatives for months,
+[00:03:39] sometimes even years. That really is
+[00:03:40] dependent on your business, but that's
+[00:03:42] sort of a good benchmark to be at. One
+[00:03:44] of my favorite ways to go about doing
+[00:03:46] that, improving your ad creatives and
+[00:03:47] the creative side of things, is to use
+[00:03:49] influencer or UGC style assets, videos
+[00:03:52] in particular, they can perform really
+[00:03:54] well. You don't have to do them. You
+[00:03:55] don't have to develop the skills and it
+[00:03:57] can be a way to massively improve
+[00:03:58] performance. More about that later on.
+[00:04:00] I'll get back to my Google Ads
+[00:04:01] optimization checklist in a second.
+[00:04:03] Before I do that, I want to quickly let
+[00:04:04] you know about my Google Ads mentorship
+[00:04:06] program where we give you all the
+[00:04:08] support you need to get the best
+[00:04:09] possible Google ad results. And as part
+[00:04:11] of my Google Ads Mentorship program, we
+[00:04:13] do full ad account audits. We give you
+[00:04:15] recommendations on how to adjust things
+[00:04:17] to get the best possible performance. We
+[00:04:19] literally have someone available from my
+[00:04:20] team, me or one of my team members,
+[00:04:22] available 10 hours a day, spread across
+[00:04:25] multiple time zones so that you can jump
+[00:04:27] on whenever you have a thought or a
+[00:04:29] question or something comes up and you
+[00:04:31] want as quick feedback so that you can
+[00:04:33] make an adjustment and get best results
+[00:04:35] as possible. We found that people have
+[00:04:36] joined the mentorship program have found
+[00:04:38] this tremendously valuable. literally
+[00:04:39] having someone basically available all
+[00:04:41] day to jump on a call with all
+[00:04:43] throughout the week and uh it's been
+[00:04:45] able to help them get much better
+[00:04:46] results. If that sounds interesting,
+[00:04:47] click on the link in the video
+[00:04:48] description below, go through to a page
+[00:04:49] on the website, book in a free no
+[00:04:50] obligation call with one of my team
+[00:04:52] members and hopefully we get a chance to
+[00:04:53] work together. Step number four is to
+[00:04:55] take a look at your bidding strategy and
+[00:04:57] potentially adjust your CPA or rorowass
+[00:04:59] targets. So you should be using a smart
+[00:05:02] bidding strategy. the vast majority of
+[00:05:03] advertisers should be. So, optimizing
+[00:05:05] for maximize conversions or maximize
+[00:05:07] conversion value. And once you've got a
+[00:05:09] campaign running for a while, we
+[00:05:10] typically recommend that you add in
+[00:05:11] either a CPA target or a return on ad
+[00:05:14] spend target depending on which one of
+[00:05:15] those two you are using. Well, when you
+[00:05:18] do that in the initial setup or or after
+[00:05:19] a while, you want to regularly go in and
+[00:05:21] take a look at your campaign and think,
+[00:05:23] are we hitting or exceeding our target?
+[00:05:25] So, let's say you've set a target
+[00:05:26] rorowass of 300% and you're well above
+[00:05:30] that. That would be a time where we'd
+[00:05:31] look to increase that target rowass or
+[00:05:33] tighten up the target CPA to help
+[00:05:36] increase profitability, get a little bit
+[00:05:37] stricter with Google and go be like, we
+[00:05:38] think you can perform better for us, so
+[00:05:40] we're going to encourage you to do so.
+[00:05:42] However, if on the other side of things,
+[00:05:43] if you find that your results are
+[00:05:45] underperforming, you're not hitting your
+[00:05:46] targets, you might want to do the
+[00:05:47] opposite. Lower that target rowass or
+[00:05:49] loosen that that CPA target. Allow
+[00:05:52] Google's AI to have a little bit more
+[00:05:53] flexibility to work it out. You can
+[00:05:55] always look to change it back once the
+[00:05:56] campaign's performing a little bit
+[00:05:58] better. Step number five is audience
+[00:06:00] signals and data layering. So you want
+[00:06:01] to make sure that you're adding fresh
+[00:06:03] audiences to your Google ad account,
+[00:06:05] particularly audiences that Google
+[00:06:06] doesn't have visibility over by default.
+[00:06:09] So think of people on your email list or
+[00:06:11] custom information that you've gathered
+[00:06:12] from another source. You want to make
+[00:06:13] sure that's within your Google ad
+[00:06:15] accounts so that Google can choose to
+[00:06:16] remarket to them or use them to create
+[00:06:18] looks, do all sorts of things. The more
+[00:06:19] up-to-date data Google has, the better.
+[00:06:22] You can also look to layer in data
+[00:06:24] around highvalue customers. So you'll
+[00:06:27] see that when it comes to the bidding
+[00:06:28] strategy section during the Google ad
+[00:06:30] campaign creation process, you have the
+[00:06:32] option not just to go with the smart
+[00:06:33] bidding option like maximize
+[00:06:34] conversions, conversions value, but also
+[00:06:36] bid more for say new customers or bid
+[00:06:40] more for high value customers or new
+[00:06:43] highv value customers. And that could be
+[00:06:45] a gamecher for some businesses where you
+[00:06:47] might have massive differentials in
+[00:06:49] customer value. Some are worth a lot
+[00:06:50] more to your business than others. And
+[00:06:51] you need to say to Google, look, please
+[00:06:53] don't just optimize for the lowest
+[00:06:55] possible cost per conversion because
+[00:06:57] that's going to mean you're only going
+[00:06:59] to put ads in front of my existing
+[00:07:00] customer base. I need you to go out and
+[00:07:02] get new customers. I want you to go out
+[00:07:04] and get more highv value customers. I'm
+[00:07:06] actually willing to pay more as an
+[00:07:07] advertiser for you to do so. Well, you
+[00:07:09] can set all of that up. Many cases where
+[00:07:11] you would want to do that, but in order
+[00:07:12] for Google to be able to do that, they
+[00:07:14] need to know who a highv value customer
+[00:07:16] is. What does that person look like? And
+[00:07:18] you do that by feeding Google that data.
+[00:07:20] I've got a whole video about setting all
+[00:07:22] that up and and um operating with Google
+[00:07:25] ad campaign that's optimizing for higher
+[00:07:27] value customers. You can find it on my
+[00:07:28] channel and go ahead and check it out.
+[00:07:29] Step six is a simple one. It's budget
+[00:07:31] reallocation. So take a look at your
+[00:07:33] campaigns, take a look at your ad groups
+[00:07:35] and simply divert budget from elements
+[00:07:37] that aren't performing as well to
+[00:07:39] elements that are performing better.
+[00:07:40] Sounds simple, but it can lead to a
+[00:07:42] significant improvement in results.
+[00:07:43] Particularly if some campaigns or ad
+[00:07:45] groups are way outperforming others.
+[00:07:46] You'd be surprised how many advertisers
+[00:07:48] I speak to that haven't done this. you
+[00:07:49] think, well, there's a 20 30%
+[00:07:51] improvement in overall return on ad
+[00:07:53] spend just there. You also want to
+[00:07:55] factor in seasonal shifts and overall
+[00:07:56] products or service trends. So, there
+[00:07:59] might be certain products, services that
+[00:08:00] sell better at different times of the
+[00:08:02] year. So, maybe you want to allocate
+[00:08:03] budget accordingly. That could be a
+[00:08:05] planned setup or if you're in your first
+[00:08:07] year, just keep a real close eye out for
+[00:08:08] it and sort of filter in common sense.
+[00:08:10] Or it could just be that there's been
+[00:08:12] shifting dynamics. You know, a
+[00:08:13] competitor's brought out something
+[00:08:14] that's superior to what you offer. So
+[00:08:17] you might want to pull budget away from
+[00:08:19] that until you're able to, you know,
+[00:08:20] create something new that competes with
+[00:08:22] them and then go and spend more, maybe
+[00:08:23] spend some things on on other stuff in
+[00:08:26] the meantime. So just simply moving
+[00:08:27] budget around and spending it where it
+[00:08:29] gets you the best results. Easy way to
+[00:08:31] improve results. I'll continue with the
+[00:08:33] optimization checklist in a second, but
+[00:08:34] first I want to let you know about
+[00:08:35] Hyros. Hyros is fantastic tracking and
+[00:08:38] attribution software and can really help
+[00:08:40] you improve your Google ad results. It's
+[00:08:42] a software that all the big players in
+[00:08:43] the industry use, including myself. I
+[00:08:45] use it to track results for my own ads
+[00:08:47] across multiple platforms, including
+[00:08:48] Google Ads and all my organic results as
+[00:08:50] well, which is super helpful. So,
+[00:08:52] someone, for example, comes through and
+[00:08:53] books a call for our done for you
+[00:08:55] services, I can see exactly where that
+[00:08:57] person came from. This is particularly
+[00:08:58] important if you're running ads across
+[00:09:00] multiple channels or generating
+[00:09:01] customers organically as well. Without
+[00:09:03] accurate data, you are flying blind and
+[00:09:05] knowledge is power. So, let me show you
+[00:09:07] how important this is. So, I'm here in
+[00:09:09] my Hyros dashboard. I'm going to take a
+[00:09:10] look at the data and the results that
+[00:09:12] Hyros has been able to track and compare
+[00:09:15] those to what I'm seeing within my
+[00:09:17] Google Ad account for the same campaign.
+[00:09:20] So, this is a Google ad campaign that
+[00:09:21] we've been running. We're only looking
+[00:09:22] at data for a few days here, but it
+[00:09:24] really demonstrates what's going on. So,
+[00:09:25] you can see Hyros has registered, six
+[00:09:27] leads generated, a cost per leader just
+[00:09:29] over £15, 75 clicks. It's just a branded
+[00:09:32] search campaign, hence why the CTR is is
+[00:09:34] 30%. So, not a huge amount going on, but
+[00:09:36] representative, right? So, that's the
+[00:09:37] data we can see within Hyros. If I jump
+[00:09:39] over to my Google ad account, we look at
+[00:09:41] the exact same campaign, same time
+[00:09:43] frame, you know, we've got May 21st to
+[00:09:45] uh to 27th. You can see a lot of the
+[00:09:46] data matches up, right? We've got 75
+[00:09:48] clicks, 30% CTR just like before. But if
+[00:09:50] we scroll over, you can see that Google
+[00:09:52] has only registered three conversions as
+[00:09:55] opposed to the six. So, it's registered
+[00:09:57] half the number of conversions. And I
+[00:09:58] can tell you looking at the backend data
+[00:10:00] that the six from Hyros is the accurate
+[00:10:02] number. And that's why this is so
+[00:10:03] important because we might look at the
+[00:10:05] Google Ads data and come to the wrong
+[00:10:07] conclusion, think this isn't profitable,
+[00:10:09] turn stuff off when we shouldn't, but we
+[00:10:10] can verify it with the high-risisk data
+[00:10:12] and make much better, more informed
+[00:10:14] decisions and end up with better overall
+[00:10:16] ad results because of it. So, if you
+[00:10:18] want to improve the performance of your
+[00:10:19] Google ad campaigns and be able to see
+[00:10:21] exactly where your leads and sales are
+[00:10:22] coming from, go ahead and sign up to
+[00:10:24] Hyros. There is a link in the video
+[00:10:25] description. Step number seven is
+[00:10:27] location and schedule. So, if you're
+[00:10:29] advertising to multiple locations and
+[00:10:31] some are underperforming the average,
+[00:10:33] you might just want to stop advertising
+[00:10:34] to those or limit the budget and spend
+[00:10:37] it where you're likely to see better
+[00:10:38] results. A similar continuation of the
+[00:10:40] previous point. And likewise, you can
+[00:10:42] look to introduce an ad schedule or
+[00:10:43] adjust your ad schedule depending on the
+[00:10:45] results that you see. If you
+[00:10:46] consistently see that there are certain
+[00:10:48] times of the day or certain days of the
+[00:10:49] week that underperform others, maybe set
+[00:10:52] up an ad schedule so you only advertise
+[00:10:54] during the times that are most
+[00:10:55] profitable for you. Another way to get
+[00:10:57] your budget to go further. and for you
+[00:10:58] to get significantly better results.
+[00:11:01] Step eight is a frequency and creative
+[00:11:03] fatigue check. Now, this doesn't really
+[00:11:04] apply to search campaigns, but most of
+[00:11:06] the other types of Google ad campaigns
+[00:11:08] that involve a visual element, where
+[00:11:10] it's interruption advertising, you think
+[00:11:11] of most of what's advertised as part of
+[00:11:13] performance max, your display, anything
+[00:11:15] on YouTube, all sorts. You want to make
+[00:11:17] sure that your ad frequency, so how many
+[00:11:20] times an ad is being put in front of the
+[00:11:22] same person again and again, isn't too
+[00:11:24] high. If not, you're going to run into
+[00:11:25] ad fatigue. If you do find that that's
+[00:11:27] an issue and it coincides with a drop
+[00:11:28] off in performance, that's where we look
+[00:11:30] to rotate creatives more often. So,
+[00:11:32] introduce new ad creative, keep things
+[00:11:34] fresh, particularly to that topfunnel
+[00:11:35] audience that's being interrupted that
+[00:11:37] doesn't necessarily have the search
+[00:11:38] intent. This becomes really important.
+[00:11:40] This becomes more important the more you
+[00:11:41] spend or if you've got a smaller
+[00:11:43] audience because that ad frequency
+[00:11:45] density really builds up fast. Okay, so
+[00:11:48] you might be thinking, how often should
+[00:11:49] I do each one of these optimization
+[00:11:51] actions, right? So, light checks we do
+[00:11:54] weekly. These would be things like
+[00:11:56] adjusting budget between various
+[00:11:57] elements, taking a look at the search
+[00:11:59] terms report, adding in the negative
+[00:12:01] keywords, maybe adding some specifically
+[00:12:03] as keywords if they're pouring well, and
+[00:12:05] refreshing some creatives. It's not like
+[00:12:06] a full creative refresh, but maybe
+[00:12:08] adding in some new creators. Then on a
+[00:12:10] monthly basis, we do a deeper
+[00:12:11] optimization. This is going to include
+[00:12:13] things like bidding strategy, adjusting
+[00:12:15] that target rowass or target CPA, maybe
+[00:12:17] going after highv value customers more
+[00:12:19] than than others. This is where we're
+[00:12:21] going to look to refresh audiences, get
+[00:12:22] that data into Google. or if you've got
+[00:12:24] it in external sources, we might be
+[00:12:25] looking to do a full creative refresh
+[00:12:28] once a month. Be a bit more aggressive
+[00:12:30] on getting ads paused and out of there
+[00:12:32] and new ads in. Like I said, that's
+[00:12:34] massively going to depend on the
+[00:12:35] audience. Sometimes you don't need to do
+[00:12:37] a creative refresh for over a year.
+[00:12:38] Other times you need to do it every week
+[00:12:40] because of audience size, budget, and
+[00:12:42] various other factors. But one thing to
+[00:12:44] note on that is that we've got sort of
+[00:12:46] things we do weekly and things we do
+[00:12:47] monthly. We don't have daily tasks. You
+[00:12:50] can easily overoptimize a campaign, be
+[00:12:52] tinkering with things that just gets in
+[00:12:54] the way. Really makes it hard for
+[00:12:55] Google's AI to optimize. You need to let
+[00:12:57] it breathe. You need to let it work out
+[00:12:59] what to do on on its end. And you touch
+[00:13:01] it weekly or monthly depending on the
+[00:13:03] action you're going to take. Now, I
+[00:13:05] briefly mentioned that one of the
+[00:13:06] easiest ways to improve your Google ad
+[00:13:07] results is to get influencers to create
+[00:13:10] your creatives, your ad creatives, your
+[00:13:11] images, your videos for you. Well, I
+[00:13:13] show you exactly how to do that step by
+[00:13:15] step in this video here. Almost no
+[00:13:17] Google advertisers do this, but it's one
+[00:13:19] of the easiest ways to massively improve
+[00:13:21] performance. It can give you a
+[00:13:23] significant competitive advantage
+[00:13:24] because so few of your competitors are
+[00:13:26] doing it. So, if you haven't already, go
+[00:13:27] ahead and check this

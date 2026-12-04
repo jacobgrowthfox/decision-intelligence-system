@@ -1,0 +1,28 @@
+schema_version: 1
+id: src-UBu8_wnIEdc
+video_id: UBu8_wnIEdc
+video_url: https://www.youtube.com/watch?v=UBu8_wnIEdc
+title: Google Ads Optimization Checklist (2026 Edition)
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers: []
+channel: null
+published_on: null
+captured_on: '2026-12-04'
+language: en
+transcript:
+  path: knowledge-base/sources/google-ads-optimization-checklist-2026-edition/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 454
+  sha256: e8c63111b785ac610317876fd72ff74fb1f7c7269eb2175aa83f63ae7fd385e1
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - No separate chapter overview supplied.
+  - Referenced resources and visual evidence were not supplied or retrieved.
+metadata_gaps:
+- Speaker identity, official channel, publication date, and transcript generation method unverified.
+- 2026 Edition is part of the supplied title, not a verified publication date.
+independence_notes: Speaker identity and independence from other collected sources have not been established.
+revision_notes: []

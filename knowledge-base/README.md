@@ -37,6 +37,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [The Old Google Ads Structure Is Dead (Do This in 2027)](sources/the-old-google-ads-structure-is-dead-do-this-in-2027/README.md) — collected only; transcript, metadata, and six chapter anchors.
 
+- [Google Ads Bidding Strategies: The Only Guide You'll Ever Need (With Free Cheat Sheet)](sources/google-ads-bidding-strategies-the-only-guide-youll-ever-need-with-free-cheat-sheet/README.md) — collected only; approximately three years old per user, freshness review required.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

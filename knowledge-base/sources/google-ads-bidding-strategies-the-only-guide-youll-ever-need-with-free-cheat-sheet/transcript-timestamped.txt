@@ -1,0 +1,630 @@
+[00:00:00] hey this is Austin from grow my ads and
+[00:00:01] in today's video I'm going to talk about
+[00:00:03] a very important topic and that's bid
+[00:00:05] strategies I have seen accounts get
+[00:00:08] completely wrecked cuz they chose the
+[00:00:10] incorrect bid strategy at the incorrect
+[00:00:13] time so I've built a complete cheat
+[00:00:15] sheet it breaks down different bid
+[00:00:18] strategies that you can choose from I'm
+[00:00:20] going to go through each one of those
+[00:00:22] what they are when to use them I'm going
+[00:00:24] to give you scenarios what do you do for
+[00:00:26] a brand new account what do you do for a
+[00:00:27] brand new campaign what do you do for an
+[00:00:30] existing count with lots of data but
+[00:00:32] you're building out a brand new campaign
+[00:00:35] I've got all those scenarios broken out
+[00:00:36] I'm going to give you a complete guide
+[00:00:38] on how to navigate all those bit
+[00:00:39] strategies and I'm going to show you a
+[00:00:41] real life case inside of an account
+[00:00:44] where they made the incorrect bid
+[00:00:46] strategy at the incorrect time and it
+[00:00:48] completely wiped them out hopefully this
+[00:00:51] video will help you scale correctly with
+[00:00:54] with bid optimizations and not wipe you
+[00:00:57] out like the case said I'm going to show
+[00:00:59] you let's Dive In
+[00:01:03] in before we get into the nitty-gritty
+[00:01:06] of all the different bid strategies none
+[00:01:08] of that's going to matter if you have a
+[00:01:10] broken foundation so number one
+[00:01:13] Foundation bidding is not going to fix a
+[00:01:15] broken account or broken strategy what
+[00:01:18] is more important than the bidding is
+[00:01:22] proper account structure offer is your
+[00:01:25] conversion tracking set up correctly are
+[00:01:27] you utilizing the right keywords website
+[00:01:30] ux can you do you actually even convert
+[00:01:32] right now do you have a terrible slow
+[00:01:34] website or your checkout process is
+[00:01:36] horrendous and budget do you even have
+[00:01:40] the budget to make this work in a lot of
+[00:01:43] cases for smaller Spenders they just
+[00:01:44] don't and so all of that is important
+[00:01:47] I've talked to many people over my years
+[00:01:50] and they think bidding somehow is
+[00:01:52] magically going to make a uh broken
+[00:01:55] account foundation work it's not the
+[00:01:57] case you have to have all of these p
+[00:01:59] pieces in place and set up correctly
+[00:02:02] before bidding even going to work for
+[00:02:04] you all bidding is is a tool to dial in
+[00:02:09] the math to hit your goal usually that's
+[00:02:11] going to be some form of a profit goal
+[00:02:14] so bidding is not some magic solution to
+[00:02:17] make an account work bidding just steers
+[00:02:19] the ship once you have the ship built
+[00:02:21] correctly the ultimate goal of bidding
+[00:02:25] is to get your campaigns to 30 plus
+[00:02:28] conversions in a 30day time frame so why
+[00:02:32] is that years ago I can remember now
+[00:02:35] I've been in this game a little too long
+[00:02:37] you would manually bid a keyword so if I
+[00:02:39] had a keyword let's say plumbers St Pete
+[00:02:43] Florida and I put a $50 bid on that I
+[00:02:46] would be paying about $50 or in the
+[00:02:49] variance of that very small uh you know
+[00:02:52] percent difference there up or down but
+[00:02:55] I'm saying Hey I want to pay 50 for this
+[00:02:57] that was through manual bidding it
+[00:02:59] worked wonderfully
+[00:03:00] fast forward today smart bidding is the
+[00:03:05] absolute necessary bidding strategy that
+[00:03:09] you're going to need in order to really
+[00:03:10] scale a campaign it just works
+[00:03:12] wonderfully years ago was horrendous but
+[00:03:16] Google's Auto uh algorithm has really
+[00:03:18] improved over the years and so if you're
+[00:03:20] not utilizing smart bidding today you
+[00:03:22] are losing out uh it works in 98% of the
+[00:03:26] cases that we can get campaigns dialed
+[00:03:28] in on so your goal actually is to get
+[00:03:30] your
+[00:03:31] campaign dialed in to start utilizing
+[00:03:34] smart bidding so why do you need 30
+[00:03:37] conversions that is just what we have
+[00:03:39] found you may see people say lower or
+[00:03:41] higher I've heard 50 I've heard 100 but
+[00:03:44] 30 to me like one conversion a day for
+[00:03:47] about 30 days if you can make that
+[00:03:49] happen then the smart bidding seems to
+[00:03:52] behave how you would like to if you have
+[00:03:55] less than 30 and you try to flick over
+[00:03:57] to a Smart bidding strategy normally
+[00:04:00] what happens is the campaign suffocates
+[00:04:02] out you'll you'll hear me say suffocate
+[00:04:04] a lot when talking about that it tries
+[00:04:06] to go get you a conversion and clicks
+[00:04:09] and all a sudden you just start seeing
+[00:04:10] this decrease in Impressions and clicks
+[00:04:12] and pretty soon the thing flatlines it's
+[00:04:14] a dead patient at that point and so you
+[00:04:17] have to your job in the beginning is to
+[00:04:20] get that conversion data in even if it's
+[00:04:23] unprofitable you just want to get those
+[00:04:25] 30 conversions so you can start
+[00:04:27] utilizing a smart bid strategy whether
+[00:04:29] that's a maximized conversion or
+[00:04:31] conversion value with a cap which we'll
+[00:04:33] talk about and then you start massaging
+[00:04:36] the campaign
+[00:04:39] into the profit range that you need it
+[00:04:41] to be and so i' I'll give you some
+[00:04:43] examples of that but just to start that
+[00:04:46] is the number one thing you should be
+[00:04:47] working on is how do I get volume of
+[00:04:51] conversions consistent volume so 30 plus
+[00:04:55] in a 30-day time frame is what you're
+[00:04:57] looking at so and I do make a little
+[00:04:59] note here you don't have to hit 30
+[00:05:01] conversions per month to successfully
+[00:05:03] make Google ads
+[00:05:05] work but it just makes the game way
+[00:05:07] harder we do have uh some B2B which is
+[00:05:11] like low low volume on conversions we
+[00:05:14] have some B2B uh clients that we uh
+[00:05:17] successfully use Google ads for and in
+[00:05:21] some cases we are using smart bidding
+[00:05:22] still and and it is working it's just
+[00:05:25] very finicky when things go wrong so if
+[00:05:28] you have like a dead week where you just
+[00:05:30] don't get any conversion volume all of a
+[00:05:32] sudden the smart bidding be acts up and
+[00:05:34] so smart bidding is super finicky that's
+[00:05:36] why consistency and volume of
+[00:05:38] conversions is the most important CU
+[00:05:41] then you can work with it but when you
+[00:05:43] have low volume it's just it's really
+[00:05:45] hard to make work so I am not saying
+[00:05:48] there's not an account out there that
+[00:05:50] has less than 30 conversions that isn't
+[00:05:52] using successfully smart bidding
+[00:05:54] strategies not saying that's the case
+[00:05:57] however from our experience of managing
+[00:05:59] millions of dollars of AD spend per
+[00:06:01] month we see that you definitely have to
+[00:06:04] be within that 30 uh plus per range of
+[00:06:06] conversions on an campaign that's one
+[00:06:08] individual campaign in order for the
+[00:06:10] smart bidding to behave in a way that
+[00:06:12] makes it easy to manage and optimize
+[00:06:15] okay so let's talk about the different
+[00:06:17] bid strategies I'm going to go into some
+[00:06:19] scenarios with you so we have built uh
+[00:06:21] this bidding cheat sheet table it gives
+[00:06:24] you all the different strategies here
+[00:06:26] you'll see inside of an account I'll
+[00:06:28] just hop in into one real quick for
+[00:06:31] you okay so I am inside of a campaign
+[00:06:36] I'm inside the settings here and if you
+[00:06:39] go to the section called bidding this is
+[00:06:40] where you would actually choose the bid
+[00:06:41] strategy right so we have maximized
+[00:06:43] clicks you have maximized conversions
+[00:06:45] you have maximized conversion value you
+[00:06:47] have Target impression share and then
+[00:06:48] you have manual CPC so here when I say
+[00:06:50] smart bidding it's these right here Max
+[00:06:53] clicks Max conversions max conversion
+[00:06:55] value Target impression share they're
+[00:06:57] labeled automated bid strategy so you're
+[00:06:59] leaning into to Google's smart bidding
+[00:07:02] you're leaning into their Automation and
+[00:07:05] their algorithm manual is more like you
+[00:07:09] choosing hey I want to pay $5 and so
+[00:07:12] it's kind of an outdated bid strategy at
+[00:07:14] this point but we still use it today I'm
+[00:07:16] going to give you those cases so just
+[00:07:19] heads up when I say smart bidding I'm
+[00:07:20] talking about this these automated bid
+[00:07:22] strategies here all right flicking back
+[00:07:24] to the cheat sheet so we have all the
+[00:07:26] bid strategies broken out
+[00:07:30] all about them I'm not going to read
+[00:07:31] through this for you and then when to
+[00:07:33] use so let's start with a brand new
+[00:07:37] account what do you do on a brand new
+[00:07:40] account you've never ran ads before what
+[00:07:42] is the bid strategy you should be
+[00:07:44] utilizing all right number one if you're
+[00:07:46] launching a brand new account with no
+[00:07:48] historical data your only goal is to get
+[00:07:52] conversions for get profit you will not
+[00:07:54] be profitable it's just not going to
+[00:07:56] happen when we have brand new accounts
+[00:07:58] come to us which at at this point we
+[00:07:59] rarely take on but if it's brand new I
+[00:08:02] always tell them look you're going to
+[00:08:04] spend minimum of 90 days buying data I
+[00:08:08] like to use the word invest invest in
+[00:08:10] that data just to see can we even make
+[00:08:13] this work for us long term that 90day
+[00:08:16] first 90-day period of a brand new
+[00:08:17] account all it is is investing in
+[00:08:20] getting data so your goal during that is
+[00:08:22] just to get conversion volume going
+[00:08:24] you're not going to be profitable
+[00:08:26] normally we have made it happen in in
+[00:08:28] some special case but usually it's just
+[00:08:30] not going to in some cases I'm like it's
+[00:08:32] going to take you 6 months probably to
+[00:08:33] dial this in but 90 days has usually
+[00:08:35] been a safe time frame to use I think
+[00:08:40] most agencies are probably going to tell
+[00:08:41] you the same and so a win for a brand
+[00:08:44] new account is after 90 days you have
+[00:08:48] enough conversion data to feel confident
+[00:08:51] that you can actually make this work and
+[00:08:53] you've got enough conversion data that
+[00:08:54] you're now utilizing smart bidding so
+[00:08:57] why do I say now utilize smart bidding
+[00:08:59] it's because you want to start with
+[00:09:01] manual CPC bidding turn enhanced
+[00:09:04] conversions off or if you've got a lot
+[00:09:08] of budget to work with and you just want
+[00:09:11] to get that conversion data and you want
+[00:09:12] to get a lot of clicks quickly then
+[00:09:15] start with a Max click bid strategy with
+[00:09:18] no bid cap and so I'm going to show you
+[00:09:21] again I'm going to hop into uh those
+[00:09:24] settings so if this were a brand new
+[00:09:26] account a brand new campaign I'm setting
+[00:09:28] up I would actually be using manual CPC
+[00:09:32] bid strategy here you see this piece
+[00:09:34] this is the enhanced CPC so enhanced CPC
+[00:09:37] is utilizing a bit of smart bidding so
+[00:09:40] I'm actually when I start a brand new
+[00:09:42] campaign on a brand new account I start
+[00:09:45] with manual CPC and then I do not turn
+[00:09:48] on enhanced CPC what enhanced CPC does
+[00:09:51] is it can help uh Google will basically
+[00:09:54] have the ability to increase your bid so
+[00:09:57] let's say you give it a $10 manual CPC
+[00:09:59] bid and then you have enhanced CPC on it
+[00:10:01] gives you're giving Google the ability
+[00:10:03] to bid more than $10 for what they
+[00:10:07] believe is a higher converting click
+[00:10:10] however if you're a brand new account
+[00:10:13] there is no conversion debt for that to
+[00:10:15] work so there's no point of even turning
+[00:10:17] it on so brand new account start with
+[00:10:21] manual
+[00:10:22] CPC turn off enhanced CPC uh when you
+[00:10:25] first get going then back to the sheet
+[00:10:29] here how do you even
+[00:10:31] determine your initial
+[00:10:34] bid okay so people in my opinion
+[00:10:38] overthink this there is no perfect
+[00:10:40] starting bid you just got to start
+[00:10:42] bidding you got to get out there and
+[00:10:44] start getting some action and so this
+[00:10:46] kind of goes back to Foundation you need
+[00:10:48] to do proper keyword research I will
+[00:10:50] create a keyword research uh video in
+[00:10:53] the future we do have a full post on it
+[00:10:56] on our website of link to on how to do
+[00:10:58] keyword read research but again I I will
+[00:11:00] do a video for everyone in the future on
+[00:11:02] that and then link it here uh when that
+[00:11:05] time comes but basically what you want
+[00:11:07] to do is if Google shows a keyword CPC
+[00:11:10] it's going to be $10 on the low end or
+[00:11:12] 30 on the high then just kind of find
+[00:11:15] the median there and start there so I'm
+[00:11:17] going to hop into Keyword Planner tool
+[00:11:20] here all right so I'm inside of the
+[00:11:23] Keyword Planner tool uh inside of a
+[00:11:26] Google ads account I put plumber near me
+[00:11:29] I'm inside of targeting St Petersburg
+[00:11:31] Florida and here it starts giving you
+[00:11:34] some data so this would be a part of the
+[00:11:35] keyword research process but you see top
+[00:11:37] of page bid low range for plumber near
+[00:11:40] me is $36 top of page high range is$ 113
+[00:11:45] as I said there is no perfect bid in the
+[00:11:48] beginning you just want to get some
+[00:11:49] action going and so I normally would
+[00:11:53] start somewhere in the median between
+[00:11:55] these two numbers so you know depends on
+[00:11:58] how conservative or aggressive you want
+[00:11:59] to be in this case though just using
+[00:12:02] like a normal sort of situation I
+[00:12:04] probably would choose a bid 50 to $70
+[00:12:08] range and I would start there I would
+[00:12:11] see what the data shows over the next
+[00:12:12] few days reassess and then make
+[00:12:15] adjustments from there but this is where
+[00:12:17] you start you're going to need to get
+[00:12:19] some action going and again forget
+[00:12:21] profitability on a brand new account you
+[00:12:24] just want to start here and look at
+[00:12:26] getting on the top of the page if you're
+[00:12:28] on the bottom if you go way too low you
+[00:12:30] want to be way too conservative you're
+[00:12:32] just not going to get any action it's
+[00:12:33] going to take forever so median of these
+[00:12:36] numbers usually is a good play to get
+[00:12:38] going okay another thing you need to be
+[00:12:41] uh aware of do you even have the budget
+[00:12:43] to make Google ads work I just showed
+[00:12:44] you an example of a plumber in St
+[00:12:46] Petersburg and clicks start at the
+[00:12:49] bottom of $36 just to be on the top page
+[00:12:52] bottom 36 highend was over a 100 all
+[00:12:55] right so if you're starting and you only
+[00:12:57] have $1,000 per month not saying there
+[00:13:00] aren't plumbers out there who make
+[00:13:01] $1,000 per month work I'm just saying
+[00:13:03] it's extremely hard when you're paying
+[00:13:06] $50 a click or $100 a click and you only
+[00:13:10] have $1,000 per month so this goes back
+[00:13:12] to Foundation you must have the budget
+[00:13:15] to even make this work cuz how are you
+[00:13:17] going to get 30 conversions if you only
+[00:13:20] have $1,000 per month and you're paying
+[00:13:22] $50 to $100 per click you're not so
+[00:13:24] usually what happens in those cases is
+[00:13:26] you spend 3 months spending $11,000 per
+[00:13:30] month and then you have no data you do
+[00:13:32] you you have not enough data to make any
+[00:13:34] judgment calls so budget is very
+[00:13:37] important when it comes to your bidding
+[00:13:40] because do you even have the budget to
+[00:13:43] get the volume of conversions you would
+[00:13:45] want to make smart smart bidding work
+[00:13:47] again I'm not saying you can't
+[00:13:49] successfully advertise for $1,000 per
+[00:13:51] month it's going to vary depending on
+[00:13:52] your industry depending on the bids it
+[00:13:55] takes to even operate uh in some of
+[00:13:58] those spaces so like I would say
+[00:13:59] personal injury I use an example here if
+[00:14:03] you're in personal injury $11,000 per
+[00:14:05] month is not going to do anything for
+[00:14:07] you those clicks are all a $100 plus and
+[00:14:10] so what are you going to get 10 clicks
+[00:14:13] and and try to make that work it's just
+[00:14:14] not going to happen and so you're just
+[00:14:17] not going to get the heat that you need
+[00:14:19] in order to make it happen so put that
+[00:14:22] tidbit in there you need to have the
+[00:14:24] correct budget first before you even
+[00:14:26] think about uh uh bid iies because if
+[00:14:29] you don't have the budget then you're
+[00:14:30] never going to be able to get to some of
+[00:14:32] the smart bid strategies that you're
+[00:14:33] going to want to utilize to help scale
+[00:14:35] uh an account okay bidding for an
+[00:14:38] existing account uh what do you do in
+[00:14:40] this case this is actually simple or at
+[00:14:43] least keep it simple a lot of people
+[00:14:44] will over complicate this if you have
+[00:14:46] data to work off you don't really have
+[00:14:48] to go too crazy with this so if you're
+[00:14:50] getting the 30 plus conversions in a
+[00:14:52] campaign you've got the
+[00:14:54] volume it's now time to start utilizing
+[00:14:57] smart bidding if if you're not currently
+[00:14:59] so you can start moving to a maximized
+[00:15:01] conversion with a TCP uh a cap if you're
+[00:15:04] going after a cost per acquisition goal
+[00:15:06] or a max conversion value bid strategy
+[00:15:09] with a t- row as cap if you have a
+[00:15:11] return on ad spin goal so what tcpa t
+[00:15:16] cap should you set initially well you
+[00:15:18] can't force smart bidding to make the
+[00:15:20] impossible happen you have to work with
+[00:15:22] what it's getting and then you massage
+[00:15:24] it over time so for an example clients
+[00:15:27] an electrician our goal is $100 CPA our
+[00:15:31] campaign electrician General this is
+[00:15:33] targeting just general electrician uh
+[00:15:35] keywords conversions over the last 30
+[00:15:38] days 50 all right we've got the volume
+[00:15:40] we've got plenty of volume there for the
+[00:15:43] smart bidding to to to work CPA last 30
+[00:15:46] days 120 all right so we're $20 over the
+[00:15:50] goal of
+[00:15:52] 100 current bid strategy is set to a max
+[00:15:55] conversion with no CPA cap so we have
+[00:15:58] maximum conversions we're telling Google
+[00:15:59] just go get conversions for us and it's
+[00:16:02] got 50 for us in the last 30 days but
+[00:16:04] it's high it's too high we're
+[00:16:06] unprofitable right now by $20 so what do
+[00:16:09] you do well I've seen in many cases a
+[00:16:12] lot of people just go in and they try to
+[00:16:15] set it to a $100 CPA cuz that's their
+[00:16:18] goal even though it's not quite hitting
+[00:16:20] 100 for them and then it just doesn't
+[00:16:22] work volume dies off and so in this case
+[00:16:27] what you're going to want to do is flick
+[00:16:29] over to a targeted CPA bid strategy the
+[00:16:32] maximized conversion with a with a cap
+[00:16:34] so if I'm inside of an actual campaign
+[00:16:38] let's go to that all right so I'm inside
+[00:16:40] of a campaign here where I would be
+[00:16:42] setting the bidding here for this
+[00:16:44] example so I would be choosing Max
+[00:16:48] conversions but now you see the setting
+[00:16:50] set a Target cost per acquisition this
+[00:16:53] is where I would be setting this number
+[00:16:55] so in this case I think I'd be at a 110
+[00:16:58] based off the scenario I was talking
+[00:16:59] about with the electrician so why did I
+[00:17:01] choose 110 because we're averaging 120
+[00:17:05] my goal is 100 I can't just force it to
+[00:17:08] 100 so what I like to normally do is set
+[00:17:11] it to Target CPA around what the average
+[00:17:14] is but then decrease it by about 10% so
+[00:17:17] I'm forcing the smart bidding to to
+[00:17:19] improve what it was getting in the last
+[00:17:21] 30 days but I'm not trying to make it
+[00:17:24] make the impossible happen in this case
+[00:17:26] I'm probably going to be yeah 12 20 to
+[00:17:28] 112 range when I first set this then let
+[00:17:31] it run for about a week or two analyze
+[00:17:34] the data are you satisfied with the
+[00:17:35] volume you're still getting is the CPA
+[00:17:39] trending in this range that you set the
+[00:17:41] CPA cap to if yes then you can start
+[00:17:45] nudging your CPA down again I'm
+[00:17:48] recommending increments of 10 to 20% you
+[00:17:50] don't want big swings big swings do not
+[00:17:53] work well with smart bidding so uh after
+[00:17:55] a week or two let's say I'm hitting 112
+[00:17:58] or or whatever my goal was set to I
+[00:18:00] would actually feel comfortable then
+[00:18:02] moving it down to $100 CPA so that's why
+[00:18:05] you know when we're talking to clients
+[00:18:06] and we have at a campaign like this
+[00:18:09] they're saying well it's unprofitable
+[00:18:10] they saying give it some time it's going
+[00:18:12] to it's going to take a few weeks could
+[00:18:14] take 30 days give it some time we have
+[00:18:16] to work our way to profitability you
+[00:18:18] can't just force it otherwise what
+[00:18:20] happens is you're going to kill volume
+[00:18:22] let me show you an exact example of an
+[00:18:24] account that made the wrong bid change
+[00:18:26] and it killed volume
+[00:18:28] okay I am inside of an account that
+[00:18:32] absolutely wrecked their account by
+[00:18:33] making the wrong bid strategy change so
+[00:18:36] you'll see before September 20th of 2023
+[00:18:42] they were getting some decent conversion
+[00:18:43] volume they were getting uh you know two
+[00:18:46] to five conversions a day their their
+[00:18:49] average CPA here is around $50 well what
+[00:18:52] happened things just kind of Tanked out
+[00:18:54] um you know if I look at this from a
+[00:18:55] weekly standpoint and just you do not
+[00:18:58] want to see this with your conversions
+[00:19:01] so what happened well here's what
+[00:19:03] happened if I go to you see how the cost
+[00:19:06] drop too if I go to
+[00:19:10] Impressions and I go to uh
+[00:19:15] clicks this thing just completely
+[00:19:18] collapsed Google stopped giving us any
+[00:19:21] Impressions it was you know in the
+[00:19:23] hundreds per day and it was below 100
+[00:19:26] per day then after the bid change was
+[00:19:28] made so what exactly happened they
+[00:19:32] changed the bid
+[00:19:34] strategy too low so they were getting a
+[00:19:37] $50 CPA and they just all of a sudden
+[00:19:40] set that CPA goal to half that so they
+[00:19:42] were down to a $25 CPA it killed the
+[00:19:46] campaign it completely suffocated out
+[00:19:48] because Google the smart bidding did not
+[00:19:51] have any historical data to work off of
+[00:19:54] where it could just magically cut your
+[00:19:55] CPA in half so what did it do it it
+[00:19:58] killed the volume of the campaign I've
+[00:20:00] seen this time and time again you cannot
+[00:20:03] make big swings on your bid changes so
+[00:20:06] if you're hitting a 50 CPA and you want
+[00:20:09] to start working it down to a 25 first
+[00:20:11] you got to you got to see if is that
+[00:20:13] even possible look at your average cpcs
+[00:20:15] look at your conversion rate Etc in this
+[00:20:16] case it's not even possible to hit a $25
+[00:20:19] CPA but if you were trying to move from
+[00:20:22] 50 to 25 do it in 10% increments down so
+[00:20:25] go from 50 to maybe 4 5 or 40 if you're
+[00:20:29] being aggressive then what happens after
+[00:20:32] a week or two weeks of making that
+[00:20:34] change is volume good the CPA still good
+[00:20:38] then start working it further what
+[00:20:40] happens though eventually if you're
+[00:20:41] trying to go too low you're trying to
+[00:20:42] squeeze too much efficiency is all of a
+[00:20:45] sudden the smart bidding just goes nope
+[00:20:47] can't get that for you drops it'll give
+[00:20:49] you like 10 Impressions a couple clicks
+[00:20:51] the campaign's dead at that point and
+[00:20:53] you have to revive it that's exactly
+[00:20:55] what happened uh in this case all right
+[00:20:58] bidding for a brand new campaign inside
+[00:21:01] existing accounts so you have an account
+[00:21:02] it's already running you've got plenty
+[00:21:04] of historical data can you just go
+[00:21:07] straight into using smart bidding for
+[00:21:08] this brand new campaign well yes and no
+[00:21:11] if the campaign is bidding on keywords
+[00:21:14] that you have already been bidding on or
+[00:21:17] getting an existing campaign so a
+[00:21:19] dynamic search ad campaign or maybe it's
+[00:21:21] another search campaign and you're now
+[00:21:23] segmenting into another new campaign for
+[00:21:26] those type of terms then you technically
+[00:21:28] can just start with smart bidding from
+[00:21:30] the jump so using the plumber example or
+[00:21:33] electrician example up here if I had a
+[00:21:36] new campaign I was building out and I I
+[00:21:38] was taking some of these electrician
+[00:21:40] keywords here and to build a new one out
+[00:21:42] I could build a new campaign and flick
+[00:21:45] it to a $100 CPA bid strategy right from
+[00:21:48] the get-go and Google usually will work
+[00:21:51] with that it's got enough data points in
+[00:21:53] the account on those Search
+[00:21:55] terms if it doesn't work then flick over
+[00:21:58] to like a Max conversions get the
+[00:22:00] conversion data in again you have an
+[00:22:02] account with conversion data historical
+[00:22:04] conversion data so you can start this
+[00:22:05] brand new campaign off utilizing at
+[00:22:07] least a max conversion bid strategy or
+[00:22:09] conversion value depending on what your
+[00:22:11] goal is at that time then once you get
+[00:22:14] the conversion data in then you flick
+[00:22:15] back over to a a CPA uh or TR as
+[00:22:18] depending on what strategy you're
+[00:22:20] using again if you're a brand new
+[00:22:22] account though you have no historical
+[00:22:24] data that's why you can't just switch to
+[00:22:26] a max conversion strategy right away
+[00:22:28] because it has no conversion data to
+[00:22:29] even work off of all right what do you
+[00:22:31] do though on a brand new campaign for
+[00:22:33] brand new keywords let's say you're
+[00:22:34] you're launching a new product category
+[00:22:37] and these are keywords you've never ran
+[00:22:40] before in the account there's no data
+[00:22:42] whatsoever in your account for these
+[00:22:45] type of keywords it doesn't matter if
+[00:22:46] you're spending $100,000 per month you
+[00:22:49] have to now treat these as almost like a
+[00:22:51] brand new account so in this particular
+[00:22:53] case a brand new campaign with brand new
+[00:22:55] keywords inside of an existing account
+[00:22:58] start with manual bidding or Max click
+[00:23:01] bidding with whatever cap that you would
+[00:23:03] want to set so there are several
+[00:23:07] scenarios for you on on the bid
+[00:23:09] strategies here's the cheat sheet we
+[00:23:12] give you about them and when to use I
+[00:23:15] don't think I need to read through all
+[00:23:16] of those but just to recap if you're a
+[00:23:19] brand new account start with manual
+[00:23:21] bidding or Max clicks depending on how
+[00:23:23] aggressive you want to get and your only
+[00:23:25] goal is to start getting conversion
+[00:23:26] volume to EV eventually start utilizing
+[00:23:29] smart bidding if you're utilizing smart
+[00:23:31] bidding then you want
+[00:23:34] to eventually dial in your goal whether
+[00:23:37] that's a CPA goal or roas goal so how do
+[00:23:41] you get there well you can't just
+[00:23:43] magically flick it over to your goal if
+[00:23:46] your campaign historically hasn't been
+[00:23:47] hitting your goal so use the average of
+[00:23:50] the last 30 days the campaign's been
+[00:23:52] hitting so again we used the electrician
+[00:23:54] example in this account in the last 30
+[00:23:57] days I had 50 conversions at $120 CPA I
+[00:24:00] would flick over to a max conversion
+[00:24:03] with a CPA cap of 120 let that run for a
+[00:24:06] few weeks then start decreasing my CPA
+[00:24:09] down to eventually hit my goal of $100
+[00:24:12] do the vice versa if you're using a
+[00:24:13] targeted Raz goal so instead of CPA
+[00:24:16] you're just now playing around with Raz
+[00:24:18] numbers there but start with the average
+[00:24:20] of the campaign then work your way down
+[00:24:23] to dial in the profitability of it but
+[00:24:25] you can't just magically set it to what
+[00:24:29] your profit number is and hope that
+[00:24:31] Google will just make it happen you're
+[00:24:33] going to end up with the case that I
+[00:24:34] showed you where the campaign just
+[00:24:36] suffocates completely out I've also
+[00:24:38] included a bid adjustment cheat sheet
+[00:24:40] here this is uh from Optimizer I linked
+[00:24:42] to him to give them credit this just
+[00:24:44] shows you what bid strategy you're using
+[00:24:47] and what bid adjustments can you make at
+[00:24:50] like the at uh device level ad schedule
+[00:24:52] audience Etc put that in there though
+[00:24:55] just in case you're uh looking at bit
+[00:24:56] adjustments I'm not going to go go fully
+[00:24:58] into making bid adjustments here but
+[00:25:00] just know if you're utilizing some of
+[00:25:01] the smart bid strategies bid adjustments
+[00:25:03] don't do anything for those so this is a
+[00:25:06] good reference to have in this cheat
+[00:25:07] sheet as well all right there you go
+[00:25:10] there's a breakdown of the bid
+[00:25:12] strategies what bid strategy use when
+[00:25:15] when not to use a bid strategy I even
+[00:25:17] show you a case of an account that got
+[00:25:19] completely wiped out because they used
+[00:25:20] the wrong bid strategy at the wrong time
+[00:25:24] I hope I prevent you from making that
+[00:25:26] change I hope I make you some money make
+[00:25:28] sure to subscribe and I'll see you on
+[00:25:29] the next
+[00:25:39] video

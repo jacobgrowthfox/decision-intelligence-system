@@ -1,0 +1,52 @@
+schema_version: 1
+id: src-IKLR3z0dtgs
+video_id: IKLR3z0dtgs
+video_url: https://www.youtube.com/watch?v=IKLR3z0dtgs
+title: 'Google Ads Bidding Strategies: The Only Guide You''ll Ever Need (With Free Cheat Sheet)'
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers:
+- name: Austin (surname unverified)
+  expertise_evidence: Introduces himself as Austin from Grow My Ads in the supplied transcript; independently
+    unverified.
+channel: Grow My Ads (transcript self-identification; official channel not independently verified)
+published_on: null
+captured_on: '2026-12-04'
+language: en
+age_note:
+  description: Approximately three years old, as reported by the user at collection time.
+  reported_on: '2026-12-04'
+  provenance: User-provided approximate age; exact publication date unverified.
+freshness_review:
+  status: required_before_knowledge_validation
+  reason: Historical bidding advice may reference changed or retired strategies, eligibility, thresholds,
+    or bid-adjustment behavior.
+  instructions: During the later deep-dive, compare time-sensitive guidance with current official documentation
+    and newer sources. Preserve historical advice as attributed source material; do not silently modernize
+    the transcript.
+transcript:
+  path: knowledge-base/sources/google-ads-bidding-strategies-the-only-guide-youll-ever-need-with-free-cheat-sheet/transcript.txt
+  method: supplied transcript
+  timestamps_available: false
+  sha256: 9efaa9b40616630f2c19b720dc3e01c1114242b485a30b00de1b5e27e3e65d28
+  limitations:
+  - Original text preserved, including apparent recognition errors.
+  - Referenced free cheat sheet and visual account evidence were not supplied or retrieved.
+  - Original untimed transcript retained; a separately supplied timestamped version is available.
+metadata_gaps:
+- Exact publication date, surname, official channel, and transcript generation method unverified.
+independence_notes: Same self-identified first name and organization as source src-PPDBldQMWc0; do not
+  count as an independent expert without further verification.
+revision_notes:
+- Added user-supplied timestamped transcript and 13 chapter anchors; original untimed transcript preserved.
+timestamped_transcript:
+  path: knowledge-base/sources/google-ads-bidding-strategies-the-only-guide-youll-ever-need-with-free-cheat-sheet/transcript-timestamped.txt
+  method: separately supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 630
+  sha256: 3f7b87d4cceb3ab9313116297dfa15a3a15d304a73e47c6512a8c19b418d0597
+  preferred_for_future_citations: true
+  limitations:
+  - Timing and wording not independently verified against playback.
+  - Timestamped and untimed versions preserved separately; equivalence not assumed.

@@ -34,3 +34,9 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 ## Imported sources
 
 - [How to ACTUALLY Optimize Google Ads (Ultimate Checklist)](sources/how-to-actually-optimize-google-ads-ultimate-checklist/README.md) — 33 draft scenarios, four single-source hypotheses, and six proposed diagnostic review actions.
+
+- [The Old Google Ads Structure Is Dead (Do This in 2027)](sources/the-old-google-ads-structure-is-dead-do-this-in-2027/README.md) — collected only; transcript, metadata, and six chapter anchors.
+
+## Current collection phase
+
+Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

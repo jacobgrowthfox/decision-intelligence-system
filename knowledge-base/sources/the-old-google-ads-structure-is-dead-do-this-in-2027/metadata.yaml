@@ -1,0 +1,32 @@
+schema_version: 1
+id: src-F4RMNthmyLk
+video_id: F4RMNthmyLk
+video_url: https://www.youtube.com/watch?v=F4RMNthmyLk
+title: The Old Google Ads Structure Is Dead (Do This in 2027)
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers:
+- name: Aaron Young
+  expertise_evidence: Self-identifies as Aaron Young from Define Digital Academy at the end of the supplied
+    transcript; independently unverified.
+channel: Define Digital Academy (self-identification in transcript; official channel not independently
+  verified)
+published_on: null
+captured_on: '2026-12-04'
+language: en
+transcript:
+  path: knowledge-base/sources/the-old-google-ads-structure-is-dead-do-this-in-2027/transcript.txt
+  method: supplied transcript
+  timestamps_available: false
+  sha256: 6546ea23c9cbdf2a9b9cb94a9e42885e9c1eac79769a1ff9396d6f4eefb08f21
+  limitations:
+  - Preserved original wording, including apparent recognition errors.
+  - No embedded cue timestamps; supplied chapter navigation anchors are stored separately.
+  - Video playback, linked research, claimed data analysis, and current platform behavior were not independently
+    checked.
+metadata_gaps:
+- Publication date and transcript generation method unknown.
+- The 2027 wording is part of the supplied title and transcript; it does not establish publication date.
+independence_notes: Separate video with a different self-identified speaker from the first source; independence
+  and affiliations not investigated.
+revision_notes: []

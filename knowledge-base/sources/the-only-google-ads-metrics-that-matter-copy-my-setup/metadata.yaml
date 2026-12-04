@@ -1,0 +1,27 @@
+schema_version: 1
+id: src-_ohVgj5mIyA
+video_id: _ohVgj5mIyA
+video_url: https://www.youtube.com/watch?v=_ohVgj5mIyA
+title: The ONLY Google Ads Metrics That Matter (Copy My Setup)
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers: []
+channel: null
+published_on: null
+captured_on: '2026-12-05'
+language: en
+transcript:
+  path: knowledge-base/sources/the-only-google-ads-metrics-that-matter-copy-my-setup/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 628
+  sha256: d6b9fcb51452238068b3dec31a1e676db9a94a3be25673bbca2f4f3fef23134c
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - No separate chapter overview supplied.
+  - Visual account setup, linked videos, and platform claims have not been independently checked.
+metadata_gaps:
+- Speaker identity, official channel, exact publication date, and transcript generation method unverified.
+independence_notes: Speaker identity and independence from other collected sources have not been established.
+revision_notes: []

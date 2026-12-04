@@ -1,0 +1,628 @@
+[00:00:00] Knowing which Google Ads metrics matter
+[00:00:01] and which don't is incredibly important
+[00:00:03] because if you try to optimize your
+[00:00:04] Google Ad campaigns around the wrong
+[00:00:06] metrics, you can easily wreck your
+[00:00:08] results. In this video, I'll show you
+[00:00:09] which metrics actually matter, which you
+[00:00:11] can safely ignore, and I'll show you my
+[00:00:13] exact setup in an account. Okay, so
+[00:00:15] here's how I like to have things set up
+[00:00:17] and the metrics that I like to use by
+[00:00:19] default. Now, of course, there are
+[00:00:20] certain things I will pull in for
+[00:00:22] specific use cases, but I'm going to
+[00:00:23] give you like the default approach. I'm
+[00:00:25] going to run through the different
+[00:00:26] column options, why I look at each one,
+[00:00:28] why I think it's useful. And then after
+[00:00:30] that, I'm going to run through how I
+[00:00:32] would tackle analyzing the data, looking
+[00:00:34] at the metrics in order. And it's
+[00:00:37] really, really, really important that
+[00:00:39] you do this in order. If you don't, I
+[00:00:41] see it so often where advertisers will
+[00:00:42] ruin their results because they're
+[00:00:44] prioritizing the wrong things first,
+[00:00:46] drawing the wrong conclusions, and
+[00:00:47] making incorrect decisions based off of
+[00:00:49] it. So really important. I cannot
+[00:00:51] overstate that that you get this in the
+[00:00:53] right order. Anyway, so let's have a
+[00:00:54] look at the the data. Like I said, this
+[00:00:56] is a real live ad account for a client.
+[00:00:58] And if we scroll all the way over, we've
+[00:00:59] got the first two columns of budget and
+[00:01:00] status. Now, these are fixed. Google
+[00:01:03] won't let you remove those for obvious
+[00:01:05] reasons. Okay, great. We've got, you
+[00:01:07] know, budget campaigns limited by
+[00:01:08] budget. Google is trying to encourage us
+[00:01:09] to spend more money. They have performed
+[00:01:11] well, so I understand why.
+[00:01:12] And we've got budget. We can see how
+[00:01:13] much we're spending. Very simple. Then
+[00:01:15] we get to the ones that I have chosen to
+[00:01:18] put in there or we can at least remove.
+[00:01:20] So first we've got bid strategy type. I
+[00:01:22] think it's always useful. It's one of
+[00:01:23] the most fundamental elements to a
+[00:01:25] Google Ad campaign is how is it being
+[00:01:28] optimized? What are we telling Google
+[00:01:29] that we want more of? We can see here
+[00:01:31] that these campaigns are target ROAS
+[00:01:32] campaigns.
+[00:01:34] I still like target ROAS, but you have
+[00:01:35] to be really careful with it now after
+[00:01:37] the new update. So check out my previous
+[00:01:39] video, the one before this one,
+[00:01:41] on that on my YouTube channel if you're
+[00:01:43] like, hang on, what's what do I need to
+[00:01:44] watch out for target ROAS? Like really,
+[00:01:46] you need to be aware of it. Google made
+[00:01:47] a big update recently. But if you're on
+[00:01:49] top of it, you can still use it. These
+[00:01:51] are these are all target ROAS options.
+[00:01:52] But useful to have that because if you
+[00:01:53] see different results, oh, this one's
+[00:01:55] got a much better return on ad spend
+[00:01:56] than this one. This one's optimizing for
+[00:01:58] maximize conversion value. This one's
+[00:01:59] got a ROAS. Maybe it's that. Okay? So
+[00:02:01] really useful there. Then we've got
+[00:02:03] clicks, obviously a useful metric. We've
+[00:02:04] got impressions, always good to see, you
+[00:02:06] know, how many people have we put these
+[00:02:07] ads in front of. It's really cool
+[00:02:09] sometimes when you get big numbers to
+[00:02:10] look at like within this account we've
+[00:02:11] got 108 million impressions. Like that's
+[00:02:14] pretty cool, isn't it? To get a sense of
+[00:02:16] that's how many people um well, not
+[00:02:18] necessarily how many people we've
+[00:02:19] reached, but that's how many times ads
+[00:02:21] have been served and to people generated
+[00:02:23] over 1.5 million clicks. So some proper
+[00:02:25] spend has been put through this ad
+[00:02:26] account and CTR, so click-through rate.
+[00:02:28] So of those impressions, what's the
+[00:02:30] percentage of people that clicked? Now
+[00:02:31] you might see much higher numbers in
+[00:02:33] there if you're just looking at search
+[00:02:35] campaigns. Uh this is an e-commerce
+[00:02:36] business, so we've got a mixture in here
+[00:02:38] of you know PMax campaigns and other
+[00:02:40] campaign types which brings that down
+[00:02:41] massively. So what's really important
+[00:02:44] there is that you're comparing apples to
+[00:02:45] apples. You're not comparing a search
+[00:02:47] click-through rate to a a display
+[00:02:49] click-through rate because they're going
+[00:02:50] to do very wildly. But if you're looking
+[00:02:52] at similar campaign types, like for
+[00:02:53] example these two are both performance
+[00:02:55] max campaigns, this one has you know
+[00:02:57] 1.46 versus a 1.16 is a significant
+[00:03:00] difference. So we might be able to look
+[00:03:02] into that and dig in why and think okay,
+[00:03:04] why are the ads more compelling? Like
+[00:03:05] what's leading to the higher
+[00:03:06] click-through rate I'm here. And we've
+[00:03:08] got search impression share. Like I said
+[00:03:09] these two are a PMax campaigns. Search
+[00:03:11] is obviously going to be a proponent of
+[00:03:14] a performance max campaign and if it's a
+[00:03:16] search only campaign then this search
+[00:03:18] impression share becomes incredibly
+[00:03:19] important and if it's not featuring on
+[00:03:21] search at all then it becomes basically
+[00:03:23] irrelevant. You won't see a number. You
+[00:03:24] just have a little dash um like we've
+[00:03:26] got on this one. One of the things
+[00:03:28] that's useful for this is just giving
+[00:03:29] you a quick sense of how scalable the
+[00:03:31] campaign is. So if your search
+[00:03:33] impression share is is high, you know
+[00:03:34] we've got almost 80% here, okay,
+[00:03:37] probably not much we can do to scale um
+[00:03:40] that campaign. Whereas when it's much
+[00:03:41] lower down, okay, there's probably a lot
+[00:03:43] more scope for for scaling. We've got
+[00:03:45] average cost per click, again a useful
+[00:03:47] metric. Some campaigns are going to come
+[00:03:48] out more expensive than others, 1.09
+[00:03:50] versus 0.75. Okay, why? Is that because
+[00:03:52] of the the people that we're reaching,
+[00:03:54] the the products that we're advertising,
+[00:03:56] are there differences here? How does
+[00:03:58] that translate into overall
+[00:03:59] profitability? Is that something that we
+[00:04:01] could look at? We've got cost, know how
+[00:04:03] much has been spent. I've said we've
+[00:04:04] had, you know, what's that, 1.4 million
+[00:04:06] go through the go through this account.
+[00:04:08] You can see a lot of it in these
+[00:04:10] in these campaigns up at the top here.
+[00:04:12] And then we've got conversions, the
+[00:04:13] number of conversions generated, right?
+[00:04:15] 38,000 of them. Like I said, e-commerce
+[00:04:17] business, so high conversion volume
+[00:04:20] allows for a lot of learning. This can
+[00:04:22] does certainly apply to accounts. I
+[00:04:23] appreciate most of you watching this
+[00:04:25] will have accounts with smaller numbers,
+[00:04:26] smaller data in here, and that's
+[00:04:27] absolutely fine, but it's still like you
+[00:04:29] can follow along is what is what I'm
+[00:04:31] saying there. By the way, if you've
+[00:04:32] looked at this before and be like, how
+[00:04:33] do you get 0.92 or 0.38 of a conversion?
+[00:04:37] And it's because Google will separate
+[00:04:39] out the proportion of the conversion it
+[00:04:41] believes came from that ad campaign. So
+[00:04:43] it might be that someone was served ads
+[00:04:45] from two different campaigns. They might
+[00:04:47] say, okay, part of this conversion came
+[00:04:49] from this campaign and part of it came
+[00:04:50] from this campaign, things along those
+[00:04:52] lines, right? That's how you that's how
+[00:04:53] you get those and it's and it still
+[00:04:54] makes sense. Then we've got our cost per
+[00:04:56] conversion, a really, really valuable
+[00:04:58] metric to be able to look at. Whenever
+[00:04:59] we're working with a client, whenever
+[00:05:01] I'm running Google Ads for any business,
+[00:05:02] I'm going to work out benchmarks. So
+[00:05:04] we're going to work out what can we
+[00:05:06] afford to pay in terms of cost per
+[00:05:07] conversion and be break even. That's
+[00:05:09] going to depend on what the average
+[00:05:10] order value is, get to that in a minute,
+[00:05:12] but also what the margins are in the
+[00:05:13] business. So let's say you've got an
+[00:05:14] average order value of $200, you operate
+[00:05:16] with a 50% gross profit margin, then you
+[00:05:19] can pay $100 in advertising cost, cost
+[00:05:22] per conversion, and be break even. I
+[00:05:24] know there are overheads, but you have
+[00:05:25] to make those assessments based on gross
+[00:05:27] numbers as opposed to to net numbers to
+[00:05:29] establish the viability, profitability
+[00:05:31] of of an ad platform. Yeah, so you need
+[00:05:33] to be able to run those calculations and
+[00:05:34] you can see, you know, significantly
+[00:05:36] different cost per conversions between
+[00:05:38] campaigns. You know, here we've got a
+[00:05:40] £27 cost per conversion, here we've got
+[00:05:41] 55. Some of that might come down to the
+[00:05:44] significantly lower cost per click, you
+[00:05:46] know, that tracks. It's also got a
+[00:05:48] higher click-through rate. There might
+[00:05:48] be other things that we would look at.
+[00:05:50] This one is operated at larger volume,
+[00:05:52] had more spend, maybe that's part of it.
+[00:05:53] And then we've got total conversion
+[00:05:54] value. So what has been generated in
+[00:05:57] real terms? Now for an e-commerce
+[00:05:58] business, this is really obvious, right?
+[00:05:59] It's going to pull through the actual
+[00:06:02] number. So someone orders £250 worth of
+[00:06:04] product, they register as a 250 pounds
+[00:06:06] worth of value when they buy. And then
+[00:06:08] it's always really useful to get to have
+[00:06:10] those value numbers, not just from you
+[00:06:12] can see exactly the return on ad spend
+[00:06:14] that you're generating, but also when
+[00:06:16] you're wanting Google to optimize for
+[00:06:19] higher value. So instead of just
+[00:06:21] optimizing as a bid strategy for
+[00:06:22] maximize conversions or a CPA target,
+[00:06:25] you maximize for conversion value or a
+[00:06:27] target ROAS. Like we want value. I would
+[00:06:30] rather have three purchases at $200 each
+[00:06:33] than six purchases at $50 each. You're
+[00:06:36] going to make more money that way and
+[00:06:37] less headaches as well cuz less
+[00:06:39] customers to deal with. So yes, we can
+[00:06:40] see the value. You know, some campaigns
+[00:06:42] here have pulled some real real value.
+[00:06:43] This one alone generating 2.6 million
+[00:06:46] pounds worth more than of of revenue.
+[00:06:48] And then we've got conversion value
+[00:06:50] divided by cost, otherwise known as
+[00:06:52] return on ad spend. So we can see again
+[00:06:54] 2.87 3.73. You know, this one up here is
+[00:06:58] still profitable for this business and
+[00:07:00] they operate with decent margins, but
+[00:07:01] not massively so. This one that's much
+[00:07:03] better and these ones down here even
+[00:07:05] though they're operated at lower scale
+[00:07:06] are way way way better. A campaign where
+[00:07:08] we spent 108 generated over a million
+[00:07:11] with a 9.33 given their profit margins.
+[00:07:14] Fantastically profitable. And then we've
+[00:07:15] got average order value which is which
+[00:07:17] is really useful to look at. So we can
+[00:07:18] see that the difference in say return on
+[00:07:21] ad spend, our conversion value over cost
+[00:07:23] of this campaign being 9.33 and this one
+[00:07:25] being 3.73.
+[00:07:27] Yes, this one has a lower cost per
+[00:07:29] click. It also has a significantly
+[00:07:30] higher average order value. Okay, so
+[00:07:32] there's a two other components there. So
+[00:07:34] we're spending less to get a conversion
+[00:07:35] in the first place and they're worth
+[00:07:37] more. Maybe that means we should be
+[00:07:39] putting more budget into advertising
+[00:07:41] these products as opposed to other
+[00:07:43] options or whatever differences there
+[00:07:45] might be. This is how we might draw some
+[00:07:47] conclusions um from this data. Now of
+[00:07:49] course there are other things that you
+[00:07:50] might add in that would be specific to
+[00:07:53] certain campaign types. Like let's say
+[00:07:54] you're running a demand gen campaign
+[00:07:55] that's really video heavy. Okay, well
+[00:07:57] you're going to want to add in some
+[00:07:58] video based engagement metrics if you're
+[00:08:00] assessing at the ad level. This I'm
+[00:08:01] assessing at the campaign level by the
+[00:08:02] way which what I'd start with and then
+[00:08:04] I'd break down into the various
+[00:08:05] elements. You can look at ads, we can
+[00:08:06] look keywords, you know, all sorts of of
+[00:08:09] different elements. But I think it's
+[00:08:10] good to have that like broad overall
+[00:08:12] picture. And one of the things that I'm
+[00:08:14] really, really keen to emphasize is to
+[00:08:16] not overcomplicate it. So the objective
+[00:08:18] when you're looking at metrics should
+[00:08:19] be, what's the minimum I can look at to
+[00:08:22] be able to get a really good picture and
+[00:08:25] therefore make accurate decisions and
+[00:08:27] improve what I'm doing and and help
+[00:08:29] improve my results. Because it's very
+[00:08:32] easy to get really fancy and to add in
+[00:08:34] all these metrics and and feel like
+[00:08:37] you're a more sophisticated and advanced
+[00:08:38] advertiser because you are focusing on
+[00:08:42] tons of different things. In my
+[00:08:43] experience, once you get past a handful
+[00:08:45] of metrics that you're truly tracking,
+[00:08:48] it becomes noise. You can't hold that
+[00:08:50] information in your head. It's very
+[00:08:51] difficult to optimize around multiple
+[00:08:53] things, especially if they have
+[00:08:55] conflicting results. So we need to be
+[00:08:57] really clear on this and narrow down
+[00:08:59] more than adding in a load of stuff.
+[00:09:01] It's very easy for me to come in and add
+[00:09:02] in 30 columns and be like, you got to
+[00:09:04] look at all of these every day. It's
+[00:09:05] just it's just not realistic. It's kind
+[00:09:07] of that I don't know if you've seen that
+[00:09:08] that meme where we'll bring up on screen
+[00:09:10] where it's like a beginner starts really
+[00:09:12] like with just a few things they focus
+[00:09:14] on. The intermediates go mad with all
+[00:09:16] this crazy complexity and make it really
+[00:09:18] difficult for themselves. And then the
+[00:09:19] truly advanced people also just focus on
+[00:09:21] the core fundamentals and the things
+[00:09:22] that really matter. And that certainly
+[00:09:23] applies to
+[00:09:25] to Google advertising as well. There are
+[00:09:26] two things that are super important when
+[00:09:28] it comes to running Google Ads
+[00:09:29] correctly. A, seeing the correct
+[00:09:31] attribution. B, getting this attribution
+[00:09:33] back to Google. Because Google Ads
+[00:09:35] tracking is often blocked now, usually
+[00:09:36] miss out on about 20 to 40% of your
+[00:09:38] data. Without this data, you are
+[00:09:40] guessing. This leads to issues like
+[00:09:41] turning ads off when you should be
+[00:09:43] scaling them. And feeding Google bad
+[00:09:44] data increases your CPA. I suggest you
+[00:09:46] fix this with Hyrws. It can attribute
+[00:09:49] all those sales, feed that data back,
+[00:09:50] and show it right in your ad account.
+[00:09:52] This usually increases ad ROI by about
+[00:09:54] 15 to 20%. Hyrws do this for Tony
+[00:09:56] Robbins, the Hormozis, WAP, and
+[00:09:58] thousands of e-commerce stores. And what
+[00:10:00] sets Hyrws apart is that they actually
+[00:10:01] build you a one-to-one custom
+[00:10:03] attribution app including any features,
+[00:10:05] models, etc. that you want. They even
+[00:10:07] guarantee a 15 to 20% increase in your
+[00:10:09] ad ROI or you don't pay. Use my link
+[00:10:11] below, which is higheros.com/ben.
+[00:10:13] The first 20 people from this video get
+[00:10:15] a 10% discount and then even set it up
+[00:10:16] for you.
+[00:10:18] So how do we actually work through this?
+[00:10:19] Like in what order do we look at these
+[00:10:21] metrics? The first thing you need to
+[00:10:23] establish, every advertiser needs to
+[00:10:24] establish a north star metric. Like the
+[00:10:27] single thing that we are going to use to
+[00:10:30] optimize, to determine whether or not
+[00:10:33] something is succeeding, whether that's
+[00:10:35] relative to other things or just
+[00:10:36] absolutely within our ad account. Now in
+[00:10:38] most ad accounts that's going to be
+[00:10:40] return on ad spend. So that conversion
+[00:10:42] value over cost metric that that we went
+[00:10:45] through. If you don't have values
+[00:10:47] associated with your conversions, then
+[00:10:49] you may need to just go off cost per
+[00:10:52] conversion as your north star metric.
+[00:10:54] But even in businesses where that's
+[00:10:55] likely to be the case, so that's mostly
+[00:10:57] going to be lead-based businesses, I
+[00:10:59] would rather you assigned a value to
+[00:11:00] your leads and then fed that information
+[00:11:03] back into your Google ad account. Quite
+[00:11:04] easy to do. Let's say you offer three
+[00:11:06] different services. One service is for
+[00:11:07] $10,000, another service is for $5,000,
+[00:11:11] another service is for $1,000. Let's say
+[00:11:13] you convert the same percentage. You
+[00:11:15] convert one in 10 people on all three
+[00:11:16] services. That means a lead for the
+[00:11:18] $1,000 service is worth $100 on average
+[00:11:21] because think about it, right? One in 10
+[00:11:23] converts, $100 per lead, 10 leads you
+[00:11:26] get your 1,000. Leads for the $5,000
+[00:11:29] service would be worth $500, leads for
+[00:11:31] the $10,000 service would be worth $100.
+[00:11:33] Now those are very simple, nice, neat
+[00:11:35] numbers. They won't be like that in
+[00:11:36] reality. You might have different
+[00:11:37] conversion rates and things like that.
+[00:11:39] But factor in those things and you can
+[00:11:40] work out a value for the differing
+[00:11:42] leads, then you can feed that
+[00:11:43] information back. And that will allow
+[00:11:45] Google to optimize your campaigns not
+[00:11:46] just for as many leads in that case as
+[00:11:48] possible, but also, look Google, if you
+[00:11:50] think you can get me more of these more
+[00:11:51] valuable leads, please do so. They're
+[00:11:53] worth more to my business. So ideally it
+[00:11:55] would be that the return on ad spend,
+[00:11:57] that conversion value over cost metric,
+[00:11:59] but sometimes we're going to use cost
+[00:12:01] per conversion instead if we're not able
+[00:12:03] to to accurately track that. Now that is
+[00:12:05] what we're going to use to determine
+[00:12:06] something works. And the reason why we
+[00:12:08] need to have that as our north star
+[00:12:09] metric and that be first is because we
+[00:12:12] only want to look at the other metrics
+[00:12:14] after we've already determined if an ad
+[00:12:17] is succeeding or not. If we were to look
+[00:12:19] at these campaigns here, right? And in
+[00:12:21] this case, our North Star metric would
+[00:12:22] be conversion value over cost. So let me
+[00:12:24] show you what I mean by this in the
+[00:12:25] data. So if we look at these top two
+[00:12:26] campaigns, right? Our North Star metric
+[00:12:28] in this account would absolutely be
+[00:12:29] conversion value over cost return on ad
+[00:12:31] spend. So this one here, 3.73 is
+[00:12:33] significantly outperforming this one
+[00:12:35] here at 2.87. But if you don't look at
+[00:12:38] that first, you might draw a different
+[00:12:40] conclusion because I've seen many
+[00:12:42] advertisers do this. They might look at
+[00:12:43] this and think, oh, this campaign's got
+[00:12:45] a cost per click of £1.09 whereas this
+[00:12:47] one's 0.87. This campaign's doing
+[00:12:49] better. Or this one's got a CTR of 1.16.
+[00:12:52] This one's got a 1.21. This one's
+[00:12:54] performing better. No, no, no. It's not.
+[00:12:56] This campaign is performing better
+[00:12:57] because it has a better North Star
+[00:13:00] metric. Like end of discussion. That
+[00:13:02] applies to ads. That applies to
+[00:13:03] keywords. Like that's that one metric
+[00:13:05] that we're going to determine, did this
+[00:13:07] work? Did this not? How did it work? And
+[00:13:10] this is also where you benchmark if
+[00:13:11] something worked in the first place. So
+[00:13:12] let's say you calculated that you need a
+[00:13:14] two extra turn on ad spend to be break
+[00:13:15] even or or better. Are we over a two?
+[00:13:18] Well, yes. So both of these campaigns
+[00:13:19] worked, but this one worked
+[00:13:20] significantly better. And of course,
+[00:13:22] this one worked significantly,
+[00:13:23] significantly better. So hopefully that
+[00:13:24] makes sense. If you look at what I call
+[00:13:26] the secondary metrics first, like I just
+[00:13:29] ran through, easily, easily draw the
+[00:13:31] wrong conclusions. Yes, this top
+[00:13:32] campaign has a lower cost per click, but
+[00:13:34] it has a worse return on ad spend. Big
+[00:13:36] part of that reason in this case being
+[00:13:38] the average order value is much, much
+[00:13:39] lower than it is in this campaign. So
+[00:13:41] you might now think, well, what's the
+[00:13:42] point in looking at these other metrics
+[00:13:44] if we're only able to optimize and
+[00:13:46] assess performance on the North Star
+[00:13:47] metrics? The other metrics are used to
+[00:13:50] try and work out why. Because first we
+[00:13:53] need to determine, did it work? Did it
+[00:13:54] not? How well did it work? And then we
+[00:13:56] need to work out why did it work or why
+[00:13:59] didn't it work? And that's a really
+[00:14:00] important question to answer because if
+[00:14:01] you can work out why it worked, you can
+[00:14:03] do more of it going forward. If you can
+[00:14:05] work out why it didn't work, you can
+[00:14:07] avoid that going forward. So that's
+[00:14:08] really useful for being able to learn
+[00:14:10] and adjust your strategy on an ongoing
+[00:14:12] basis. So coming back to this data,
+[00:14:14] okay, yes, this campaign at the top got
+[00:14:18] a lower cost per click than this one,
+[00:14:20] even though, you know, the return on ad
+[00:14:22] spend number's the opposite. So looking
+[00:14:24] at this second campaign, we cannot say
+[00:14:27] that the reason why this one
+[00:14:28] outperformed was because the ads were
+[00:14:30] more engaging, convinced more people to
+[00:14:33] click. Like that's not a conclusion we
+[00:14:34] can draw. The CTR, the click-through
+[00:14:36] rate was slightly lower and the CPC was
+[00:14:38] significantly higher. So that's
+[00:14:40] certainly not the case. So then we need
+[00:14:41] to work out, okay, why might else it be
+[00:14:43] the case? Huge part of this is going to
+[00:14:45] be average order value. In fact, that
+[00:14:46] might in this case explain all of it.
+[00:14:48] The average order value is significantly
+[00:14:50] higher. Why might that be? Well, in this
+[00:14:51] campaign, we're advertising products
+[00:14:53] that simply cost more. And perhaps
+[00:14:55] that's part of our strategy going
+[00:14:56] forward. Let's spend more money
+[00:14:57] advertising the products that we make
+[00:14:59] more money on.
+[00:15:00] Seems reasonable to me. Perhaps it's
+[00:15:02] that with this campaign, we've got a
+[00:15:03] better offer. So we've got a bundle
+[00:15:04] offer. Okay, it's not just advertising
+[00:15:06] this thing. We're trying to upsell the
+[00:15:08] other things as well and lots of people
+[00:15:09] are going for that. That's helping to
+[00:15:10] increase um the average order value.
+[00:15:12] Now, if we were to compare this campaign
+[00:15:13] here to this one beneath it, so this one
+[00:15:15] with a 9.33 return on ad spend, this one
+[00:15:18] is massively outperforming this one
+[00:15:19] here. Why might that be the case? Now we
+[00:15:21] can use our secondary metrics to try and
+[00:15:23] assess it. So this one is outperforming
+[00:15:25] in terms of cost per click. So the fact
+[00:15:27] that these ads are potentially more
+[00:15:30] engaging, are convincing a higher
+[00:15:31] proportion of people to click, you know,
+[00:15:33] you can see it's reflected in the CTR
+[00:15:34] numbers as well. And maybe we can learn
+[00:15:35] from that and we can look to introduce
+[00:15:36] more ads like this campaign into this
+[00:15:39] campaign here. The average order value
+[00:15:41] is up again significantly. What can we
+[00:15:43] learn from that? Is there better offers?
+[00:15:45] Is there better bundling? Is it just the
+[00:15:46] type of stuff that we are that we're
+[00:15:48] advertising? Um could it be that we've
+[00:15:51] spent less on this campaign and it's got
+[00:15:54] less fatigue? Again, this is going to
+[00:15:55] depend on campaign type that you're
+[00:15:56] you're running. Less fatigue, less
+[00:15:58] saturation within the the marketplace,
+[00:16:00] and that's part of the story. So maybe
+[00:16:03] that's the sort of thing we would need
+[00:16:04] to make a trade-off. Okay, we can spend
+[00:16:06] this much and know that our return on ad
+[00:16:08] spend is going to drop, but we achieve
+[00:16:09] better scale, or we can spend this much
+[00:16:11] and enjoy greater profitability.
+[00:16:13] Like no right answer, wrong answer
+[00:16:14] there. That 's totally a trade-off. Some
+[00:16:16] businesses prioritize scale, some
+[00:16:17] businesses prioritize um profitability.
+[00:16:20] So that might be one way that we uh that
+[00:16:22] we look at it and draw the conclusion.
+[00:16:23] So these things are really useful to to
+[00:16:25] to try and understand why, and that
+[00:16:27] might sound like a bit of a not super
+[00:16:30] useful thing, but it absolutely is. Now
+[00:16:33] when you're using these secondary
+[00:16:34] metrics, try and work out why something
+[00:16:35] either performed or didn't. One of the
+[00:16:37] things you want to watch out for are
+[00:16:38] anomalies. So times where the numbers
+[00:16:41] don't seem to match up, like this ad
+[00:16:43] campaign has a really or this ad has a
+[00:16:46] really high click-through rate but a
+[00:16:47] poor return on ad spend. Maybe there's
+[00:16:49] some keywords we shouldn't target, or
+[00:16:51] maybe there's not enough congruity
+[00:16:52] between the landing page and the ad
+[00:16:54] itself, like the offer doesn't match up
+[00:16:56] with what people are searching for. So
+[00:16:57] you can draw conclusions. You know, if
+[00:16:59] we're looking at cost per click and the
+[00:17:01] return on spend is really good, but the
+[00:17:03] cost per click is really high, you might
+[00:17:05] be like maybe that's just the nature of
+[00:17:07] that keyword being really expensive or
+[00:17:08] this audience being really expensive, or
+[00:17:11] maybe that's an opportunity where we can
+[00:17:13] look to broaden this out, target
+[00:17:15] tangential keywords. We know the
+[00:17:16] customer value is there, where we can
+[00:17:18] find a way to to reach those people,
+[00:17:19] right? So all sorts of things that you
+[00:17:21] can find anomaly wise where things don't
+[00:17:23] seem to match up, and that can be really
+[00:17:25] really useful information. When it comes
+[00:17:27] to assessing results as well, you know,
+[00:17:29] using that North Star metric to this
+[00:17:30] point we did this not, you really need
+[00:17:32] to identify benchmarks within your own
+[00:17:34] ad account. So often people ask me like
+[00:17:36] what's a good cost per lead? What's a
+[00:17:37] good cost per conversion? It's like what
+[00:17:40] are we advertising here? Like what would
+[00:17:41] you expect your cost per lead to be for
+[00:17:43] a local car wash versus a private jet
+[00:17:47] tour? You would expect the cost per lead
+[00:17:48] to be orders of magnitude difference.
+[00:17:50] It's obviously going to cost a lot to
+[00:17:52] get someone to come look and potentially
+[00:17:53] buy a private jet. It's probably not
+[00:17:54] going to cost a lot to get a lead for
+[00:17:55] someone to use a local car wash. I need
+[00:17:58] to find these benchmarks within your own
+[00:17:59] ad account and then use that to um work
+[00:18:03] out how is this performing in comparison
+[00:18:05] to my own benchmarks, and you'll come up
+[00:18:07] with all sorts of ones that might be
+[00:18:08] wildly different. Like you might operate
+[00:18:09] with ad campaigns that operate with
+[00:18:11] significantly lower ROAS but maybe much
+[00:18:12] higher CTRs than the example I've given
+[00:18:14] here. And like I said, this looks simple
+[00:18:16] and it's designed to be. Don't
+[00:18:18] overcomplicate it by looking at tons of
+[00:18:19] metrics. The skill of advertising is not
+[00:18:21] in adding complexity, it's being able to
+[00:18:22] look at the stuff and analyze it in a
+[00:18:24] way that allows you to understand what's
+[00:18:26] going on that then helps you create new
+[00:18:29] ads, improve things going forward,
+[00:18:31] repeat that process again and again.
+[00:18:33] That's the scenario by which over six
+[00:18:35] months you take an ad campaign that's
+[00:18:36] operating at a three ROAS spend and then
+[00:18:38] you get it to a eight ROAS
+[00:18:39] spend and that completely changes the
+[00:18:41] fortunes of the business. Now I
+[00:18:42] mentioned it briefly earlier, but if you
+[00:18:44] haven't already, you have to check out
+[00:18:45] this video on the new updates to
+[00:18:47] Google's bidding strategies. This update
+[00:18:49] is not a one I'm a fan of. It can
+[00:18:51] absolutely catch you out, particularly
+[00:18:53] if you're using target ROAS, target CPA,
+[00:18:56] and you're not absolutely on top of it.
+[00:18:58] So like I said, if you haven't already,
+[00:18:59] go ahead and give this a watch.

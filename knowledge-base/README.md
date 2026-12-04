@@ -47,6 +47,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [How to Optimise Google Ads Search Campaigns — Updated for 2026](sources/how-to-optimise-google-ads-search-campaigns-updated-for-2026/README.md) — collected only; timestamped transcript and metadata.
 
+- [The ONLY Google Ads Metrics That Matter (Copy My Setup)](sources/the-only-google-ads-metrics-that-matter-copy-my-setup/README.md) — collected only; timestamped transcript and metadata.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

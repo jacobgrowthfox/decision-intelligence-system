@@ -41,6 +41,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [Google Ads Optimization Checklist (2026 Edition)](sources/google-ads-optimization-checklist-2026-edition/README.md) — collected only; timestamped transcript and metadata.
 
+- [€100M in Google Ads Spend: What He Learned | Tested vs Best Practices | Bob Meijer](sources/100m-in-google-ads-spend-what-he-learned-tested-vs-best-practices-bob-meijer/README.md) — collected only; timestamped interview and Q&A transcript, speaker attribution requires later review.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

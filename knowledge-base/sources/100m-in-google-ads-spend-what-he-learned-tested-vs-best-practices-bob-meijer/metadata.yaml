@@ -1,0 +1,40 @@
+schema_version: 1
+id: src-fk7X_A7b1VM
+video_id: fk7X_A7b1VM
+video_url: https://www.youtube.com/watch?v=fk7X_A7b1VM
+title: '€100M in Google Ads Spend: What He Learned | Tested vs Best Practices | Bob Meijer'
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers:
+- name: Bob Meijer
+  expertise_evidence: User title identifies Bob Meijer. Transcript introduction names PPC Mastery and
+    PPC Hub and reports spend-management experience; claims not independently verified. Transcript renders
+    surname as Meyer.
+- name: null
+  role: Interviewer / host
+  expertise_evidence: Transcript opens with Masters of Search talk; host identity unverified.
+channel: null
+series: Masters of Search (as introduced in supplied transcript)
+published_on: null
+captured_on: '2026-12-04'
+language: en
+transcript:
+  path: knowledge-base/sources/100m-in-google-ads-spend-what-he-learned-tested-vs-best-practices-bob-meijer/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 2290
+  sha256: 04f62cc377c388bb8e6af2b8d7ecce9965fab1e72b231ecfb0914c8b99f7e29f
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - Multiple speakers, including Q&A participants; turn markers do not reliably identify each speaker.
+    Future extraction must verify attribution rather than assigning all statements to Bob Meijer.
+  - No separate chapter overview supplied.
+  - Reported spend, results, awards, and testing claims are attributed statements, not independently verified
+    evidence.
+metadata_gaps:
+- Official channel, publication date, host identity, participant identities, and transcript generation
+  method unverified.
+independence_notes: Adds a differently named guest from earlier sources; affiliations and source independence
+  have not been independently investigated.
+revision_notes: []

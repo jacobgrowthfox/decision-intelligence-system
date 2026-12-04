@@ -1,0 +1,2290 @@
+[00:00:00] So hi everyone and thanks for joining
+[00:00:02] the masters of search talk. This is not
+[00:00:04] just another podcast but an exclusive
+[00:00:06] series of talks invite only where we
+[00:00:08] host interesting guests from the search
+[00:00:10] marketing space. Topics will range from
+[00:00:13] SEO to paid search and AI search
+[00:00:15] obviously. We will kick off the
+[00:00:17] interview now and after that go into a
+[00:00:19] Q&A so everyone has the chance to get
+[00:00:22] their questions answered if I don't have
+[00:00:24] the right questions prepared in your
+[00:00:26] opinion. Uh, please mute yourself now if
+[00:00:28] you haven't done already. And if you
+[00:00:29] have a question along the way, just
+[00:00:31] click on the nine dots in the bottom
+[00:00:34] right corner of your screen. It's in the
+[00:00:36] Google Meet UI, then on Q&A, and then
+[00:00:39] enter your questions so nothing gets
+[00:00:41] lost. You can also unmute yourself in
+[00:00:43] the Q&A at the end and explain your
+[00:00:45] question if you like. But without
+[00:00:48] further ado, I'm super happy to
+[00:00:50] introduce today's guest, which is Bob
+[00:00:52] Meyer, who is a two times top 50 most
+[00:00:56] influential PPC expert actually in 2024
+[00:00:59] and in 2025. So, congrats again, Bob, on
+[00:01:03] that.
+[00:01:04] >> Thanks so much. Always always great to
+[00:01:06] be in there.
+[00:01:07] >> Yeah. Um, and he's also the founder of
+[00:01:10] PPC Mastery and the PPC hub. uh one of
+[00:01:14] the largest if not the largest maybe we
+[00:01:17] will learn today uh Google ads
+[00:01:19] communities in the world. Um, to give
+[00:01:21] you some quick context, Bob manages over
+[00:01:23] €2 million a month in ad spend and has
+[00:01:26] built an incredible track record,
+[00:01:28] including scaling one account from 200k
+[00:01:31] a year to almost 15 million a year. And
+[00:01:34] this is not a typo, so it's actually 15
+[00:01:37] million. um
+[00:01:39] >> yeah I mean everybody should have this
+[00:01:42] uh headliner um case study and
+[00:01:45] increasing conversions by like more than
+[00:01:48] 3x um with a 60% drop in CPA so he has
+[00:01:52] basically done stuff that a lot of
+[00:01:54] people will tell you is not possible to
+[00:01:56] do um so Bob some people joining us
+[00:01:59] today will probably know you from
+[00:02:01] LinkedIn very probable uh where you
+[00:02:03] share daily Google ads tips or from the
+[00:02:06] PPC um ad newsletter that you're doing
+[00:02:08] with Miles. Um, but for the rest of us,
+[00:02:10] can you just give us a quick intro about
+[00:02:12] yourself and what the PPC mastery and
+[00:02:14] also the PPC hub is all about?
+[00:02:18] Thank you so much for the great
+[00:02:19] introduction. Um, yeah, uh, great to be
+[00:02:22] here. Thank you for the invitation and
+[00:02:24] also great to do this live. Um, I didn't
+[00:02:26] know this was going to be a live
+[00:02:28] session. I thought it was just going to
+[00:02:29] be you and me, but that's uh, indeed
+[00:02:31] going to be way more fun uh, also with
+[00:02:33] the questions that people can ask. Um,
+[00:02:37] well, at the end or in between that's
+[00:02:40] going to be a little bit more dynamic,
+[00:02:41] so that's cool and different. So, that's
+[00:02:43] nice. Um, yeah, my name is Bob. Uh, I'm
+[00:02:46] 32
+[00:02:48] years old. I always have to think
+[00:02:50] correctly. I'm together with my wife
+[00:02:52] Tara. Tara is we've been together for 15
+[00:02:55] years now. We have a dog called Yip,
+[00:02:59] which is seven, a golden retriever. Um,
+[00:03:02] some days I have her lying into my
+[00:03:03] office, which is really, really nice to
+[00:03:05] have. Um yeah, and I've been working in
+[00:03:07] PPC for uh a long time already. I think
+[00:03:12] uh this year is going to be my 10th year
+[00:03:14] in PPC and especially in Google Ads and
+[00:03:18] prior to that I was well uh messing
+[00:03:20] around with my own uh projects late in
+[00:03:23] the evenings and before that just
+[00:03:25] studying. Um so yeah been doing what I
+[00:03:28] love for a long long time. Um started
+[00:03:32] working at an agency as a Google
+[00:03:34] specialist. uh worked at two agencies
+[00:03:36] with different sizes, different
+[00:03:38] knowledge levels. After three year I
+[00:03:41] thought like hey I can do this myself.
+[00:03:43] So I started freelancing, been
+[00:03:44] freelancing for seven yearsish right now
+[00:03:48] and started building PPC mastery uh two
+[00:03:50] years after I started freelancing um
+[00:03:53] where it was focused on the Dutch market
+[00:03:56] uh where I was only doing physical uh
+[00:03:59] Google ads trainings um in the center of
+[00:04:02] the Netherlands um somewhere around
+[00:04:04] Utre. Not sure if you know where Utre
+[00:04:06] is. I think you do. um because that was
+[00:04:09] central for uh for Dutch um well for
+[00:04:12] Dutchies. Uh and then well I started
+[00:04:15] doing stuff online here and there.
+[00:04:18] Started to recreate the physical course
+[00:04:21] um uh online. Uh filmed for two months
+[00:04:25] straight every single day and started
+[00:04:27] selling my my courses online and not
+[00:04:30] short thereafter I met Miles. Um and
+[00:04:33] I've been teaming up with Miles for a
+[00:04:35] couple of years now ever since. and we
+[00:04:37] are uh yeah he's a great business
+[00:04:38] partner to to have and we basically uh
+[00:04:42] got the name Peps Mastery uh we already
+[00:04:45] got it registered we got a good domain
+[00:04:47] name I thought the name was sketchy so
+[00:04:49] we just went on with that uh and yeah we
+[00:04:52] now have I think one of the largest
+[00:04:54] communities in the world uh close to
+[00:04:57] 2,000 uh members inside of the PPC hub
+[00:05:01] uh I have no idea um how about what
+[00:05:04] other uh competitors are
+[00:05:06] But I think the market is big enough for
+[00:05:08] everybody. So we don't really care. We
+[00:05:10] just uh do whatever we uh we need to do
+[00:05:13] every single day in order to give as
+[00:05:14] much value as possible.
+[00:05:16] >> Very nice. Full disclaimer, I'm
+[00:05:18] obviously also a member of the PPC hub.
+[00:05:21] um because I think like I'm I I don't
+[00:05:24] get a buck for what I'm saying now, but
+[00:05:27] because I generally feel like that it
+[00:05:30] has already brought me um a lot of value
+[00:05:33] and I can just uh recommend for
+[00:05:36] everybody no matter if you're a
+[00:05:38] freelancer, if you are an agency owner
+[00:05:41] or even if you are an in-house PPC
+[00:05:45] manager, um to also join the PBC hub if
+[00:05:48] they open doors again. So, I know that
+[00:05:50] you guys are It's open. It's open.
+[00:05:52] >> It's It's open. No. Okay. Because you
+[00:05:54] obviously there are plenty of times
+[00:05:56] where you close the doors, which
+[00:05:57] >> yeah,
+[00:05:58] >> in my opinion makes sense because you
+[00:05:59] want to keep the community exclusive. Um
+[00:06:02] but there's one thing that I'm really
+[00:06:04] intrigued to understand like your
+[00:06:06] reasoning better because
+[00:06:08] like when it comes to sharing knowledge
+[00:06:11] obviously as a freelancer you have built
+[00:06:13] up a lot of expertise that you in which
+[00:06:17] which wayever you sell to clients. So
+[00:06:20] either in fixed arrangements in in
+[00:06:23] consulting um built by the hour whatever
+[00:06:26] you do we will come to that in a second.
+[00:06:28] Um but you also share a lot of the
+[00:06:30] knowledge for free. So you basically
+[00:06:32] give free tips on LinkedIn. Uh you've
+[00:06:35] done also free webinars
+[00:06:38] um and all of that also the the the PPC
+[00:06:40] edge newsletter which like you're doing
+[00:06:42] with miles together. Um but why do you
+[00:06:45] share so much knowledge? Don't you fear
+[00:06:47] that then nobody will will book you
+[00:06:50] anymore as a freelancer?
+[00:06:52] >> No, it never happened to me. It never
+[00:06:54] happened to me. So, uh I think since the
+[00:06:56] very first day I started um I started
+[00:06:58] posting on LinkedIn. Um every now and
+[00:07:01] then, sharing tactics, sharing results,
+[00:07:04] sharing what worked for me, what didn't
+[00:07:06] work for me. Um, and that really worked
+[00:07:09] for me um, in terms of attracting
+[00:07:12] customers, in terms of attracting
+[00:07:14] freelance clients, but also later for
+[00:07:16] the courses that I sold. Um, and I think
+[00:07:19] it's one of the better ways to to find
+[00:07:22] customers and to find leads because if
+[00:07:25] you don't share knowledge, if you don't
+[00:07:27] share your um, your results, anything
+[00:07:30] that works for you or maybe don't work
+[00:07:32] for you, people won't hear hear about
+[00:07:34] you. Um and I think um by doing that
+[00:07:38] proactively and really in a well a large
+[00:07:41] scale way I managed to build a uh
+[00:07:44] personal brand for myself um and managed
+[00:07:46] to also build out PepsiC Mastery
+[00:07:48] together with Miles what it is today. Um
+[00:07:51] and yeah we are inside of the knowledge
+[00:07:53] business uh you are as well. Um we are
+[00:07:56] both selling our services to customers
+[00:07:59] to help them better um to help them with
+[00:08:02] better results within Google Ads. you do
+[00:08:05] some other stuff as well. Um so that is
+[00:08:07] knowledge in its sense already. Uh but
+[00:08:10] obviously we also sell uh courses,
+[00:08:12] knowledge products, we have a community
+[00:08:14] uh which is essentially based on
+[00:08:16] knowledge itself. So if we are not going
+[00:08:18] to give that away in any sense as well
+[00:08:21] um people won't know about the stuff we
+[00:08:24] have them that we can offer them. Uh
+[00:08:27] people won't know about the quality
+[00:08:29] standards that we have for ourselves. Um
+[00:08:32] so I think it is a must to to do that.
+[00:08:35] Um yeah
+[00:08:38] >> makes a lot of sense. Um you already
+[00:08:40] mentioned and I think everybody in the
+[00:08:42] audience also got got a good idea that
+[00:08:44] you basically do a lot of stuff. So uh
+[00:08:47] the freelance business um you record
+[00:08:50] courses. You're also active in the PPC
+[00:08:53] hub. You're like in in in a way you have
+[00:08:55] this uh two-sided uh work relationship
+[00:08:59] with the PPC hub. you were a member of
+[00:09:02] it in a way because you also engage in
+[00:09:03] the community but you're also building
+[00:09:05] it in a way so it's it's quite meter um
+[00:09:08] but what I think and like this is not a
+[00:09:12] a particularly PPC related topic but how
+[00:09:14] is your week structured like how do you
+[00:09:17] balance all of that how do you approach
+[00:09:19] it because
+[00:09:21] like I mean deep work all that stuff how
+[00:09:24] do you focus how do you prioritize I
+[00:09:26] think it's something that is relevant
+[00:09:28] for everybody so I'd like to get your uh
+[00:09:31] your thoughts on that.
+[00:09:33] >> Yeah, really good question. So, I
+[00:09:35] struggled with that for a long long
+[00:09:37] time. Ever since I began freelancing, um
+[00:09:40] uh my days were kind of messy, my weeks
+[00:09:42] were kind of messy and all over the
+[00:09:44] place. Um I still make long hours, um
+[00:09:48] long days, and I also tend to work in my
+[00:09:50] weekends because I love what I do. Uh
+[00:09:53] and I love working. It isn't a
+[00:09:54] punishment for me. I love building uh
+[00:09:57] but I do it in a way more structured way
+[00:10:00] than uh compared to two three years ago.
+[00:10:03] So two three years ago um I basically
+[00:10:06] had a really big bucket of freelancing
+[00:10:08] clients that I needed to work for. I
+[00:10:11] think at peak moment I had 18 19
+[00:10:14] freelancing clients uh ranging from €300
+[00:10:17] per month in terms of budget all the way
+[00:10:19] to well 1 million that grew even more
+[00:10:23] nowadays. Um and it was a tough tough
+[00:10:26] thing to manage all of that by myself
+[00:10:28] because people uh customers mail they
+[00:10:30] call you they WhatsApp you you have
+[00:10:32] meetings you have reporting days you
+[00:10:34] need to do the actual work. Um and that
+[00:10:37] can be quite challenging to to manage.
+[00:10:39] Um I almost got burned out at a moment
+[00:10:42] where I was like now I have to slow down
+[00:10:45] a bit because I was doing it all uh in a
+[00:10:48] way too too fast pace. Um then I began
+[00:10:51] to uh structure my days in a better way.
+[00:10:55] Um where I basically created blocks for
+[00:10:58] myself. Uh and I started to become
+[00:11:00] really strict for my freelancing
+[00:11:02] clients. Like I told them, hey, this is
+[00:11:05] how I'm going to work for you uh
+[00:11:07] starting uh from next month. I'm going
+[00:11:10] to work for you every single Monday
+[00:11:12] afternoon from 2 to 5. um if it was like
+[00:11:16] a a customer doing 12ish hours per month
+[00:11:19] because you can easily divide that by
+[00:11:21] four. You have a nice block in your uh
+[00:11:24] uh morning or afternoons and then I told
+[00:11:26] my customer, hey, if you need me, um I'm
+[00:11:28] there uh at that very moment. I can pick
+[00:11:31] up the I can pick up the phone. Um we
+[00:11:34] can schedule calls, but in any other uh
+[00:11:37] days in different hours, that isn't
+[00:11:39] going to be possible. Um I lost a client
+[00:11:43] um from the 18ish I had by doing that.
+[00:11:47] But it gave me so much more clarity and
+[00:11:50] focus throughout the days because uh
+[00:11:52] people knew that when I was going to
+[00:11:54] work for them uh I was only available at
+[00:11:56] a particular time slot and my days were
+[00:11:59] very much structured in a very very
+[00:12:01] structured way. Uh so that was
+[00:12:03] essentially a lot of deep work that I
+[00:12:05] was able to do without getting
+[00:12:06] distracted um a lot. Um well uh moving
+[00:12:11] forward to um to to nowish uh and maybe
+[00:12:16] a year or two ago I had to slow down on
+[00:12:20] a lot of freelancing clients because it
+[00:12:21] simply wasn't able possible for me to do
+[00:12:24] anymore to do it all. Um if you can
+[00:12:27] recall our first Google s masterass that
+[00:12:30] we did maybe two and a half years ago or
+[00:12:32] something maybe even 3 years ago right
+[00:12:34] now um I made that together with Miles
+[00:12:37] uh when it was fulltime freelancing and
+[00:12:39] was very much packed with uh with client
+[00:12:42] hours every single day in the week and I
+[00:12:44] did that did all of that in the evening
+[00:12:46] hours but it isn't sustainable to do so
+[00:12:49] we only were able to do that for a short
+[00:12:51] amount of uh period of time and then it
+[00:12:53] began slowly um going back in the amount
+[00:12:57] of freelancing clients and right now I
+[00:12:59] have a handful of freelancing clients
+[00:13:00] that I love to work for with lots of
+[00:13:03] budgets, lots of freedom, amazing people
+[00:13:05] to work for. Um I'm still getting paid
+[00:13:08] uh quite well from those freelancing
+[00:13:11] clients and I can uh still well do my
+[00:13:14] practice um or walk the talk
+[00:13:17] essentially. Uh and I have a lot of time
+[00:13:20] to work on um the PPC hub and PPC
+[00:13:23] mastery related stuff. Um because if you
+[00:13:26] want to make great content not only for
+[00:13:29] the front end which is free but also in
+[00:13:30] the back end in terms of uh everything
+[00:13:33] people need to know from fundamentals
+[00:13:35] all the way to advanced stuff you need
+[00:13:38] to have time for that in order to create
+[00:13:40] well ststructured knowledge products. Uh
+[00:13:43] so I now try to combine that in a very
+[00:13:45] structured way. Um which is giving me a
+[00:13:48] lot of clarity and a lot of rest. Um,
+[00:13:50] and I think I can still do a lot of
+[00:13:53] great work for my my freelancing
+[00:13:55] clients. On the other side, I have
+[00:13:57] complete freedom and empty calendar to
+[00:14:00] focus on stuff that really matters for
+[00:14:02] the PPC hub.
+[00:14:04] >> Very cool. Um, it resonates so much uh
+[00:14:07] with me and I just want to add one note
+[00:14:09] to that. Um I remember as a kid uh I had
+[00:14:13] like one or two like basically not
+[00:14:17] friends but basically friends from my
+[00:14:19] parents and they were in my opinion as a
+[00:14:22] kid they were successful and they were
+[00:14:23] basically doing a lot of calls or they
+[00:14:26] always had appointments or like um being
+[00:14:29] on the phone a lot and I always felt
+[00:14:31] like oh man this is what success looks
+[00:14:34] like and I think it's something that is
+[00:14:36] programmed into the minds of a lot of
+[00:14:38] people that basically
+[00:14:40] successful people have a a booked
+[00:14:42] calendar and it's something that so
+[00:14:45] exactly being busy because being busy
+[00:14:48] basically makes you a successful
+[00:14:51] business person whatever um and I feel
+[00:14:53] like your approach is so refreshing and
+[00:14:55] I felt the same I can just give the
+[00:14:57] perspective from like an an agency
+[00:14:59] founder that sometimes you have to solve
+[00:15:02] hard problems and for hard problems you
+[00:15:04] need time to think and to dive into them
+[00:15:07] and sometimes you need three
+[00:15:09] to do a deep dive into a topic and if
+[00:15:10] you have calls lined up. So today, this
+[00:15:13] afternoon, it's a very bad example. So
+[00:15:15] I've broken my own rules because I had
+[00:15:17] these two meetings and now our obviously
+[00:15:19] great meeting, but you need this free
+[00:15:23] time and I think that most clients also
+[00:15:26] are generally like they understand it if
+[00:15:30] you explain to them the benefit benefit
+[00:15:32] for them. So if you explain to them,
+[00:15:33] hey, if I'm stretched thin all the time,
+[00:15:36] I will do worse work for you. I can do
+[00:15:38] better work for you if I have a clear
+[00:15:40] mind and I have time to dive into that.
+[00:15:43] So uh yeah, I just want to give a big
+[00:15:46] plus one on your thoughts also from my
+[00:15:49] from my experience.
+[00:15:50] >> Yeah, great addition. And I think um you
+[00:15:52] can also play the UNO reverse card. So,
+[00:15:55] for example, if people uh still call you
+[00:15:58] on a time slot where uh you aren't
+[00:16:01] working for them, then you can uh tell
+[00:16:03] them, hey, you're now interrupting me uh
+[00:16:06] within somebody else's uh slot, so to
+[00:16:09] say. Uh you wouldn't want that to happen
+[00:16:11] uh with your own slot as well because if
+[00:16:13] I'm work if I'm working for you, I want
+[00:16:15] to have a very clear focused mindset and
+[00:16:18] I want to do I want to be as efficient
+[00:16:20] as possible. Um, and I always use the
+[00:16:23] term return on efficiency, return on
+[00:16:25] effort uh, instead of ROI. Uh, to do as
+[00:16:29] um, uh, effective work as possible
+[00:16:31] within the time that you have available.
+[00:16:33] And you can only do that if you aren't
+[00:16:35] getting distracted by by anybody. Um,
+[00:16:38] and clients understand that. Um, and
+[00:16:40] they can only try it two times, three
+[00:16:43] times. Um, yeah. And then after that,
+[00:16:46] um, they will gradually learn at least
+[00:16:48] from my perspective.
+[00:16:50] >> Yeah. Nice. Very, very well put. Um, I
+[00:16:53] think that probably a lot of people in
+[00:16:55] the audience um like me to transition
+[00:16:57] the conversation over to a little bit
+[00:16:59] more of the Google Ads, PPC, uh, paid
+[00:17:03] search, uh, nerdy stuff. So, uh, I'm
+[00:17:06] happy to do do that for you guys. Me
+[00:17:08] too. Um so yeah we've like there was a
+[00:17:11] lot of talk in the last month especially
+[00:17:15] um about I think it was more in the SEO
+[00:17:18] bubble um but about AI overviews chat
+[00:17:21] GPT perplexity
+[00:17:24] um the claim Google is dead um nobody
+[00:17:27] really uh using Google anymore which at
+[00:17:30] least in my opinion is just wrong so
+[00:17:33] it's not it's factually inaccur so it's
+[00:17:36] something I heard that quote which I
+[00:17:37] liked It's factually inaccurate although
+[00:17:40] it might be emotionally correct. So some
+[00:17:43] people might feel that it's this way
+[00:17:46] because their mother or their
+[00:17:47] grandmother even is starting to use chip
+[00:17:50] but the facts tell a different story. So
+[00:17:52] but that put aside um as someone who is
+[00:17:58] deeply involved in that that you are and
+[00:18:01] on two perspectives. So you basically
+[00:18:03] you are in the weeds like hands on in
+[00:18:06] accounts. um doing that stuff and then
+[00:18:09] you also have this great like overview
+[00:18:11] of the market with all the people in the
+[00:18:13] PPC hub people you're talking to etc. So
+[00:18:16] how do you see AI search engines chat
+[00:18:20] GBD perplexity potentially impacting
+[00:18:23] Google ads and PPC in general?
+[00:18:26] Uh yeah, I think there was a lot of
+[00:18:28] panic in the uh past couple of months uh
+[00:18:30] past couple of years since Chip
+[00:18:33] essentially launched and we had uh
+[00:18:35] suddenly LLM that we could talk to that
+[00:18:37] basically know everything and have an
+[00:18:40] answer to every every single thing on
+[00:18:42] the on the world. Um but I think um a
+[00:18:45] lot of it is really overrated and we
+[00:18:47] have a lot of data to back that up. Um
+[00:18:51] not so long ago we had an event in the
+[00:18:53] Netherlands called Friends of Search.
+[00:18:55] It's always a great event to be at. Um,
+[00:18:58] and they had Rand Fiskin on the stage. I
+[00:19:01] guess you know the guy, right?
+[00:19:02] >> Of course.
+[00:19:03] >> I've been following his whiteboard
+[00:19:04] Fridays since I started in online
+[00:19:06] marketing. Really epic uh really epic
+[00:19:08] YouTube channel he had. I think it was
+[00:19:10] on Vimeo, but none
+[00:19:12] doesn't matter. uh the guy um did a
+[00:19:15] really incredible detailed analysis
+[00:19:18] about market shares of LLM's uh like
+[00:19:22] OpenAI Chet versus uh Google and I think
+[00:19:27] only um the the the real market share of
+[00:19:31] CHP in that case was only 1 something
+[00:19:35] something%. So it was this small this
+[00:19:38] small. So all of the uh all of the uh
+[00:19:41] panic where Google ads is going to die
+[00:19:44] or Google itself is going to die and we
+[00:19:46] will be out of we will be out of uh out
+[00:19:49] of a job as a Google ads specialist and
+[00:19:51] we have to transition to LLM uh ad
+[00:19:53] specialist or whatever. Uh that was way
+[00:19:56] way overreacted. Um obviously there is a
+[00:20:00] shift going on. Um we can see that
+[00:20:03] ourselves. Um, I'm using LMS every
+[00:20:05] single day. Uh, but I'm still using
+[00:20:07] Google to purchase products. I'm still
+[00:20:10] using Google to search local businesses
+[00:20:12] to help me out. Um, if you just look at
+[00:20:17] me um, as an individual individual, I
+[00:20:20] use LLM CLT for knowledge related stuff
+[00:20:24] like hey, I want to know XYZ, please
+[00:20:27] give me the answer or I want to
+[00:20:28] brainstorm about that particular topic.
+[00:20:31] I'm not using it for uh commercial or
+[00:20:34] transactional intent yet. That might
+[00:20:37] change in the future. Um I still use
+[00:20:39] Google for that and I still think a lot
+[00:20:41] of people do the same because Google is
+[00:20:44] still as big as they were in the past.
+[00:20:47] Besides that, um Google was a bit late
+[00:20:50] in my in my personal opinion with
+[00:20:53] transitioning to the to the new AI
+[00:20:56] trend. It took them for example I think
+[00:20:59] it took them a year before they started
+[00:21:02] rolling out the first couple of
+[00:21:03] experiments but now they are making a
+[00:21:05] real um uh comeback so to say. We now
+[00:21:10] have AI oofuse we have AI mode we have
+[00:21:14] all sort of Gemini related um tools that
+[00:21:16] we can uh leverage in order to do the
+[00:21:19] same as what CHBT could do for example.
+[00:21:23] Plus, Google has a huge edge, a huge
+[00:21:27] moat that others do not have. Um, and I
+[00:21:31] think a lot of people forget that the
+[00:21:34] whole internet is essentially being
+[00:21:36] scraped and built by Google, so to say.
+[00:21:38] And I think OpenAI doesn't have that
+[00:21:40] data. They only have data that we are um
+[00:21:44] sharing with the system. And they're
+[00:21:46] using Google's index, I think, as far as
+[00:21:49] I know, uh, to scrape all of their
+[00:21:51] knowledge. Um so over here they are
+[00:21:54] still um uh not the owner of the data
+[00:21:58] and Google has everything. They have um
+[00:22:01] the web, they have uh Android, they have
+[00:22:05] uh Google Chrome, they have all sorts of
+[00:22:07] different um uh platforms, ecosystems
+[00:22:11] that we use on a daily basis where they
+[00:22:13] know everything about us as individuals.
+[00:22:17] Um, so I have a hard time believing that
+[00:22:19] CHPT or OpenAI or any competitor will
+[00:22:22] just steal their market share in a in a
+[00:22:26] blink. Uh, and if they do, then I think
+[00:22:28] Google needs to really really f up their
+[00:22:31] strategy in a couple of years. But I'm
+[00:22:33] really curious to to hear your thought
+[00:22:35] about that as well because you're some
+[00:22:37] somewhat more involved in the geo side
+[00:22:40] of things than I am. So
+[00:22:42] >> yeah. Yeah, I just did a post yesterday.
+[00:22:45] Um so where I basically had the take
+[00:22:50] that Google will win AI search against
+[00:22:52] Chad GPT. Um and I think the like I I
+[00:22:56] wrote out seven reasons. I don't want to
+[00:22:58] and um like bore the audience with it.
+[00:23:00] You can go to my LinkedIn profile and
+[00:23:02] check it out. But the key part in my
+[00:23:05] opinion is that um people are
+[00:23:08] underestimating the importance of a
+[00:23:11] search index. And I can just recommend
+[00:23:14] to everybody. So if you draw your like
+[00:23:18] the the majority of your knowledge about
+[00:23:20] that stuff from people posting on
+[00:23:23] LinkedIn, you have to dig deeper because
+[00:23:26] it's it's it's very valuable to look at
+[00:23:29] um like primary research or do your
+[00:23:32] primary research. And one thing that
+[00:23:34] basically came out is the CHGBT
+[00:23:37] uh first half of 2025 strategy. It's a
+[00:23:40] document, an internal document that had
+[00:23:42] to be uh brought in as evidence in the
+[00:23:45] the Google um Department of Justice
+[00:23:48] trial in the US. And um there's a lot of
+[00:23:51] the information that is basically um
+[00:23:54] blacked out. But this document basically
+[00:23:57] describes the vision that OpenAI has for
+[00:23:59] Chet GBT as becoming this super
+[00:24:02] assistant of our lives which makes a lot
+[00:24:05] of sense and which is also like which
+[00:24:07] which is in line with their public
+[00:24:09] comments. So I think this document is is
+[00:24:12] authentic um and that they basically say
+[00:24:16] on one like it's two sentences where
+[00:24:18] they say chatd is a super assistant that
+[00:24:21] deeply understands you and serves as
+[00:24:23] your interface to the internet and then
+[00:24:25] I think this is the most important part
+[00:24:27] to fully be that interface we need a
+[00:24:30] search index and the ability to take
+[00:24:32] actions on the web and this is something
+[00:24:35] that um Google obviously has and does
+[00:24:39] Not and we have saw we we saw a lot of
+[00:24:42] reports about um CHPT now using Google
+[00:24:45] as their basically uh web index or like
+[00:24:48] the search back end because they had
+[00:24:50] like in the in the trial hearing Nick
+[00:24:53] Turley which is actually a guy from
+[00:24:55] Germany who's now Chubby um product lead
+[00:24:59] or however they call it like the the
+[00:25:01] product guy for Chubby um he basically
+[00:25:03] said that they have issues with provider
+[00:25:05] number one which is probably Bing. So,
+[00:25:08] and I think it's like it's it it makes a
+[00:25:10] lot of sense because obviously Bing is
+[00:25:13] far like less quality searchers than
+[00:25:16] Google. And you just you just have to
+[00:25:18] ask yourself, so what do people
+[00:25:21] generally value when they search for
+[00:25:23] information? The the most important part
+[00:25:27] is not like the UI of the search and all
+[00:25:30] of that, but it's accuracy. Like the
+[00:25:32] information has to be accurate. And the
+[00:25:35] problem with JGBT although they are
+[00:25:37] doing model grounding etc but if the
+[00:25:40] information is hallucinated like it's
+[00:25:43] always a bad user experience and the
+[00:25:45] model can be trained on five trillion
+[00:25:48] parameters and obviously like I'm super
+[00:25:51] impressed by the progress but you have
+[00:25:53] to have a a good basis of factually
+[00:25:57] accurate information and the Google
+[00:25:58] search index with all the core updates
+[00:26:01] the quality rating guidelines and all
+[00:26:03] that stuff that Google has developed.
+[00:26:04] over 20 years. It's something where
+[00:26:05] there's no shortcut to it and obviously
+[00:26:08] Chip and Open are acknowledging it
+[00:26:11] themselves. So yeah, but I think the
+[00:26:14] problem, the key problem is that there
+[00:26:17] are a lot of startups uh that have a
+[00:26:20] commercial interest in their notion of
+[00:26:22] Google going down and Chad being the
+[00:26:25] next uh super Google being true because
+[00:26:28] it's it's VC money pouring in like
+[00:26:31] 10 million seed rounds, 40 million
+[00:26:34] Sirius Bs and like
+[00:26:36] >> like it's nothing.
+[00:26:37] >> Yeah. And I I I really hope for them to
+[00:26:40] succeed. But obviously like everybody
+[00:26:42] just has to keep in mind every VC knows
+[00:26:45] that there might be just two or one
+[00:26:48] successful startup from 10 investments
+[00:26:50] they do. But it's their bet and this is
+[00:26:54] why a lot of people are putting out
+[00:26:56] research and I don't want to blame
+[00:26:58] anyone but there's a tool AI search
+[00:27:01] visibility monitoring tool from the US.
+[00:27:03] They just did a series B. You can draw
+[00:27:05] your own conclusions and they are
+[00:27:07] putting out a research which if you if
+[00:27:09] you put a critical thought on it is
+[00:27:12] basically just it's it's advertising
+[00:27:15] but in the like put as research and this
+[00:27:21] is something that
+[00:27:24] people have to just think more
+[00:27:25] critically about it and I just want to
+[00:27:27] advise everybody to draw your own
+[00:27:28] conclusions and try to it's also what I
+[00:27:30] tell my team I tell my team hey you have
+[00:27:33] to you have to get an own idea and an
+[00:27:36] own perspective about how this will play
+[00:27:38] out. And it doesn't have to be true.
+[00:27:41] It's just if you ask yourself, hey, what
+[00:27:42] do I believe? Then you have then you ask
+[00:27:45] different questions like and you just
+[00:27:48] you your your opinion should not be
+[00:27:51] basically the sum of the last 10
+[00:27:53] LinkedIn posts you've read.
+[00:27:56] >> Correct.
+[00:27:57] >> This is my take.
+[00:27:58] >> Correct.
+[00:27:59] >> How long do you How long do you think
+[00:28:01] about these kinds of things, Nicholas?
+[00:28:03] Hey Bob, we both have a full calendar
+[00:28:05] and we need some some time to think.
+[00:28:08] When are your thinking uh thinking
+[00:28:10] moments?
+[00:28:11] >> Yeah, Bob, you're capturing the
+[00:28:13] interview. I just want to point that out
+[00:28:15] for the audience.
+[00:28:16] >> Don't blame me. Don't blame me, guys. If
+[00:28:19] you feel like I should ask questions to
+[00:28:20] Bob, um he he he's to blame.
+[00:28:23] >> No, but I think like it's a constant
+[00:28:25] thing, you know, and it's something as
+[00:28:26] you said, you basically said you're also
+[00:28:29] working on the weekends and I so
+[00:28:31] obviously have a small kid. I try to
+[00:28:33] reduce the the time I work, but I felt
+[00:28:37] like to to be so I'm I'm I'm completely
+[00:28:40] honest here. I'm sharing stuff that I'm
+[00:28:41] not always sharing. Um I was actually a
+[00:28:44] little bit bored uh a few months ago
+[00:28:47] because I felt like yeah, it's it's
+[00:28:49] going well in the agencies and we have
+[00:28:51] good plans, whatever, but the ecosystem
+[00:28:52] hasn't substantially changed. like there
+[00:28:55] are Google core updates and obviously
+[00:28:57] there's performance max and all that
+[00:28:58] stuff but let's be honest there hasn't
+[00:29:01] been this substantial change and I think
+[00:29:04] I was just like for me it was this new
+[00:29:08] awakening where I felt like hey this is
+[00:29:11] a moment again where you where you have
+[00:29:14] to decide if you want to stand on the
+[00:29:16] sidelines or if you want to be in the
+[00:29:19] weeds and if you want to be and I don't
+[00:29:21] want to overexaggerate my position here
+[00:29:23] But if you want to be one of the people
+[00:29:27] that think about how this will go and
+[00:29:30] this is just a decision I made and
+[00:29:32] everything I read so it's it's a
+[00:29:35] constant forming of opinions. So um if I
+[00:29:39] if I see something on LinkedIn and
+[00:29:40] somebody has an interesting take like if
+[00:29:43] like if I if I read this for one minute,
+[00:29:46] I try to invest at least 15 or 20
+[00:29:49] minutes to understand it better to do
+[00:29:51] something like checking this um court
+[00:29:54] documents or to find there was an
+[00:29:58] internal leak from um OpenAI where they
+[00:30:01] basically
+[00:30:03] um forecasted a billion in revenue from
+[00:30:06] what they for free user monetization
+[00:30:08] from 2026, which led to me thinking and
+[00:30:12] obviously also a lot of other people,
+[00:30:14] what can it be? Will it be uh affiliate
+[00:30:16] deals they do based on their new product
+[00:30:19] grids they have and the the Shopify
+[00:30:21] checkout integration they're potentially
+[00:30:23] doing? Will it be ads? because obviously
+[00:30:25] like I'm hoping for a moment where we
+[00:30:30] can have a competitive edge uh against
+[00:30:32] others and also where we just maybe
+[00:30:38] understand stuff better fundamentally
+[00:30:40] not just based on some geo playbook that
+[00:30:43] someone is sharing for a comment on
+[00:30:45] LinkedIn where we just understand it
+[00:30:47] fundamentally better to bring better
+[00:30:49] results for our clients and obviously in
+[00:30:53] the end it's marketing So help them be
+[00:30:55] more successful in their business to
+[00:30:57] also be more successful in our business.
+[00:31:00] And so I can't really say the amount of
+[00:31:03] time I put into this. I think it's
+[00:31:05] something that just
+[00:31:07] I see it as my role in the company to
+[00:31:10] constantly
+[00:31:11] just stretch out my hand in the market
+[00:31:15] and to understand what's valuable for
+[00:31:17] us, what is relevant, what are signals
+[00:31:19] that I should like dive deeper into. Um,
+[00:31:23] so it's em embedded in in my day-to-day
+[00:31:26] basically.
+[00:31:27] >> Yeah. A visionary kind of role for
+[00:31:29] yourself.
+[00:31:30] >> Yeah. And your company as well. I think
+[00:31:32] everybody like those.
+[00:31:34] >> Yeah. How do you do it? Like like are
+[00:31:37] you are you reading certain stuff? So
+[00:31:41] you obviously said you're following Ren
+[00:31:43] Fishkin from Spark to very interesting
+[00:31:45] text all the time. He's for example very
+[00:31:47] very skeptic of a lot of things and I
+[00:31:49] find it refreshing. Um it's a balance to
+[00:31:51] all the hype.
+[00:31:53] >> Um but yeah, what do you read? Who do
+[00:31:55] you follow? How do you participate in
+[00:31:58] that discussion?
+[00:31:59] >> My my core uh news source is generally
+[00:32:04] the the the source where it comes from
+[00:32:06] the official source. So if Google is
+[00:32:08] announcing certain certain features,
+[00:32:10] certain certain important steps, I
+[00:32:13] always go through um their Google
+[00:32:15] marketing marketing blogs for example, I
+[00:32:18] try to understand what they're really
+[00:32:20] saying and what nudges they are giving
+[00:32:23] away. Um besides all of the official
+[00:32:26] stuff, I like to follow um uh a couple
+[00:32:29] of really solid LinkedIn profiles that I
+[00:32:32] like to follow with different different
+[00:32:34] noises, different sounds. um something
+[00:32:38] different than the top 10 lists that a
+[00:32:41] lot of people make nowadays. Uh but post
+[00:32:44] with actual value that makes you think.
+[00:32:46] Uh and I try to to to form an opinion uh
+[00:32:50] based on all of them combined. Uh what I
+[00:32:53] rarely do is reading online marketing
+[00:32:56] related books because most of them are
+[00:32:58] outdated uh and they can't keep up with
+[00:33:00] the fast pacing u the fast space that we
+[00:33:03] have right now. and also um news related
+[00:33:07] sites like search engine journal uh
+[00:33:10] search engine lands all of those were
+[00:33:12] really solid in my opinion in the past
+[00:33:15] but I don't go over them as much anymore
+[00:33:18] um if there's something newsworthy you
+[00:33:21] will see it o everywhere uh and then um
+[00:33:25] you're able to find the actual source
+[00:33:27] and then dive deeper combine that with
+[00:33:29] people's opinion and then also try to
+[00:33:31] form your own uh that's how I go about
+[00:33:34] Yeah,
+[00:33:35] >> very good. I think it also it makes a
+[00:33:37] lot of sense because um nothing great
+[00:33:39] has ever come from something that is
+[00:33:41] easy and just scrolling through LinkedIn
+[00:33:43] and then thinking that you potentially
+[00:33:46] got like um crazy insights that nobody
+[00:33:49] else has doesn't make any sense. So
+[00:33:50] obviously if you want to at least I
+[00:33:52] think if if um you want to have a
+[00:33:56] competitive competitive edge um against
+[00:33:58] others you have to either dig through
+[00:34:02] stuff that 90% of the people don't want
+[00:34:06] to put the time in to dig through it to
+[00:34:07] test stuff that 90% of the people are
+[00:34:09] not willing to test and it's always this
+[00:34:12] matter of like you have to you have to
+[00:34:16] um do your like draw your own
+[00:34:19] conclusions I also for example I don't
+[00:34:21] like the term best practices because I
+[00:34:24] think best like some people feel like
+[00:34:26] hey adhering to best practices makes a
+[00:34:28] lot of sense. In my opinion it doesn't
+[00:34:30] because it's a commodity like everybody
+[00:34:32] can do it. The only thing that is really
+[00:34:34] valuable are tested practices. So stuff
+[00:34:36] that you have actually tried out where
+[00:34:38] you know how it works the nuances behind
+[00:34:41] it.
+[00:34:42] Ideally you've done it across a
+[00:34:44] portfolio of accounts for example. So
+[00:34:46] maybe to go back a little bit into the
+[00:34:48] Google Ads deep dive, can you give away
+[00:34:53] any nugget
+[00:34:54] about tested practices that you've done
+[00:34:58] in the past or maybe also that you're
+[00:35:00] working on right now? Like I mean take
+[00:35:03] us take us with with you into the Bob
+[00:35:06] Meyer machine room and stuff that you're
+[00:35:09] that you've learned that maybe a lot of
+[00:35:12] people don't know and that you kept a
+[00:35:14] secret. um but that you want to share
+[00:35:16] with the audience today.
+[00:35:19] >> I don't have many secrets. I'm an open
+[00:35:20] book and I try to I try to teach people
+[00:35:23] the stuff that I know and I think that's
+[00:35:25] um what what what makes our products my
+[00:35:28] products valuable is I don't I don't um
+[00:35:32] keep stuff for myself. Um I understand
+[00:35:34] if people do that if they have an agency
+[00:35:37] and they want to create an edge, but I'm
+[00:35:39] in a different kind of business. So I
+[00:35:41] want to give people as much valuable as
+[00:35:43] possible. um where they pay for. Uh so
+[00:35:46] therefore I always send out all of the
+[00:35:49] knowledge that I know and try to make it
+[00:35:52] consumable in a way that makes uh that
+[00:35:54] makes sense. Um uh but yeah uh the Bob
+[00:35:58] Meyer machine room uh it's low in
+[00:36:01] caffeine right now. No.
+[00:36:04] >> Uh the the thing that I think a lot of
+[00:36:08] people are hungry for and it's also a
+[00:36:10] core thing that we hammer on uh with PPC
+[00:36:13] mastery are shiny objects. Um and it
+[00:36:16] sounds really really boring because
+[00:36:18] we've repeated that for so long. Uh but
+[00:36:21] I still see people falling back on uh
+[00:36:25] tactics they saw online. um stuff they
+[00:36:29] want to try out for themselves because
+[00:36:31] it sounds cool. Um but I I found out the
+[00:36:35] hard way in a lot of uh cases that it
+[00:36:37] just doesn't work and it and if it
+[00:36:40] works, it only adds a couple of
+[00:36:42] percentages in terms of uh incremental
+[00:36:45] revenue or profit, but you've got like
+[00:36:47] this extra humongous load of management
+[00:36:50] complexity to your accounts. Um, so the
+[00:36:53] stuff that I really adhere to and swear
+[00:36:56] by are sticking to fundamentals and it's
+[00:36:58] also a core messaging that we use for
+[00:37:01] everything that we do. Uh, we don't call
+[00:37:03] them best practices. Uh, we call them
+[00:37:05] fundamentals and I think best practices
+[00:37:08] are in fact the same for a lot of
+[00:37:10] accounts and a lot of customers. Um, uh,
+[00:37:13] but they can differ from, uh, case by
+[00:37:15] case. And therefore, a really frequent
+[00:37:18] word that we drop a lot is it depends.
+[00:37:22] uh because it really depends if a best
+[00:37:24] practice is a best practice for your
+[00:37:25] unique situation. Um but yeah, there are
+[00:37:28] a couple of fundamental areas um that
+[00:37:31] makes a Google Ads account succeed. Um
+[00:37:34] and a lot is I think basic knowledge. In
+[00:37:40] Dutch, we have a really uh simple word
+[00:37:43] for that. It's called benant.
+[00:37:45] Maybe there it sounds like a little bit
+[00:37:47] German. Uh it's like thinking logically.
+[00:37:50] um like is the thing that I'm doing
+[00:37:53] right now the best possible thing that I
+[00:37:55] can do for the user that is searching
+[00:37:58] for a particular problem? Um am I um
+[00:38:02] sending out the correct ad? Am I um uh
+[00:38:06] sending them over to a optimized landing
+[00:38:09] page that has just one core offer with
+[00:38:13] one core call to action? And is there
+[00:38:15] like a really solid message match
+[00:38:17] between all of that combined? And if
+[00:38:19] somebody like, hey, this is exactly what
+[00:38:21] I'm looking for right now, I'm go I'm uh
+[00:38:23] I'm I'm about to go ahead and take
+[00:38:25] action, whatever it may be. Uh and I
+[00:38:28] think with everything with regards to
+[00:38:31] Google ads or just marketing in general,
+[00:38:33] it's about thinking logically um what
+[00:38:36] does your user want? uh and if you start
+[00:38:39] there and start fabricating that whole
+[00:38:43] journey backwards from that foundation
+[00:38:46] on, I think advertising and marketing is
+[00:38:49] um incredibly easy. Uh and I don't think
+[00:38:51] you need a lot of complex um stuff going
+[00:38:54] on u in order to have great success uh
+[00:38:58] with Google ads in this particular
+[00:38:59] sense. Um, so yeah, that's basically my
+[00:39:03] core fundamental take is that I see that
+[00:39:06] a lot of people are um over complicating
+[00:39:08] stuff and they might win that additional
+[00:39:10] 1% like I just mentioned, but for what
+[00:39:13] cost? If you need to have an extra one
+[00:39:16] day a week of work to manage all of that
+[00:39:19] complexity um for that 1% extra
+[00:39:22] incremental revenue, well, you might be
+[00:39:24] better off uh taking a better look at uh
+[00:39:27] your offer, your landing pages, the way
+[00:39:29] your pages are structured, the way you
+[00:39:31] are um placing your call to action on
+[00:39:35] your landing pages and pulling people
+[00:39:37] through the funnel, which is really
+[00:39:40] generic in a way. Uh but you will get
+[00:39:42] the idea. Um and with everything I try
+[00:39:45] to remember myself, okay, what is the
+[00:39:47] return on effort over here? Um and that
+[00:39:51] really helps for me. Um and nine out of
+[00:39:53] 10 times it comes back to the
+[00:39:55] fundamentals. Um and yeah, we basically
+[00:39:59] created a ninestep framework um for
+[00:40:03] ourselves but also uh the PPC hub
+[00:40:06] members that we like to go over and
+[00:40:08] teach that touches on every single one
+[00:40:11] of those fundamental areas. And if you
+[00:40:13] do them right, if you score like a eight
+[00:40:16] plus out of 10 in every single area, um
+[00:40:20] you're almost guaranteed to to have a
+[00:40:22] solid running Google ads account.
+[00:40:25] >> Yeah. So long answer maybe but um I
+[00:40:29] don't want to I never over complicate
+[00:40:31] things um uh and I'm not planning to do
+[00:40:35] so.
+[00:40:36] >> Yeah. I mean there's also there's a
+[00:40:39] value in this train of thought already
+[00:40:42] because a lot of people I think feel
+[00:40:44] like the simple answer
+[00:40:47] sometimes can't be the last answer
+[00:40:50] because sometimes a lot of people think
+[00:40:52] hey to have great success it has to feel
+[00:40:54] complicated but I I generally like your
+[00:40:57] approach. Um I also think what you
+[00:41:00] mentioned with um basically looking at
+[00:41:03] the search intent and basically working
+[00:41:04] back from the customer's intent. This is
+[00:41:07] something that sounds so simple but I
+[00:41:08] want to emphasize it again for the
+[00:41:10] audience because a lot of people
+[00:41:12] especially like if you're working with
+[00:41:14] clients
+[00:41:16] like a lot of them will tend to speak
+[00:41:19] from their internal perspective like
+[00:41:21] they will will speak from yeah but
+[00:41:24] there's this competitor we should do
+[00:41:26] competitor targeting on them because I
+[00:41:28] also want to hear you're taking
+[00:41:30] competitor targeting in a second um but
+[00:41:33] they if if they search for whatever
+[00:41:36] search for this company, we should have
+[00:41:38] ads there because this is where we get
+[00:41:41] the customers. And I like we tell them,
+[00:41:43] hey, but what's their intent? Their
+[00:41:44] intent is not to search for you. Their
+[00:41:46] intent is search for your competitor.
+[00:41:47] And your chances of winning them over
+[00:41:50] might be very low unless you have a very
+[00:41:52] very strong uh USP or competitive edge,
+[00:41:55] >> competitor pages. Yeah,
+[00:41:57] >> exactly. But this is something that I
+[00:42:00] feel like too few people understand
+[00:42:03] really on this deep level where they
+[00:42:05] also stand up to their clients and say
+[00:42:08] not only in the in the context of
+[00:42:09] competitor targeting but in the context
+[00:42:11] of we have to understand the users's
+[00:42:14] intent on a deep level and if we feel
+[00:42:16] like
+[00:42:18] it's not working and if we check the
+[00:42:21] setup and everything looks fine then it
+[00:42:24] it might not be their intent to the the
+[00:42:27] thing that we are actually offering. But
+[00:42:30] yeah, how what's your take basically
+[00:42:32] around this whole competitor targeting
+[00:42:35] and trying to yeah maybe broaden how you
+[00:42:40] approach users, broaden keyword sets,
+[00:42:43] etc. and maybe losing a little bit of
+[00:42:46] the feeling for the intent like what's
+[00:42:48] your experience with that?
+[00:42:50] Yeah, just to go back real quick um to
+[00:42:53] to those client conversations. Um I
+[00:42:56] recently had a coaching call with
+[00:42:58] somebody that um that told me, "Yeah, my
+[00:43:01] customer initially said, "Hey, this
+[00:43:04] program will sell itself." Um like those
+[00:43:07] kinds of things are really, really,
+[00:43:09] really red flags that you as a
+[00:43:11] specialist um need to need to overstep
+[00:43:14] and need to ignore. uh because if you're
+[00:43:16] going to get influenced by your
+[00:43:18] customers in those kinds of way, you're
+[00:43:20] going to go the wrong route real quick.
+[00:43:23] Uh so I think uh that comes with
+[00:43:25] experience. Um and if you know what
+[00:43:27] you're doing, you can easily uh give
+[00:43:29] them a different take uh in order to
+[00:43:32] talk them away from uh well not
+[00:43:34] optimizing land pages because it will
+[00:43:36] sell itself. But just to add on that
+[00:43:38] little part that you just mentioned, um
+[00:43:41] stuff like competitor targeting u it can
+[00:43:43] work. it can backfire. It really depends
+[00:43:47] on how good uh or bad your competitors
+[00:43:51] in the industry are uh or how more
+[00:43:54] supreme and superior your own uh offer
+[00:43:57] is. Um, generally speaking, the better
+[00:44:00] your offer, the better you are an
+[00:44:02] alternative to the competitor, the more
+[00:44:04] easier it it is to to bid on a
+[00:44:07] competitor keyword or keyword set. Uh,
+[00:44:10] bring them in and have them convert u
+[00:44:12] against a reasonable cost per action or
+[00:44:16] rorowass, whatever you're tracking in
+[00:44:18] terms of efficiency. Uh, but it doesn't
+[00:44:21] come um uh real simple. So, if you're
+[00:44:25] just going to start bidding on
+[00:44:26] competitors and you're using your uh
+[00:44:29] your regular landing page that you're
+[00:44:31] using for your uh generic commercial
+[00:44:34] transactional focused keywords, then
+[00:44:37] nobody is going to convert. At least not
+[00:44:39] a lot of people will convert. It will be
+[00:44:40] suboptimal. uh because in terms of um
+[00:44:44] intent quite logical like you mentioned
+[00:44:46] already people are searching for a
+[00:44:49] competitor of yours and if you're
+[00:44:51] actively bidding on those kinds of
+[00:44:52] keywords
+[00:44:54] um you might want to explain why you are
+[00:44:57] a better alternative and I always refer
+[00:44:59] to the intensely competitive um niche
+[00:45:04] which is uh project uh product project
+[00:45:07] marketing um sorry uh
+[00:45:10] >> project management software management.
+[00:45:12] Thank you so much. I'm low on caffeine
+[00:45:14] like I managed to say. Uh that really
+[00:45:17] intense um niche. They do it all in a
+[00:45:20] really really good way. So if you search
+[00:45:22] for monday.com
+[00:45:25] um you will see a epic comparison page
+[00:45:28] of Asana comparing Asana versus Monday
+[00:45:32] and explaining to the user why you why
+[00:45:36] they are a better alternative and why
+[00:45:38] you should give them a try and um choose
+[00:45:41] a trial. Um also the other way around
+[00:45:44] they're doing it vice versa. And I think
+[00:45:46] if you're going to um uh to do that from
+[00:45:49] that particular angle, trying to
+[00:45:51] understand what people are looking for
+[00:45:53] and how you can uh get them interested
+[00:45:55] in what you can offer them and why you
+[00:45:58] are in fact a better alternative, then
+[00:46:00] it starts to make sense. But there's a
+[00:46:02] lot of work involved because um not a
+[00:46:05] lot of comp uh companies want to start
+[00:46:07] creating really extensive um uh well uh
+[00:46:12] thought through competitor comparison
+[00:46:14] pages because it takes a lot of effort,
+[00:46:16] takes a lot of work. Uh there might be
+[00:46:19] some money involved because the page
+[00:46:20] needs to get designed. Um uh you need to
+[00:46:23] think about copy hierarchy, stuff like
+[00:46:25] that. So it isn't easily done. But if
+[00:46:28] everything was easy,
+[00:46:30] everybody would have uh would have had
+[00:46:33] the same great results. Uh and I think
+[00:46:35] that only um uh that's only applicable
+[00:46:39] for the ones that are willing to put in
+[00:46:41] the hard work. Um so that with regards
+[00:46:43] to competitor um targeting, I use it for
+[00:46:47] some of my clients where it works and
+[00:46:49] where they have an edge. uh uh where
+[00:46:52] other clients well uh it just doesn't
+[00:46:54] work even with uh focusing on competitor
+[00:46:57] pages and stuff like that.
+[00:46:59] >> Yeah.
+[00:47:00] >> Makes makes a lot of sense. I also think
+[00:47:02] like a lot of people think they can just
+[00:47:04] direct traffic um like someone is
+[00:47:07] searching for their competitor. They can
+[00:47:08] just direct it to their homepage and it
+[00:47:10] will just magically work. And I um saw
+[00:47:14] the same and I just recommend everybody
+[00:47:16] that wants to get an idea about that to
+[00:47:18] look at the project management examples
+[00:47:19] you you've just mentioned. I think
+[00:47:21] Monday.com for example is doing it
+[00:47:22] really well and also um companies like
+[00:47:25] RAMP for example so it's an expense
+[00:47:27] management finance management company
+[00:47:29] from the US in the US a very well-known
+[00:47:33] startup
+[00:47:35] and so you have to always take it with a
+[00:47:38] pinch of salt because in the EU so
+[00:47:41] depending from country to country there
+[00:47:43] might be different um like regulations
+[00:47:47] about what you are allowed to say about
+[00:47:50] a competitor. In Germany, for example,
+[00:47:52] it's quite restrictive. You have to back
+[00:47:54] every fact in third party research. Um,
+[00:47:57] but so if you want to do it, I recommend
+[00:48:00] you looking at US clients to work with
+[00:48:02] them because then you can say stuff like
+[00:48:05] that your competitor has a slow and
+[00:48:07] outdated system, which for example, RAMP
+[00:48:10] is saying about Bill and I found this
+[00:48:13] like to be wow very aggressive. But
+[00:48:17] yeah,
+[00:48:17] >> the difference between the US and the EU
+[00:48:19] is that they will probably get sued over
+[00:48:21] there by saying that and over here
+[00:48:23] nobody is able to say that due to
+[00:48:25] regulations and therefore don't get
+[00:48:27] sued.
+[00:48:28] >> Yeah. Yeah. Yeah. But in the end they
+[00:48:29] will probably um they will calculate the
+[00:48:33] ROI including the legal fees
+[00:48:38] >> and it it might still make sense.
+[00:48:40] >> Um
+[00:48:42] >> um we have already talked about AI. We
+[00:48:45] have talked about it from a perspective
+[00:48:47] of distribution like people using chat
+[00:48:50] GPT and um um like companies thinking
+[00:48:55] about how will this change how users
+[00:48:57] discover me etc. But I also want to um
+[00:49:01] turn the conversation on how you use AI
+[00:49:05] and how you use AI in the Google ads and
+[00:49:07] in the PPC landscape. Um from an
+[00:49:10] operational perspective because like at
+[00:49:13] Radiant, I think we try to do a lot to
+[00:49:17] enable our colleagues to uh use AI in
+[00:49:22] the best way possible and we try to
+[00:49:24] really push the boundaries. But I speak
+[00:49:26] to a lot of people and I feel like there
+[00:49:28] are still like there are a lot of people
+[00:49:31] talking about it but not really knowing
+[00:49:34] how to do it beyond like hey is this
+[00:49:38] response to this email good or is it too
+[00:49:41] aggressive and can you help me rewrite
+[00:49:43] it? So and I just I just like to
+[00:49:47] understand a little bit more how you use
+[00:49:49] it and how you recommend to use it uh in
+[00:49:51] the best possible way.
+[00:49:54] >> Yeah. Um yeah, a lot have changed uh in
+[00:49:58] the past couple of years with the
+[00:50:00] introduction of all of these new tools
+[00:50:02] and also how I work uh on a day-to-day
+[00:50:05] basis, not only for my freelancing
+[00:50:07] clients, but also for uh P the PC hub
+[00:50:10] and PC mastery related projects and I
+[00:50:13] use it on a daily basis basis. It's
+[00:50:16] really embedded in how I work uh also
+[00:50:18] way more efficiently nowadays. So when
+[00:50:21] we're going to look at how I use AI to
+[00:50:24] manage and optimize for example
+[00:50:26] freelance freelance uh accounts Google
+[00:50:29] accounts that I do as a freelance
+[00:50:30] freelancer um I try to
+[00:50:35] um uh to do everything that is related
+[00:50:38] to uh reporting analysis understanding
+[00:50:41] data connections understanding um uh
+[00:50:45] impacts how metrics impacts each other I
+[00:50:48] try to leverage AI for all of that I'm a
+[00:50:51] huge proponent of uh using cloth for
+[00:50:53] example. Um I a lot of people don't use
+[00:50:57] clot or have never used cloth but I just
+[00:51:00] love um the tool especially for for
+[00:51:03] doing uh visualizations
+[00:51:06] uh and creating these fancy cool
+[00:51:08] interactive uh ary uh how do you call
+[00:51:10] it? artifact.
+[00:51:12] >> Artifacts, that's the word they call uh
+[00:51:15] they uh they use and you can create the
+[00:51:17] most in-depth um uh eyeopening
+[00:51:22] uh visualizations over there by just
+[00:51:25] inputting structured data over there um
+[00:51:28] telling the system what you're looking
+[00:51:30] what you're looking for uh what patterns
+[00:51:32] you're look you're looking after and it
+[00:51:34] does all of the heavy lifting for you.
+[00:51:36] Uh so I recently completed a really
+[00:51:39] extensive Google ads audit for a US
+[00:51:42] brand. Uh they're spending
+[00:51:45] uh I think 300k per month uh in the USA.
+[00:51:49] Uh and they also have a rest of world
+[00:51:51] account. Well, I focused on the USA
+[00:51:53] account. Um but I tried to understand
+[00:51:57] how budgets were allocated across
+[00:52:00] different um states and also what kind
+[00:52:03] of destinations because it was active in
+[00:52:05] a TF industry. what kind of destinations
+[00:52:08] were um good performers uh bad
+[00:52:11] performers in terms of value uh volume
+[00:52:14] um in terms of conversions but also in
+[00:52:16] terms of booking value uh and how can
+[00:52:19] you plot that on a scale in terms of
+[00:52:21] efficiency in terms of um well ROI terms
+[00:52:25] of in terms of rorowaz and I just
+[00:52:27] prepared a very extensive organized data
+[00:52:31] set in Google Sheets made sure it is
+[00:52:34] privacy friendly obviously because you
+[00:52:36] don't want to send over all the client
+[00:52:37] details in the tool, but make sure um
+[00:52:40] that it's privacy friendly and then have
+[00:52:43] it do the heavy lifting. And it came
+[00:52:44] back with the most epic visualizations
+[00:52:48] with um um the BCSG kind of uh graphs
+[00:52:53] where you have cash cows, stars, uh
+[00:52:56] dogs, question marks where all of the
+[00:52:58] destinations were plotted inside of the
+[00:53:00] graph. It was interactive. Um so you
+[00:53:03] could also send it over to the customer
+[00:53:04] where they could have a look. Um they
+[00:53:06] had filters baked in. Um so for all
+[00:53:10] these kinds of things I really really
+[00:53:12] leverage um uh AI to uh its max to the
+[00:53:18] fullest as as uh at least what I'm what
+[00:53:21] I'm capable of and what I know about. uh
+[00:53:23] I don't trust AI outside of the Google
+[00:53:28] products um like smart bidding and stuff
+[00:53:31] like that um for doing the work for me
+[00:53:34] uh just yet. So I'm really skeptical
+[00:53:38] still of just giving the machine um uh
+[00:53:43] well a couple of instructions like okay
+[00:53:45] these are my frameworks these are my
+[00:53:47] SOPs now do the work for me because I
+[00:53:50] think they're still uh hallucinating a
+[00:53:52] lot of times uh they're inconsistent in
+[00:53:56] a way that um uh do not match with your
+[00:53:59] SOPs for example but I think there will
+[00:54:02] be a time where that is going to be way
+[00:54:04] different uh than uh than now because
+[00:54:07] obviously it's going to evolve evolve
+[00:54:09] evolve at light speeds. But for now, I'm
+[00:54:12] not trusting that to happen. So I really
+[00:54:15] focus it on the uh analytic side and
+[00:54:17] reporting side as of now. But it's
+[00:54:19] already incredibly helpful.
+[00:54:22] >> Another example recently I created a
+[00:54:24] client specific dashboard um um in their
+[00:54:29] branding with all of the metrics that
+[00:54:31] are relevant for them. So not just a uh
+[00:54:35] template that you can use for SAS for
+[00:54:37] example but really looking at okay what
+[00:54:40] are we looking at for a day-to-day basis
+[00:54:42] and also included for example
+[00:54:44] competitive metrics uh through the the
+[00:54:47] incredibly stupid workaround we have to
+[00:54:50] extract them from the user interface
+[00:54:51] save them in a Google Drive folder etc
+[00:54:53] etc uh but they're inside of the
+[00:54:56] dashboard and I then linked the open AI
+[00:54:58] API to it uh to have it analyze the
+[00:55:02] week-on-week
+[00:55:03] auction data to just give me a summary
+[00:55:05] per account because they have 53
+[00:55:07] accounts um uh with a lot of different
+[00:55:11] competitor behavior on the country level
+[00:55:14] on the market level to properly
+[00:55:16] understand in a really simple overview
+[00:55:18] okay what is what are the biggest
+[00:55:20] anomalies that you see over here and
+[00:55:23] where do I need to um focus my energy
+[00:55:26] and time on before I have my next week's
+[00:55:29] client meeting and I can immediately
+[00:55:30] tell them Okay, this is what happening
+[00:55:33] uh last week. This particular customer
+[00:55:36] took over um and they had a wild
+[00:55:39] increase in um absolute top of page uh
+[00:55:42] rate share where we dropped immensely um
+[00:55:45] by not having to look to the
+[00:55:48] visualizations myself. So those are just
+[00:55:50] really simple applications in my
+[00:55:53] opinion, but they save you a lot of time
+[00:55:57] um and they give you a lot of insights
+[00:55:58] at the very same moment. Um so yeah with
+[00:56:02] everything with regards to analytics
+[00:56:04] reporting I try to understand okay um
+[00:56:07] what am I doing repetitively over here
+[00:56:09] and how can I uh use AI third party AI
+[00:56:14] to make this way easier for myself but
+[00:56:16] also for my clients.
+[00:56:18] >> Cool. Very nice. Um I would say that
+[00:56:23] also because we've already reached um
+[00:56:25] 5:00 pm and I want um to give the
+[00:56:27] audience the option to um bring in some
+[00:56:30] questions. We've also already have two
+[00:56:33] questions here in the Q&A um that we
+[00:56:38] >> Yeah. Time flies by. Yeah, exactly. Um
+[00:56:40] that we turn it over to um the Q&A part.
+[00:56:44] So just for everybody um that's in the
+[00:56:48] call you can um click on the three dots
+[00:56:51] uh the nine dots sorry um at the bottom
+[00:56:53] right corner and then you have to click
+[00:56:55] on Q&A and then you can just um enter
+[00:56:57] your questions. We have already also two
+[00:57:00] questions there. Um in addition to some
+[00:57:02] questions I got beforehand from
+[00:57:04] LinkedIn. Um so the first question we
+[00:57:07] have um Bob and I think this is
+[00:57:09] something that we have also discussed
+[00:57:11] internally at radiant is what are your
+[00:57:14] first experiences with AI max for search
+[00:57:18] campaigns
+[00:57:20] >> honestly practices
+[00:57:22] >> honestly I still try to stay away from
+[00:57:25] it um I still try to stay away from it
+[00:57:28] because uh I think it isn't
+[00:57:30] groundbreaking I think it isn't new in
+[00:57:33] any Okay. Um and everything that AIMAX
+[00:57:37] um is right now uh was already inside of
+[00:57:41] Google Ads for a long long long time. It
+[00:57:43] is just being repackaged right now. Um
+[00:57:46] and u most of the features of AMAX I've
+[00:57:50] already either implemented or tested
+[00:57:53] before. So I do not expect any
+[00:57:55] groundbreaking new results uh by just
+[00:57:58] enabling it. Um so yeah, I haven't
+[00:58:02] tested it. um in a lot of accounts. I
+[00:58:04] think in just one Yeah, I think in just
+[00:58:07] one account
+[00:58:09] and it was like meh. Okay. It it isn't
+[00:58:12] bringing me any difference, any new
+[00:58:14] insights, new data at all. Um so yeah,
+[00:58:18] I'm not really a huge fan of it as of
+[00:58:20] now. Uh
+[00:58:21] >> okay.
+[00:58:22] >> I'm curious to hear your opinion, but
+[00:58:24] when I read it, I was like, okay, this
+[00:58:27] is um looks like proper marketing. Yeah,
+[00:58:31] like it it sounds like um broad match uh
+[00:58:34] plus broad match enhanced or something
+[00:58:36] like that plus plus dynamic targeting
+[00:58:39] plus DSA but for a lot of customers
+[00:58:41] they're either running on broad match
+[00:58:44] already and they have a DSA at group in
+[00:58:46] most of the times um running already.
+[00:58:49] >> Uh so what is AIMAX going to bring me
+[00:58:51] additionally um um while still giving me
+[00:58:55] the same amount of control? Well, in
+[00:58:57] most cases, you're giving away control
+[00:58:59] by enabling AMAX. Um, while it isn't
+[00:59:03] going to bring you any any new insights,
+[00:59:06] any new incremental uh conversions or
+[00:59:09] revenue, it's just simply uh a checkbox
+[00:59:12] with existing features in my opinion.
+[00:59:15] >> Gives you the feeling of being really
+[00:59:17] cutting edge.
+[00:59:21] >> A max first.
+[00:59:22] >> Yeah, this is this is the this is the
+[00:59:24] main value prop, I think. Yeah, we have
+[00:59:26] also like um uh Marios, he's um COO at
+[00:59:30] Radiant. Uh he's basically doing an AB
+[00:59:32] test and so far it's it it looked quite
+[00:59:37] well from the conversion um perspective.
+[00:59:41] Nothing like uh super
+[00:59:44] uh like significantly high increases. uh
+[00:59:49] but to be defined like the last um um
+[00:59:52] the last basically
+[00:59:55] uh insight he shared about it um is
+[00:59:58] already two weeks old. So um we are
+[01:00:01] waiting for this experiment to end and
+[01:00:02] then we will share it on LinkedIn. But
+[01:00:04] what you saw is also the same behavior
+[01:00:08] with broad match where you have
+[01:00:09] completely irrelevant search terms being
+[01:00:12] added um to the delivery which is yeah I
+[01:00:16] mean in the end sometimes you just have
+[01:00:19] to keep in mind that every automated
+[01:00:22] system will be like uh scale will always
+[01:00:26] come uh at the expense of precision and
+[01:00:30] sometimes it might be okay and the
+[01:00:31] trade-off pays off but here We are not
+[01:00:34] sure yet if this really makes sense.
+[01:00:36] >> How are how are you testing AMAX?
+[01:00:37] Because I see a lot of people testing
+[01:00:39] AMAX in different ways. Um and I also
+[01:00:42] have my remarks on testing a IMAX if you
+[01:00:45] want to. How are you doing that
+[01:00:47] currently?
+[01:00:48] >> Yeah. Um Marius, you are in the
+[01:00:50] audience. If you are in any um state of
+[01:00:54] being able to unmute yourself and um
+[01:00:57] tell us how we are testing it would be
+[01:00:58] great. If not then
+[01:01:01] >> sure. Okay.
+[01:01:02] >> Okay. Nice. Thanks. virus.
+[01:01:04] >> So you mean how we're testing the AI
+[01:01:06] search AI max?
+[01:01:08] >> Yeah. Is it before after? Is it a
+[01:01:10] campaign experiment? How
+[01:01:13] >> experiment actually
+[01:01:15] >> set it up as a campaign experiment
+[01:01:16] because I was very well aware of the
+[01:01:18] fact that if I
+[01:01:19] >> do like a before after test, it would
+[01:01:22] not be an actual AB test. And also I was
+[01:01:23] worried like I even didn't put uh 50/50
+[01:01:27] budget distribution but 7030
+[01:01:30] >> because I was afraid that it might
+[01:01:31] up performance. Oh, I was really
+[01:01:33] careful. So, a little bit cautious over
+[01:01:35] there. Yeah.
+[01:01:36] >> And so far, it's actually performing a
+[01:01:37] little better than the base version, but
+[01:01:40] I'm still kind of suspicious to be
+[01:01:41] honest because most of the
+[01:01:44] >> performance increase probably came from
+[01:01:47] not like the AIAX keyword type because
+[01:01:50] only very few search terms are um
+[01:01:53] related to AIAX's keyword type, but um
+[01:01:56] >> to the automatically created assets, I
+[01:02:00] guess. But the thing is the the base
+[01:02:02] campaign already had a DSA ad group and
+[01:02:05] also broad match keywords. So I'm I'm
+[01:02:08] suspicious in how much there really is
+[01:02:11] for Google to to further optimize.
+[01:02:14] >> Yeah, I'm I'm also really curious what
+[01:02:16] the internal cannibalization rate would
+[01:02:18] be because uh if you look at the
+[01:02:22] official documentation by Google, I'm
+[01:02:24] not sure if you saw that uh that white
+[01:02:26] paper of them explaining how AIX should
+[01:02:29] be tested. they recommend you to do a
+[01:02:32] before after uh test um which is I think
+[01:02:37] a really sub-optimal way of testing but
+[01:02:40] I understand at the same time why they
+[01:02:41] are doing that instead of telling us to
+[01:02:43] tell it to test it with a 50/50 campaign
+[01:02:46] experiment for example because I think
+[01:02:48] if you're going to enable AIMAX
+[01:02:50] um uh then there's also a big form of
+[01:02:55] internal cannibalization that is going
+[01:02:57] to going to be happening um uh that
+[01:03:01] might happen especially if you haven't
+[01:03:03] enabled broad match if you haven't if
+[01:03:05] you aren't running a uh dynamic
+[01:03:07] targeting DSA ad group within the same
+[01:03:09] campaign. Um, so I'm really curious with
+[01:03:13] these kinds of experiments as well, how
+[01:03:16] the campaign experiment impacts other
+[01:03:19] campaigns in the same account as well.
+[01:03:22] And in fact, bottom line, what um uh
+[01:03:26] what the new queries are that are in
+[01:03:28] fact being brought in in terms of
+[01:03:30] impressions, clicks, but also uh
+[01:03:33] conversions by just looking at the the
+[01:03:36] new queries that weren't part of the
+[01:03:38] account previously. So really curious to
+[01:03:41] to hear your thought about that as well.
+[01:03:45] >> Yeah. So at least the search terms that
+[01:03:47] I was able to see were like some of them
+[01:03:50] were fine but those were ones that I
+[01:03:53] know that could have also been covered
+[01:03:54] by broadness so far and there were some
+[01:03:57] that were basically
+[01:03:59] like not related at all to what the
+[01:04:02] client is offering. They were let's say
+[01:04:05] similar in terms of the words that have
+[01:04:07] been used but the theme was a totally
+[01:04:09] different one. So
+[01:04:12] I don't know which kind of AI they are
+[01:04:14] using but it's not
+[01:04:16] I mean you could you could take the
+[01:04:18] example it's completely different niche
+[01:04:20] but if you think about project
+[01:04:22] management software you just exchange
+[01:04:25] project with maintenance maintenance
+[01:04:27] management software obviously two of
+[01:04:29] three words are the same but it's a
+[01:04:32] completely different topic. It's not
+[01:04:33] that niche, but in that way it worked a
+[01:04:36] little bit. So it's it's different terms
+[01:04:37] and the one term is
+[01:04:39] >> it's one word but where the first part
+[01:04:41] of the word is is a different one.
+[01:04:43] >> Yeah. So syntax syntax wise it it
+[01:04:46] exactly it is relevant but semantic it
+[01:04:49] doesn't make any sense.
+[01:04:50] >> Syntax is similar but the actual meaning
+[01:04:53] behind it is totally different. Yeah.
+[01:04:55] But as I said actually it just generated
+[01:04:57] a few clicks uh for those search terms.
+[01:05:00] So uh in the end it did not uh have a
+[01:05:02] huge impact so far and I mean I did
+[01:05:04] exclude those terms.
+[01:05:07] So um yeah
+[01:05:08] >> I think it's going to be somewhat
+[01:05:09] similar with the smart bidding
+[01:05:11] exploration feature that we have right
+[01:05:13] now as well which is also telling us
+[01:05:15] Google specialist like hey if you enable
+[01:05:17] this feature we will go
+[01:05:19] >> beyond broad match and I'm like we are
+[01:05:22] on broad match and DSA already what are
+[01:05:24] you going to what are you going to do
+[01:05:27] >> extra beyond this like just logical
+[01:05:29] thinking like it's already the broadest
+[01:05:31] way uh how you can target so
+[01:05:34] >> yeah um
+[01:05:35] >> it's it's a campaign that has 5 to 600
+[01:05:39] conversions per month. So I think the
+[01:05:41] the base that the algorithm can work
+[01:05:43] from is quite good.
+[01:05:46] >> Probably probably keep it activated
+[01:05:48] because even if there's not a
+[01:05:49] statistically significant increase,
+[01:05:52] which there probably will be in like one
+[01:05:54] or two weeks, I don't see see a downside
+[01:05:58] so far and it's good to have at least
+[01:05:59] one campaign where this new feature is
+[01:06:00] activated to to keep learning from it.
+[01:06:03] But in general, I'm I'm still
+[01:06:04] suspicious.
+[01:06:06] curious to see your results. Um, black
+[01:06:08] and white.
+[01:06:10] >> Yes, you will. Wait soon.
+[01:06:12] >> Always always good to be testing. Yeah,
+[01:06:14] >> exactly. On that note also for everybody
+[01:06:17] um of course follow Bob on LinkedIn, of
+[01:06:20] course follow me on LinkedIn, but also
+[01:06:22] follow Mario because uh he has just
+[01:06:24] started to become more active and is um
+[01:06:28] sharing more of the thoughts we also
+[01:06:31] have and also the learnings we have from
+[01:06:34] uh working with a wide range of um
+[01:06:37] clients with Google ads also um with
+[01:06:42] significant budgets. So there are
+[01:06:44] clients in there with almost a million
+[01:06:46] uh in monthly ad spend. So um I think
+[01:06:49] there's some interesting stuff uh to
+[01:06:52] learn there and we try to not do like
+[01:06:56] generic whatever but try to share as
+[01:07:00] much of the uh actual reasoning
+[01:07:03] uh how we do stuff to make it actionable
+[01:07:06] and um really really have some some
+[01:07:09] value in there. Uh so yeah I want to uh
+[01:07:12] advertise for Marius here on that note.
+[01:07:16] >> Yes exactly
+[01:07:17] >> GG Marius.
+[01:07:19] >> Cool.
+[01:07:22] >> Yeah if we if we take 10 minutes for
+[01:07:24] every question we will need until 6 p.m.
+[01:07:28] which for me is is is fine but um let's
+[01:07:31] go to the next question because there
+[01:07:33] are a lot of questions. People want to
+[01:07:34] extract a lot of knowledge from you now
+[01:07:36] in this um in this format which I
+[01:07:38] understand. Um I will just I will pick
+[01:07:40] one question um where I feel like it's
+[01:07:42] interesting. Um why does Pmax for lead
+[01:07:46] genen work some work for some service-
+[01:07:50] based businesses after just two to three
+[01:07:51] days while for similar businesses it
+[01:07:54] spends seven plus days without
+[01:07:56] generating any conversions.
+[01:07:59] >> Okay. So learning time um I think it
+[01:08:02] really depends on the the data you have
+[01:08:05] in place within your account. So if you
+[01:08:07] have a really solid data foundation
+[01:08:10] where I mean that you have a lot of
+[01:08:12] historical conversions uh on the account
+[01:08:15] level available uh tied to specific
+[01:08:18] conversion actions in your account
+[01:08:19] already. PMX will uh already take that
+[01:08:22] into consideration because your account
+[01:08:24] already knows and learned from uh
+[01:08:28] learned from well query level auctions
+[01:08:30] what worked and um didn't work and well
+[01:08:34] PMX is going to be also bidding in
+[01:08:37] search most heavily if you're doing if
+[01:08:39] you're doing Legion uh especially if
+[01:08:42] you're utilizing similar targets uh as
+[01:08:44] your your search campaigns and therefore
+[01:08:46] it will probably also going to target
+[01:08:48] the same queries
+[01:08:49] that you have targeted pre prior to that
+[01:08:52] within search as well. So if you have a
+[01:08:54] proper data set, they can already bring
+[01:08:56] that to the table. Um where your
+[01:08:59] learning period will be way way quicker.
+[01:09:03] Um learning period is also a word um
+[01:09:08] that I think can be uh can be used in
+[01:09:11] the wrong format as well uh because
+[01:09:14] Google is uh telling us that they don't
+[01:09:17] really have a learning period but they
+[01:09:20] in fact do uh but they basically look at
+[01:09:23] your conversion cycle and that is a
+[01:09:24] other
+[01:09:26] um variable. So if you have lots of
+[01:09:29] conversion data going through your
+[01:09:31] account, you have relatively short
+[01:09:33] conversion cycles within your Legion
+[01:09:35] account, for example, a lot of
+[01:09:37] conversions will happen between uh today
+[01:09:40] and 2 days, uh then it will also quickly
+[01:09:43] learn um uh based on those short time
+[01:09:47] spans. If you have a B2B Legion account
+[01:09:50] for example where it takes on average 32
+[01:09:54] days for a click to convert and you do
+[01:09:56] not have as sufficient conversion volume
+[01:09:59] um compared to a B2C legion account for
+[01:10:02] example then it will take way more time
+[01:10:05] before it actually learns and
+[01:10:07] understands um what is going to work in
+[01:10:10] what context. So therefore in some
+[01:10:12] accounts PMX
+[01:10:14] goes away and runs immediately uh with
+[01:10:17] solid um efficiency metrics like CPA
+[01:10:21] rorowes whatever you're you're um you're
+[01:10:25] reporting on or steering on whereas
+[01:10:27] others might take two weeks 3 weeks
+[01:10:31] before you have something like hey okay
+[01:10:33] now we're getting somewhere uh so I
+[01:10:35] think those are the core two um
+[01:10:38] components over here
+[01:10:39] >> nice Um, since you've already warmed up
+[01:10:42] uh with PMAX, now Bob, here's another
+[01:10:44] question. I know that you focus on lead
+[01:10:48] genen.
+[01:10:49] >> Mhm.
+[01:10:49] >> This is an ecom question, but I think
+[01:10:51] you can maybe still um share some some
+[01:10:54] ideas about how to approach this. So,
+[01:10:56] the question is, a PMIX for ecom was
+[01:11:00] getting two to four sales per day. I
+[01:11:03] accidentally
+[01:11:04] added at to cart and begin checkout as
+[01:11:07] goals for one day and paused it after
+[01:11:10] reverting 6 days now with no sales at
+[01:11:14] current uh target CPA. Do I need to wait
+[01:11:18] or change the bidding back to conversion
+[01:11:20] max?
+[01:11:22] >> Um did you pass the conversion actions
+[01:11:25] or the campaign? Uh that is
+[01:11:27] >> I think I think the question means um
+[01:11:29] the the person paused the campaign.
+[01:11:32] >> Post the campaign. Okay. Well, in that
+[01:11:33] case four to six conversions per day, I
+[01:11:37] don't assume you have a lot more
+[01:11:39] conversion volumes in other campaigns if
+[01:11:41] those are the historical PMAX numbers.
+[01:11:45] In that case, if you made a big error
+[01:11:46] and you have already uh excluded your
+[01:11:49] data period, if you haven't, you should
+[01:11:51] do that immediately. uh go to tools,
+[01:11:54] make sure to go to data exclusions,
+[01:11:56] enter your faulty data period so you can
+[01:12:00] tell the algorithm like hey everything
+[01:12:01] that happened over here don't look at
+[01:12:04] that or please don't factor it in too
+[01:12:06] much in your decision- making. Um but
+[01:12:09] nine out of 10 times stuff like this
+[01:12:12] won't be resolved with data exclusions
+[01:12:16] uh especially not with these kinds of
+[01:12:17] volumes. So I would recommend you to go
+[01:12:19] back to uh maximize conversions for a
+[01:12:22] bit, ramp up again um and then go back
+[01:12:26] to your um target rows I guess in this
+[01:12:30] environment. Um then I would start with
+[01:12:32] maximize conversion value um to to speed
+[01:12:36] it up again. Um but yeah, you're going
+[01:12:38] to pay for your mistake. Uh, and that's
+[01:12:42] unfortunate, but if you want to get out
+[01:12:44] of that soon, I would rather be a little
+[01:12:46] bit more um aggressive
+[01:12:49] um uh when you have referred everything
+[01:12:51] and you you're good to go to to then get
+[01:12:55] your consistent metrics and conversion
+[01:12:57] volumes on a day-to-day basis back
+[01:12:59] again, then you're trying to be um uh
+[01:13:03] well too conservative because that might
+[01:13:06] end up uh leaving you in this situation
+[01:13:08] for the coming weeks. uh maybe even
+[01:13:11] months and that's not what you want. So
+[01:13:13] my personal take
+[01:13:15] >> makes a lot of sense as I think um let
+[01:13:17] alone the the take that you have to look
+[01:13:19] at this data exclusion stuff. So I felt
+[01:13:22] like a lot of people don't know that. So
+[01:13:24] thanks so much for pointing that out.
+[01:13:26] That is really valuable I think. Um
+[01:13:28] there's another question we have um it's
+[01:13:32] a more generic question but I think you
+[01:13:34] have a very good understanding of this
+[01:13:36] too. Um the question is how do you
+[01:13:39] approach landing page optimization
+[01:13:42] >> optimization
+[01:13:44] >> or how do you approach landing pages? I
+[01:13:46] mean just yeah those are different
+[01:13:48] different things.
+[01:13:49] >> Do it how you like do it how you like
+[01:13:51] things. I see them as two different
+[01:13:53] things. I um once heard somebody uh tell
+[01:13:57] the difference between conversion design
+[01:14:00] and conversion optimization and I'm more
+[01:14:03] in the camp of conversion design. um
+[01:14:06] instead of conversion optimization
+[01:14:07] because with conversion optimization
+[01:14:09] you're more so in the camp of CRO doing
+[01:14:12] all sorts of um experiments on a daily
+[01:14:15] basis uh AB testing uh etc etc um so I
+[01:14:20] like to focus on conversion design first
+[01:14:23] which is also logical uh because in that
+[01:14:26] particular part you can already uh
+[01:14:28] increase your conversion rate by a lot
+[01:14:30] if you're doing that correctly
+[01:14:33] um a couple of months ago I launched my
+[01:14:36] uh course landing page mastery uh after
+[01:14:39] years of being on the on the combon
+[01:14:42] board of todo and I'm really happy with
+[01:14:44] the with the result and within the
+[01:14:47] course I teach a particular landing page
+[01:14:50] creation framework that I call the
+[01:14:52] conversion amplifier framework that
+[01:14:55] basically consists of a couple of uh
+[01:14:57] steps. Um, a lot of people go into
+[01:15:01] landing pages too quickly in my opinion.
+[01:15:05] Um, so they go with the offer that is
+[01:15:09] currently existing, the existing offer
+[01:15:10] of the customer. They go with the
+[01:15:13] existing copy and they try to make it
+[01:15:15] more fancy. They try to rearrange stuff
+[01:15:18] uh with all of the information available
+[01:15:20] at hand. But I think if you want to do
+[01:15:23] proper landing page optimization,
+[01:15:25] landing page design um then you should
+[01:15:28] uh take a step back um and once again
+[01:15:31] look at the foundation. So um what's the
+[01:15:35] offer like? Does it resonate? How is it
+[01:15:38] more competitive and more appealing than
+[01:15:40] your uh direct competitors that you have
+[01:15:43] a really big overlap rate um uh with in
+[01:15:46] the Google ads auctions? So if you are
+[01:15:49] always besides competitor B and C, um
+[01:15:52] then those are your biggest competitors
+[01:15:54] to compare your offer to and also see
+[01:15:57] how you can make yours better and
+[01:16:00] smarter to outsmart them and to
+[01:16:03] hopefully increase your conversion rate.
+[01:16:05] So begin there. Um then you want to
+[01:16:08] think about um well unique selling
+[01:16:10] points. Um what makes you unique? What
+[01:16:13] makes you different? Uh based on that
+[01:16:15] you want to start crafting copy. Uh so
+[01:16:18] you want to think about um okay uh how
+[01:16:23] uh can I convince my uh my potential
+[01:16:26] customer or my potential lead to uh to
+[01:16:29] do business with me to basically um uh
+[01:16:34] uh well complete the call to action that
+[01:16:36] you're going to be putting on your
+[01:16:37] landing page. And that is a core core uh
+[01:16:41] fundamental thing that you want to do
+[01:16:43] first before then going to the next step
+[01:16:46] which is thinking about okay how am I
+[01:16:48] going to go about the pages hierarchy uh
+[01:16:52] in terms of what I'm what am I going to
+[01:16:54] tell in what order um how at at what
+[01:16:59] point on the page um so you basically
+[01:17:02] got your um got your copy in place
+[01:17:04] you've got your hierarchy in place in in
+[01:17:06] place From that point, I like to go to
+[01:17:09] the next step, which is um conversion
+[01:17:12] design. We're going to uh a wireframing
+[01:17:16] tool. At least that's what I like to do.
+[01:17:18] Uh I like to use balsamic, which is
+[01:17:20] relatively old school, but it does
+[01:17:22] wonders for me. It's like a sketch uh
+[01:17:25] tool. Uh it's really it looks really
+[01:17:28] stupid on paper, but since it doesn't
+[01:17:30] have all sorts of fancy elements, you
+[01:17:33] are only thinking about the hierarchy of
+[01:17:35] the page and the copy. uh uh of the page
+[01:17:39] and then how you're going to convince
+[01:17:41] that potential lead or customer to do
+[01:17:43] business with you. Uh once that is done,
+[01:17:46] you can go to the well potential last
+[01:17:48] step. You can either uh design that
+[01:17:50] yourself, you can build it yourself in
+[01:17:52] landing page tools like unbounds, Insta
+[01:17:54] page. You can do it in whatever platform
+[01:17:57] that you're using, but I like to send it
+[01:17:59] over to um my core designer that like
+[01:18:02] that I like to work with to have it
+[01:18:04] professionally designed so it really
+[01:18:06] looks really epic as well. And then I
+[01:18:09] like to um to build it um in either a
+[01:18:13] landing page tool or in the platform of
+[01:18:16] the customer itself depending on what
+[01:18:17] the technologies are. So there are a lot
+[01:18:19] of steps involved. Um but a lot of
+[01:18:22] people have them mixed or skip essential
+[01:18:26] parts and that's where um uh hits
+[01:18:29] the fan or a suboptimal landing pages uh
+[01:18:33] page arise um essentially. Uh so if you
+[01:18:36] always use that particular order and
+[01:18:39] framework, I think you're going to have
+[01:18:41] the best results possible. Um and once
+[01:18:44] again, this isn't rocket science. It's
+[01:18:46] just putting in the work. uh also
+[01:18:48] leveraging um LLM and AI in the full
+[01:18:51] process because you don't have to um
+[01:18:54] type out every single word yourself to
+[01:18:56] come up with really solid conversion
+[01:18:58] copy. Use LLM for that because they are
+[01:19:01] really good at doing that if you feed
+[01:19:03] them correctly step by step. So um yeah,
+[01:19:06] that's basically a lot of words, but um
+[01:19:09] that's how I go about landing pages.
+[01:19:11] just a really solid structure, really
+[01:19:14] simple step-by-step framework and it
+[01:19:16] always does wonders for me.
+[01:19:18] >> Very nice. Thanks so much for sharing
+[01:19:20] that, Bob. I also um so I have shared
+[01:19:24] something about that uh quite some time
+[01:19:26] ago, but I want to um put a plus one on
+[01:19:31] the use LM part because um what we also
+[01:19:36] found to be very helpful is giving for
+[01:19:40] so starting with copy um at some points
+[01:19:42] and not starting with design because
+[01:19:44] starting with copy um forces you to
+[01:19:47] think more about the story you want to
+[01:19:51] um where you don't actually um lose hold
+[01:19:54] of that because of hey how do I do this
+[01:19:58] layout? Do I do one column, two columns,
+[01:20:00] three columns, whatever. I mean
+[01:20:02] >> in the end this is just
+[01:20:04] >> um a question of how can I um basically
+[01:20:08] convey my story in the best way
+[01:20:10] possible. Um but what we found is if we
+[01:20:13] >> have a good understanding of uh the
+[01:20:16] offer and the actual uh frustrations of
+[01:20:19] the users um the pain points that we are
+[01:20:22] addressing also how we um tell the story
+[01:20:26] of this bridge that we are building from
+[01:20:29] the status quo the user is in to the
+[01:20:31] potentially
+[01:20:33] bright future they could be in when
+[01:20:36] they're working.
+[01:20:37] >> The dream outcome so to say.
+[01:20:38] >> Exactly. The dream outcome. So the hero
+[01:20:40] journey in a way. So multiple um um
+[01:20:44] names for this concept gap selling
+[01:20:47] whatever but basically always
+[01:20:48] manifesting status quo and showing how
+[01:20:51] to come to a to a better world. Um, and
+[01:20:56] we actually we we did stuff like taking
+[01:20:58] transcripts from sales calls. Um, um,
+[01:21:02] taking questionnaires from our clients
+[01:21:06] that we gave them where they give us
+[01:21:08] their input
+[01:21:10] scraping.
+[01:21:11] >> Exactly. All that stuff, putting it in
+[01:21:15] uh, putting it together with a very
+[01:21:18] sophisticated prompt of our approach to
+[01:21:21] how to structure landing pages, etc. it
+[01:21:23] resonates a lot what you were telling um
+[01:21:25] about your approach. But then basically
+[01:21:28] um so I think the prompt actually is
+[01:21:31] something like with all the context is
+[01:21:33] something like 100,000 characters. So
+[01:21:36] it's something like 20 pages of of
+[01:21:40] content that goes into the LLM to get
+[01:21:43] like
+[01:21:44] >> five five pages or four pages of of
+[01:21:46] content. And I think I just want to I
+[01:21:48] mean I don't know how many people will
+[01:21:50] will hear this idea. I will try to share
+[01:21:52] it also on LinkedIn again. But in my
+[01:21:55] head using LLMs has also been more like
+[01:22:00] this uh synthesizer. So you have to have
+[01:22:05] a lot of context to get something
+[01:22:07] valuable out of it but you can't expect
+[01:22:10] to um get good output from a threeline
+[01:22:13] prompt. So this is just something that I
+[01:22:16] want to want to.
+[01:22:18] >> Oh yes. Basically, you want to leverage
+[01:22:20] your your your knowledge to the max. Uh
+[01:22:23] try to structure that in a really really
+[01:22:25] good way. Uh because most of the time
+[01:22:27] it's uniquely your knowledge based on
+[01:22:29] what you know, what worked for your
+[01:22:31] clients in the past. And if you work on
+[01:22:33] your prompts, if you work on your
+[01:22:35] knowledge documents that you can include
+[01:22:37] your custom GPTs,
+[01:22:39] um if you're going to do that
+[01:22:40] extensively, oh man, you're going to
+[01:22:42] have really epic consistently good um
+[01:22:45] output of LLM. It's also how I create my
+[01:22:48] custom GPTs. I have several custom GPTs
+[01:22:52] um for every part inside of the landing
+[01:22:55] page. Um headline, secondary headline
+[01:22:58] writing, call to action writing, u
+[01:23:00] microcopy,
+[01:23:02] um hierarchy, um conversion copy based
+[01:23:05] on different frameworks and then I try
+[01:23:07] to feed it. Okay, this is all the
+[01:23:09] context. Uh but we have five different
+[01:23:12] frameworks that are um really really uh
+[01:23:15] solid and I want to see how this
+[01:23:17] resonates and feels on the landing page
+[01:23:19] in terms of copy. For example, the um
+[01:23:22] the hero story uh the the the problem
+[01:23:27] solution offer types of uh types of
+[01:23:30] frameworks, the before um after uh kinds
+[01:23:34] of frameworks. Well, you can you can
+[01:23:35] just tell it to create all of that for
+[01:23:38] you and then you're the one in control
+[01:23:41] um getting a nice cup of fresh
+[01:23:43] cappuccino and then you come back to
+[01:23:45] like a great output to compare um epic
+[01:23:49] output with. Yeah. Yeah. And I think
+[01:23:51] that's wildly underused still and I
+[01:23:54] don't I don't know why because it's all
+[01:23:56] it's all there to be used.
+[01:23:59] >> Yeah. it. I think it comes down to um a
+[01:24:02] better fundamental understanding of how
+[01:24:04] to use this technology and also to go
+[01:24:08] beyond initial frustration because I see
+[01:24:10] a lot of people that uh use an LLM for
+[01:24:13] example in this approach where they put
+[01:24:15] in a a quite short prompt and they
+[01:24:17] expect it to write a whole landing page
+[01:24:19] for them and it doesn't um satisfy um
+[01:24:22] them because they feel like the output
+[01:24:24] is um not not really great and then they
+[01:24:27] basically draw the wrong conclusion.
+[01:24:29] that the technology is not as mature as
+[01:24:33] it needs to be to fulfill that task
+[01:24:35] whereas they do the so it's a
+[01:24:38] misconception that just the they don't
+[01:24:42] know how to use it like it's the same
+[01:24:44] with a computer so people might be
+[01:24:46] frustrated by uh any given software um
+[01:24:51] and they say yeah I I don't know I can't
+[01:24:54] find that stuff um I don't know how to
+[01:24:57] uh accomplish that task, whatever. And
+[01:24:59] then there's another user um that
+[01:25:01] basically just has a better
+[01:25:03] understanding of how to do the things.
+[01:25:05] Maybe uses some shortcuts, whatever.
+[01:25:07] Like you just have to transform the
+[01:25:09] ideas like shortcuts on a computer uh
+[01:25:13] can be like a certain way of prompting
+[01:25:16] with the LLM. So it's it's using a
+[01:25:19] computer or a machine just in a verbal
+[01:25:22] and written way. But if you know how to
+[01:25:25] do it and if you better understand, I
+[01:25:27] mean, it comes down to just hours and
+[01:25:29] hours and hours of testing and then you
+[01:25:31] can hopefully uh learn something from
+[01:25:35] people that have put in hours and hours
+[01:25:37] of testing and that use it every day and
+[01:25:39] that can give you some tips and you can
+[01:25:43] use it. Um, but I think in the end
+[01:25:46] >> just do it yourself.
+[01:25:47] >> Exactly. It's do it yourself and it's
+[01:25:49] something you have to have
+[01:25:51] you have to have the confidence and the
+[01:25:54] vision of what is possible and I think
+[01:25:56] this is
+[01:25:56] >> and a lot is possible a lot is possible
+[01:25:58] but you need to be curious and also
+[01:26:01] persistent and I agree with you that a
+[01:26:03] lot of people just like one or two uh
+[01:26:06] outputs are like meh this isn't going to
+[01:26:08] work and we're going back to uh how we
+[01:26:11] how we did this the last couple of
+[01:26:14] years. I think that's the biggest error
+[01:26:16] that people can make.
+[01:26:18] >> I think one of the the things that
+[01:26:19] really help for me is to have it ask
+[01:26:22] questions up front.
+[01:26:24] >> So instead of just, hey, make me this
+[01:26:26] enter um um I prompt it and I try to um
+[01:26:32] have it ask questions to me to basically
+[01:26:36] enhance my initial prompt to have an
+[01:26:38] even better understanding. Um it's also
+[01:26:40] how the learning page mastery custom
+[01:26:42] GPTs work. they go to a s through a
+[01:26:45] series of questions first and then
+[01:26:48] you've got like this beautiful
+[01:26:51] um crafted contextually relevant output
+[01:26:54] where like hey yes indeed this is this
+[01:26:57] is what I need and this is what I was
+[01:26:58] looking for um because the LLM itself
+[01:27:02] doesn't know everything from the first
+[01:27:03] prompt um so a lot of times it helps by
+[01:27:06] by asking questions and then going back
+[01:27:09] and forth forth um before just expecting
+[01:27:13] a really extensive um output straight
+[01:27:16] away.
+[01:27:17] >> Yeah. Um great addition. Um so we have
+[01:27:20] one question that I want to just quickly
+[01:27:22] answer here. Somebody said, "Can you uh
+[01:27:25] again explain shortly where to find the
+[01:27:27] data exclusion for a specific period? I
+[01:27:29] just quickly looked at the Google Ads
+[01:27:31] UI. So you basically have to go to
+[01:27:33] tools, then you go to the budgets and
+[01:27:35] bidding tab, then you go to adjustments,
+[01:27:38] then you go to exclusions, and then you
+[01:27:39] say new data exclusion, and then you
+[01:27:41] basically um give it a name, a
+[01:27:44] description, a start and end time, and
+[01:27:46] scope. Uh hope that helps.
+[01:27:49] So then next question we have I hope you
+[01:27:53] still have maybe five more minutes, Bob,
+[01:27:54] but then I I guess we should um slowly
+[01:27:58] wrap it up. Um, someone said, uh,
+[01:28:02] speaking about the Google Ads machine,
+[01:28:05] if everyone hands over more and more
+[01:28:08] control to Google and the AI blackbox
+[01:28:11] keeps growing, how can advertisers be
+[01:28:14] confident, they are not being taken
+[01:28:17] advantage of in the future?
+[01:28:19] >> That's an excellent question. That's an
+[01:28:21] excellent question. Um, yeah, I think
+[01:28:25] shocking take. you are already being
+[01:28:28] taken advantage of.
+[01:28:31] Google is already um uh well squeezing
+[01:28:34] every last scent there is out of our uh
+[01:28:37] advertisers uh pockets. Um so yeah, the
+[01:28:41] more control we give away
+[01:28:43] um the the more extreme that will become
+[01:28:46] uh it's as easy as that. Um, and we do
+[01:28:50] have some controls uh to you to to limit
+[01:28:54] um that part and to make it less
+[01:28:56] negative and negatively impactful. Uh,
+[01:28:58] but yeah, it's it's the name of the
+[01:29:00] game. Uh, Google's here to to make lots
+[01:29:03] and loads truckloads of money for their
+[01:29:06] uh for their investors and their
+[01:29:08] shareholder holders. Um, yeah. And they
+[01:29:11] are going to take advantage of every
+[01:29:13] single uh advertiser uh there is.
+[01:29:16] >> Yeah.
+[01:29:17] >> Yeah. Yeah. I can also it
+[01:29:20] >> yeah no I think there's also no sugar
+[01:29:22] coating um of that also here drawing a
+[01:29:25] little bit or circling back to what we
+[01:29:27] were speaking about in terms of research
+[01:29:31] going to the sources etc. So I can
+[01:29:33] really recommend everyone
+[01:29:35] and I know like I don't want you to to
+[01:29:40] um take this as me being arrogant but I
+[01:29:41] know that 90% of the people won't do it
+[01:29:43] but if you look at this um Department of
+[01:29:46] Justice against Google trial documents
+[01:29:49] and the and the whole um accusations and
+[01:29:53] also some things that are proven
+[01:29:57] um or that at least in the first
+[01:30:00] instance of a court deciding ing for the
+[01:30:03] judge felt proven. Let's put it like
+[01:30:06] this so I don't hope I don't I hope I
+[01:30:09] don't get sued for that. So that's why I
+[01:30:12] put this like in a disclaimer. Um
+[01:30:16] they it seems to give clear evidence of
+[01:30:20] CPC manipulation.
+[01:30:22] Um we all know about the search terms
+[01:30:25] being hidden other search terms. We all
+[01:30:27] are frustrated with it. There are people
+[01:30:29] also stressing legal action in the U
+[01:30:32] against it um which like for some people
+[01:30:36] might feel naive but there are still
+[01:30:38] people that um have success in that. So
+[01:30:41] there's there has been this one guy uh I
+[01:30:44] think his name is Shrems uh he basically
+[01:30:48] um turned over uh the the this privacy
+[01:30:52] shield agreement between the EU and the
+[01:30:54] US. it was him that was um seeking legal
+[01:30:59] action at at the European courts. So
+[01:31:03] like you just have to keep in mind that
+[01:31:05] what Bob has said Google prioritizes
+[01:31:08] shareholder value that means extracting
+[01:31:12] more ad dollars from us and there is a
+[01:31:15] lot of evidence potential evidence that
+[01:31:19] um Google is using its monopoly to its
+[01:31:22] own advantage.
+[01:31:25] Yeah. Floor prices, etc., etc.
+[01:31:28] >> Exactly. Exactly.
+[01:31:30] So, um let's do one last question um
+[01:31:35] which is uh something that I got um um
+[01:31:40] beforehand from LinkedIn, which is
+[01:31:42] actually uh what tools do you use for
+[01:31:45] managing big Google ads accounts?
+[01:31:49] Yeah, I've got a limited amount of tools
+[01:31:51] that I am a huge fan of. Um that I'm not
+[01:31:55] affiliated with unfortunately. Uh but I
+[01:31:58] like to use um True Clicks and Adalysis
+[01:32:03] for uh most of my accounts, basically
+[01:32:05] all of my accounts. So True Clicks, um
+[01:32:08] I'm using the tool for monitoring,
+[01:32:11] auditing uh my accounts on an autopilot.
+[01:32:14] Uh you can also build your own scripts
+[01:32:16] if you want to. So true clicks really
+[01:32:18] helps flagging big anomalies um flagging
+[01:32:21] if certain accounts are down flagging if
+[01:32:24] certain uh weird things happen in your
+[01:32:27] account so you're immediately aware of
+[01:32:28] that uh on the same day and the next day
+[01:32:31] you will get like a summary every single
+[01:32:33] morning of urgent tasks that you need to
+[01:32:36] check um uh that you obviously need to
+[01:32:38] do. Uh that really helps um in not
+[01:32:42] missing really important stuff going on
+[01:32:44] in your accounts. Besides that, they
+[01:32:47] also have uh a cool um analysis part.
+[01:32:52] I'm a huge fan of their engram um
+[01:32:55] optimization reports where you can uh
+[01:32:58] look for inefficient and also
+[01:33:00] non-converting engrams. It's also the
+[01:33:03] way that I like to exclude not per se by
+[01:33:05] irrelevancy but mainly looking at uh
+[01:33:08] inefficient engrams or non-converting
+[01:33:10] engrams if they are proven to be
+[01:33:13] inefficient non-converting by decent
+[01:33:17] amount of click volumes or cost uh tiers
+[01:33:19] cost thresholds. So that's really a um a
+[01:33:23] good part that I use. Adelis basically
+[01:33:27] follows um true clicks a bit in what
+[01:33:30] they do right now. They started as a um
+[01:33:34] ad testing tool in the ETA expanded text
+[01:33:37] ad um era. We don't have those anymore
+[01:33:41] and we have smart bidding messing with
+[01:33:43] uh well um rotation uh rotation of our
+[01:33:47] RSAs etc. So at testing became a little
+[01:33:50] bit more tough and hard to do. Therefore
+[01:33:52] I think they pivoted to also a more um
+[01:33:56] analytics monitoring optimization alike
+[01:33:59] tool. but they are mainly
+[01:34:02] analytics focused. So that's what I like
+[01:34:05] about both of the tools. They're not
+[01:34:06] there to tell you and tell me, "Hey,
+[01:34:09] we're going to run Google ads for you."
+[01:34:11] Uh trust us because we know it better
+[01:34:13] than uh Google smart uh bidding
+[01:34:16] algorithms and stuff like that. I rarely
+[01:34:18] believe those claims. Um uh but I do
+[01:34:21] really like uh them saying us or telling
+[01:34:25] telling me okay uh these are the parts
+[01:34:27] that are um flagged as inefficient. Here
+[01:34:31] are the optimization opportunities and
+[01:34:33] they give you so many uh insights that
+[01:34:36] you can bring to the table when you have
+[01:34:39] your um block in your agenda when you
+[01:34:41] need to start working on your clients
+[01:34:43] straight away. It really does does help
+[01:34:45] me um being more efficient. Um so yeah
+[01:34:49] that's basically the two tools that I
+[01:34:51] use the most frequent and then uh
+[01:34:54] managing big accounts I also like to use
+[01:34:56] AI related uh tools big shocker in order
+[01:34:59] to uh to do all sort of analysis
+[01:35:01] visualizations creating reports stuff
+[01:35:03] like that data crunching um but yeah
+[01:35:06] that's more generic
+[01:35:08] >> nice so to both of these tools um Bob
+[01:35:12] has made it clear if you read through
+[01:35:14] the lines or between the lines reach out
+[01:35:16] to him. Um he he would like to be
+[01:35:21] compensated
+[01:35:22] um for for these recommendations. No,
+[01:35:25] just kidding. Just kidding. Um it's
+[01:35:27] always it's always it's always a
+[01:35:29] problem. Um if you want to give genuine
+[01:35:32] advice that is authentic, if you're
+[01:35:35] compensated for it, then obviously um
+[01:35:37] some people might feel like um there's
+[01:35:40] commercial interest involved. Yeah, it's
+[01:35:41] ads. Exactly. Um,
+[01:35:43] >> no, these are the tools that I really
+[01:35:45] really love and I use on a daily basis.
+[01:35:49] So, um, they're uh really really solid
+[01:35:52] tools. Also great founders by the way,
+[01:35:53] but that's a different story.
+[01:35:55] >> Nice. Cool. Uh, Bob, you have shared um
+[01:36:01] so much insight, so much of your super
+[01:36:03] valuable time. I am incredibly grateful
+[01:36:07] for um you sharing all of that. It was a
+[01:36:11] really fun conversation. I think that
+[01:36:15] the time tells that we uh can fill a lot
+[01:36:21] of minutes with with this um talk. So it
+[01:36:24] was I generally enjoyed it so much and
+[01:36:27] thanks so much. I also think that
+[01:36:28] there's so much value in it what you
+[01:36:30] shared. I would like to give you the
+[01:36:33] quick chance to um leave a little of an
+[01:36:37] like um
+[01:36:40] not an ad but an an recommendation maybe
+[01:36:44] for the people either look watching this
+[01:36:46] on YouTube um obviously afterwards um to
+[01:36:50] for the PPC hub also for yourself for
+[01:36:52] your freelance business. So um how if
+[01:36:56] anybody feels like what you shared makes
+[01:36:58] a lot of sense and they want to work
+[01:37:00] with you or they want to learn from you
+[01:37:02] how can they do it?
+[01:37:04] >> Uh first of all thank you so much for
+[01:37:06] bringing me on. Um like I uh mentioned I
+[01:37:09] don't do a lot of these interviews
+[01:37:11] anymore uh because of time constraints
+[01:37:14] etc etc. Uh but I really love talking to
+[01:37:16] you and brainstorming about uh well the
+[01:37:19] stuff that we talked about in this
+[01:37:21] session. Uh and I would love to do it
+[01:37:23] again. So if I need to uh take a seat in
+[01:37:26] the future, feel free to call because I
+[01:37:28] always like these kinds of uh
+[01:37:30] conversations. Thanks
+[01:37:31] >> and I can easily go on for another hour.
+[01:37:33] Um so that's no problem at all. Uh but
+[01:37:36] we won't do that today.
+[01:37:39] >> Um so thank you. So if you want to know
+[01:37:42] more or you want to follow everything
+[01:37:44] that I publish on the web, uh there's
+[01:37:47] basically uh there basically three
+[01:37:50] things that you can do. You can head
+[01:37:51] over to LinkedIn, look for Bob Meyer. Um
+[01:37:55] hopefully you will find my profile. Um I
+[01:37:58] like to share um value on LinkedIn. Uh I
+[01:38:02] try to stay away from um filler content.
+[01:38:06] So if I share something um either I hope
+[01:38:09] it's valuable or it's funny.
+[01:38:12] Um so I don't share things on a daily
+[01:38:15] base but kind of irregular when I'm
+[01:38:17] feeling feeling uh for it and have the
+[01:38:19] time to do so. Um, if you want to know
+[01:38:21] more about the community and the stuff
+[01:38:24] that we offer, you can go to
+[01:38:26] pepcmastery.com,
+[01:38:28] uh, where you can find more information
+[01:38:29] about, um, uh, well, the PC hub, the
+[01:38:33] community that we have, everything that
+[01:38:34] is inside of the community because it's
+[01:38:36] not just a community. It's more way more
+[01:38:38] than that. Uh, you can also subscribe to
+[01:38:41] our newsletter, the PPC edge, which
+[01:38:44] Miles writes every single week. He has
+[01:38:47] an issue on Monday, an issue on Friday.
+[01:38:50] And I think they are really great to to
+[01:38:52] read with a lot of information um and
+[01:38:55] also down to earth, not so complex and
+[01:38:58] uh well, etc. Uh so yeah, if you want to
+[01:39:01] know more, head over that space. And
+[01:39:04] Nicholas, I'm um so looking forward to
+[01:39:07] see you speak on our first conference in
+[01:39:10] Copenhagen. I'm really looking forward
+[01:39:12] to your presentation and your talk. So I
+[01:39:14] hope to see you there as well.
+[01:39:17] of course. Um I'm also super happy to to
+[01:39:19] be there. I will also bring my colleague
+[01:39:21] uh Mario Smith with me. Um thanks so
+[01:39:25] much for giving me the chance to share
+[01:39:27] some ideas about the future of of
+[01:39:29] agencies there. Um yeah, with that on
+[01:39:33] that note, um Bob, it was a great
+[01:39:35] conversation. I um wish you a great day,
+[01:39:39] a great week. um super happy to see you
+[01:39:42] in Copenhagen in uh just a few weeks
+[01:39:45] time. Um yeah, I have to um finish up my
+[01:39:49] first draft um of of the keynote,
+[01:39:52] >> but time is sticking. Time is sticking.
+[01:39:54] >> Yeah, I know. I know. Uh yeah, but I
+[01:39:56] just came back from holidays with a lot
+[01:39:58] of fresh energy, so um that's a good
+[01:40:00] timing. Um yeah, so with that um let's
+[01:40:05] wrap it up and um everybody follow Bob
+[01:40:09] because everything he's doing is great.
+[01:40:12] And Bob, thanks so much again and speak
+[01:40:14] soon.
+[01:40:15] >> Thank you too. See you. Have a nice day.
+[01:40:18] Bye-bye.

@@ -1,0 +1,582 @@
+[00:00:00] This one setting could be
+[00:00:01] single-handedly killing the performance
+[00:00:03] of your Google Ads campaigns without you
+[00:00:06] even knowing it. And the reason for why
+[00:00:08] this setting is so important is because
+[00:00:10] not only does it dictate how much you
+[00:00:13] pay for every individual click inside of
+[00:00:15] your campaign, because it also makes the
+[00:00:17] decision of whether your ads should even
+[00:00:19] be shown in an individual auction. And
+[00:00:21] yes, in case you haven't guessed it, we
+[00:00:23] are talking about your Google Ads smart
+[00:00:25] bidding strategies. So in this video,
+[00:00:27] I'm going to take you through all the
+[00:00:28] core different Google Ads bidding
+[00:00:30] strategies, and more importantly, when
+[00:00:33] you should be using these for your
+[00:00:34] business with Google Ads in 2026. And
+[00:00:37] the first bidding strategy we're going
+[00:00:38] to talk about is your target impression
+[00:00:41] share. Now, just in case we haven't met
+[00:00:43] yet, my name is Aaron Young. I'm from
+[00:00:44] Define Digital Academy, and we help
+[00:00:46] business owners like you get better
+[00:00:48] results with their Google Ads campaigns.
+[00:00:50] And if you're currently struggling with
+[00:00:51] your Google Ads and you'd like to know a
+[00:00:53] step-by-step process of how you can
+[00:00:55] increase the performance of your Google
+[00:00:56] Ads campaigns, just follow that link in
+[00:00:58] the description below. You can get free
+[00:01:00] access to a Google Ads optimization
+[00:01:02] checklist, and you can also find out
+[00:01:04] more about our different programs,
+[00:01:05] including Define Digital Academy on
+[00:01:07] Demand and also our Google Ads Mastery
+[00:01:10] program. You can get all that
+[00:01:11] information just by following that link
+[00:01:13] in the description below. But right now,
+[00:01:15] let's get to the target impression share
+[00:01:18] bidding strategy. Now, in case you're
+[00:01:20] unaware, the target impression share is
+[00:01:22] an automated strategy that you can use
+[00:01:24] inside of Google Ads where you can set
+[00:01:26] the parameters, and then Google will try
+[00:01:28] with your allocated budget to hit those
+[00:01:30] goals. So perfect example is that you
+[00:01:32] could set a target impression share of
+[00:01:34] 90% at the top of the page. So what
+[00:01:36] you're saying to Google is we want to
+[00:01:38] appear in 90% of the searches in
+[00:01:39] positions 1, 2, 3, or 4. Now, while I
+[00:01:42] don't necessarily have a problem with
+[00:01:43] the target impression share, to be
+[00:01:45] honest, it's not a bidding strategy that
+[00:01:47] we use very much anymore. And and I'm
+[00:01:50] going to get to the reasons for why, and
+[00:01:52] it's basically comes down to how much
+[00:01:54] you're paying in a cost per click. But
+[00:01:56] if you are still using this, this would
+[00:01:58] generally be on branded campaign or even
+[00:02:00] potentially a competitor uh campaign. So
+[00:02:04] you're what you're really looking at
+[00:02:05] doing here is that visibility is the
+[00:02:07] most important thing that you're looking
+[00:02:09] at through here. Now, that's not saying
+[00:02:10] that you don't want you don't want sales
+[00:02:12] and you don't want uh to look at your
+[00:02:14] ROAS metrics from this campaign, but
+[00:02:16] really what you're looking at is that
+[00:02:18] you just want to make sure that you're
+[00:02:19] appearing at the top of the page in that
+[00:02:21] position one or two for you know 80% or
+[00:02:23] 90% or even 70% of the searches
+[00:02:25] dependent on how you set that. Now, and
+[00:02:28] that brings us to the second strategy,
+[00:02:30] which is a max CPC with a manual CPC bid
+[00:02:33] limit. So a lot of people often refer to
+[00:02:36] this as a manual CPC limit. It's because
+[00:02:39] that used to be a standalone option, but
+[00:02:41] now it's done by firstly selecting
+[00:02:43] maximize clicks and then you add in a
+[00:02:45] max CPC bid limit.
+[00:02:48] And essentially as the name suggests,
+[00:02:49] what you're doing here is you're saying
+[00:02:51] Google, I don't want you to spend any
+[00:02:53] more than $3 a click or $4 a click or if
+[00:02:56] you set that max CPC bid limit at 50
+[00:02:58] cents, I don't want you to spend any
+[00:02:59] more than 50 cents per click.
+[00:03:02] Now, this is a strategy that we are now
+[00:03:04] starting to use a lot more especially
+[00:03:07] for branded campaigns. And the reason
+[00:03:10] for why I like this strategy as opposed
+[00:03:13] to the target impression share is that
+[00:03:15] we're finding that you can get cheaper
+[00:03:17] click. Now, the way that we're using
+[00:03:19] this is that we're trying to get the
+[00:03:20] same benefit of a target impression
+[00:03:23] share where what we're really looking at
+[00:03:25] here is visibility is more important as
+[00:03:28] opposed to the conversion metrics. And
+[00:03:31] the reason for why we like using this
+[00:03:33] max CPC bid limit as opposed to target
+[00:03:35] impression share is that we are able to
+[00:03:37] better control the spend. And the reason
+[00:03:39] for that is that what we're looking at
+[00:03:41] is we uh go through and we have a look
+[00:03:43] at the search impression share. Now, if
+[00:03:45] you're unfamiliar with the search
+[00:03:47] impression share metric, that is a
+[00:03:48] metric which if it's if your search
+[00:03:51] impression share is at 30%, it lets you
+[00:03:53] know that you're appearing 30 out of
+[00:03:55] every 100 searches. If our impression
+[00:03:58] share is too low, we know that we can
+[00:04:00] then increase our CPC bid limit. Now,
+[00:04:02] I'm going to show you an example of how
+[00:04:04] this drastically reduced the CPC for a
+[00:04:07] member of ours. Because you are
+[00:04:08] controlling it manually, you do need to
+[00:04:10] make sure that if you set that CPC bid
+[00:04:13] limit too low, you can see a drop in
+[00:04:15] your impression share. All right, so let
+[00:04:17] me show you what the what happened here.
+[00:04:19] And the and the main thing I would
+[00:04:20] really want to show you is that for this
+[00:04:22] account on the 4th of August, we
+[00:04:24] actually changed from they had a target
+[00:04:27] ROAS setting uh and we changed that to
+[00:04:29] manual CPC. And this was for a branded
+[00:04:32] search campaign. So once again, we're
+[00:04:34] very much deploying this for a branded
+[00:04:36] search campaign. And what I really want
+[00:04:38] you to see here is that they actually
+[00:04:39] saw a massive reduction in their CPC. It
+[00:04:42] went down by 88 um 88 euros. So that was
+[00:04:47] let me get my maths right from a dollar
+[00:04:50] 30 or a dollar like a probably 1.40
+[00:04:53] euros down to 58 euros. But what
+[00:04:56] interestingly happened from here as well
+[00:04:57] is you actually noticed that the
+[00:04:59] conversion value cost actually went up.
+[00:05:01] So removing the target ROAS and just
+[00:05:03] focusing on the visibility was a much
+[00:05:05] better play for them. You can see from
+[00:05:07] here they have got their search
+[00:05:08] impression shares way up there, which is
+[00:05:10] what they needed. And let me also just
+[00:05:13] show you another screen. This is the
+[00:05:15] same campaign. We're just looking at a
+[00:05:17] different date range because I want to
+[00:05:18] show you in through here is especially
+[00:05:20] with this green line as soon as we made
+[00:05:22] this change, you can see that drop came
+[00:05:24] through. But what actually happened from
+[00:05:26] there is that their conversion value
+[00:05:27] cost actually went up as well. So you
+[00:05:29] can see on both fronts, not only were
+[00:05:32] they getting cheaper traffic, but they
+[00:05:34] were also getting more conversions.
+[00:05:38] Now, I do want to stress there that this
+[00:05:40] very much works mainly for a branded
+[00:05:43] campaign. And the reason for why this
+[00:05:46] works uh and why we don't use it for a
+[00:05:48] generic campaign or a non-branded
+[00:05:50] campaign is because fundamentally what
+[00:05:52] we're looking at there is that we know
+[00:05:55] that these users have already searched
+[00:05:57] for their brand. Inside of these
+[00:05:59] campaigns when we're using it, we're
+[00:06:00] very much only using uh exact match and
+[00:06:03] in some cases we'll also use
+[00:06:06] phrase match if they are getting a lot
+[00:06:07] of searches then with like a brand
+[00:06:09] variant. So we already knew that we had
+[00:06:12] these people on our side, so we didn't
+[00:06:13] have to go through the maximize
+[00:06:14] conversions to really fight for our
+[00:06:16] place in the auction because we knew
+[00:06:18] that people already searching for our
+[00:06:20] ads. So that's why we're able to bring
+[00:06:22] down that CPC and we knew that as long
+[00:06:25] as we had that visibility that we would
+[00:06:27] get those conversion data. Now I know
+[00:06:29] that there's another whole argument
+[00:06:31] people going you shouldn't be paying for
+[00:06:32] your brand, but in this case without
+[00:06:34] knowing the context is this was a larger
+[00:06:36] brand that had a whole lot of retail
+[00:06:38] shops. So it's a different formula for
+[00:06:40] this business and brand spend was really
+[00:06:42] important for them. So I don't really
+[00:06:44] want to get into that argument of
+[00:06:45] whether you should or we shouldn't
+[00:06:46] because in this case what I was really
+[00:06:48] really just focusing on is if you are
+[00:06:51] going to deploy that strategy I'd really
+[00:06:53] recommend that you do look at doing that
+[00:06:55] max CPC bid limit. All right, now let's
+[00:06:58] go into the next three bidding
+[00:07:00] strategies and let's go into maximize
+[00:07:02] clicks, which is the same strategy what
+[00:07:04] we're talking about before but without
+[00:07:06] that CPC bid limit. And then we're also
+[00:07:08] going to talk about maximize
+[00:07:09] conversions, maximize conversion value
+[00:07:10] and then target ROAS and target CPA. Now
+[00:07:13] I'm going to go through and explain
+[00:07:14] these three and then we're going to jump
+[00:07:15] into a screen share because I do want to
+[00:07:16] make this as practical as possible and
+[00:07:18] I'm going to show you some real life
+[00:07:20] account data. Now one of the positions
+[00:07:22] that I hold and I still hold this to be
+[00:07:24] true that inside of a new account if you
+[00:07:27] are starting a new search or a shopping
+[00:07:28] campaign or both of those and you don't
+[00:07:31] have any conversion data and this is
+[00:07:32] your first play inside of Google Ads,
+[00:07:34] for me you should still be starting with
+[00:07:36] maximize clicks. Now I know that goes
+[00:07:37] against what other people in my position
+[00:07:39] say and definitely what Google says,
+[00:07:41] they recommend you should go straight
+[00:07:42] into maximize conversions. But the
+[00:07:44] reason for why I still recommend
+[00:07:47] starting with maximize clicks is because
+[00:07:49] ultimately over the first one to three
+[00:07:51] months of you advertising on Google
+[00:07:54] all you want to be doing is you really
+[00:07:56] want to be understanding what are your
+[00:07:58] best converting search terms, what are
+[00:08:00] your best converting ad copies and then
+[00:08:02] you can obviously go through and battle
+[00:08:03] test your landing pages and your offers.
+[00:08:06] And the reason why I like maximize
+[00:08:08] clicks is because that is going to give
+[00:08:09] you the most traffic at the cheapest
+[00:08:11] price so that you can go through that
+[00:08:14] testing as fast as possible. The other
+[00:08:16] reason for that is it is important to
+[00:08:18] remember that maximize conversions
+[00:08:20] really works best, and this is Google's
+[00:08:22] own documentation, when you have at
+[00:08:24] least 30 conversions operating in your
+[00:08:26] account in any given month. So now
+[00:08:28] because we understand that's how
+[00:08:30] Google's algorithm works, that's where I
+[00:08:33] come back to and go, I would not be
+[00:08:35] starting a new campaign off without
+[00:08:37] having maximize clicks. Now, that
+[00:08:39] conversation does come different if
+[00:08:41] you're starting a new search or shopping
+[00:08:43] campaign inside of an account that
+[00:08:45] already has conversion data. And if
+[00:08:47] that's the case, yes, you can start
+[00:08:49] directly on maximize conversions or
+[00:08:51] maximize conversion value. Now, I know
+[00:08:53] some of you will be screaming and asking
+[00:08:55] that question of what happens if I can't
+[00:08:57] get over 30 conversions in a month.
+[00:09:00] Am I just stuck on maximize clicks for
+[00:09:01] the rest of my life? And the answer to
+[00:09:03] that is no, but it's a bit of a nuanced
+[00:09:05] answer. And that is actually what we're
+[00:09:07] going to be going through in the case
+[00:09:08] study in the just a couple of minutes.
+[00:09:10] So stick around and our when we go
+[00:09:12] through that screen share, the example
+[00:09:14] I've chosen is actually a business that
+[00:09:16] had was facing that same question.
+[00:09:19] Maximize clicks is purely Google giving
+[00:09:21] you the most clicks for your budget. And
+[00:09:23] it's really the starting starting point,
+[00:09:26] and then you can build into maximize
+[00:09:27] conversions or maximize conversion
+[00:09:29] value. So if Max clicks is telling
+[00:09:31] Google you want to get the most amount
+[00:09:33] of clicks for your budget, maximize
+[00:09:35] conversions is basically saying, Google,
+[00:09:37] give me the most conversions for my
+[00:09:39] budget. Now, in most cases, a lead
+[00:09:41] generation business will just do
+[00:09:43] maximize conversions. If you're an
+[00:09:45] e-commerce brand and selling products
+[00:09:46] online, you would generally go for
+[00:09:48] maximize conversion value, with the
+[00:09:50] difference being Google will focus on
+[00:09:52] the value of the sale or the average
+[00:09:54] order as opposed to the individual
+[00:09:56] conversion action. Now, some things as a
+[00:09:58] general rule here. Before you start
+[00:10:00] going onto maximize conversions, I like
+[00:10:02] to see an account getting at least one
+[00:10:04] conversion a day or 30 conversions in a
+[00:10:06] month. Now, it's also important to note
+[00:10:07] that that's why for me this performance
+[00:10:10] max is generally a secondary campaign.
+[00:10:13] The reason for that is because
+[00:10:14] performance max is locked into either
+[00:10:16] maximize conversions or maximize
+[00:10:17] conversion value. Now, there are some
+[00:10:19] warnings when it comes to maximize
+[00:10:21] conversions. And the first one would be
+[00:10:23] that if Google Ads is currently spending
+[00:10:25] less than your current budget. So, let's
+[00:10:27] just say for example, you've got a
+[00:10:29] budget set at $100 a day. So, by rights,
+[00:10:32] you should be spending $3,000 a month.
+[00:10:35] But if you got your budget set at $100 a
+[00:10:37] day and you're only spending, you know,
+[00:10:39] $1,500 or $2,000 a month, if you switch
+[00:10:42] over to maximize conversions, it's
+[00:10:43] highly likely that that spending will
+[00:10:46] even decrease further. So, before you
+[00:10:48] switch over to maximize conversion, you
+[00:10:50] also want to be making sure this works
+[00:10:51] best when you are you know, you are
+[00:10:54] spending your budget limit. So, you got
+[00:10:55] a budget at $100 a day, you want to be
+[00:10:57] spending $3,000 a month, and you are
+[00:10:58] actually achieving that $3,000 a month.
+[00:11:01] And then it comes to the final
+[00:11:03] variation, which is a maximize
+[00:11:05] conversions with a target CPA or a
+[00:11:07] maximize conversions with a target ROAS.
+[00:11:09] And this is where you take it further.
+[00:11:11] So, you're not only saying to Google,
+[00:11:13] hey, give me the most conversion value
+[00:11:15] or give me the most conversions. If you
+[00:11:17] put a target CPA $50, you're saying
+[00:11:19] Google, spend my total budget, but you
+[00:11:21] need to be getting me at $50 a
+[00:11:23] conversion if your target CPA is 50. Or
+[00:11:26] if you have a target ROAS at 300%,
+[00:11:28] you're saying to Google, you can go and
+[00:11:29] spend this budget, but you need to be
+[00:11:31] getting 300% ROAS or or return. Now,
+[00:11:34] it's important to note that as as we
+[00:11:36] know that August in 2026, Google did
+[00:11:38] make an extra change here that
+[00:11:40] especially if you've got a budget which
+[00:11:43] is limited. Once again, if you're not
+[00:11:45] spending that total budget, that example
+[00:11:47] I gave before, $100 a day, you should be
+[00:11:49] spending $3,000 a month. If you're not
+[00:11:52] getting that target and you have a
+[00:11:53] target ROAS, Google is going to trend
+[00:11:56] towards that target ROAS. And this is a
+[00:11:58] really important thing that needs to be
+[00:11:59] note be careful at this. If you want to
+[00:12:01] achieve a 300 ROAS or a 300 ROAS is what
+[00:12:04] you need to be profitable, but your
+[00:12:05] target ROAS is set at 200 and you've got
+[00:12:07] a limited budget warning, you Google is
+[00:12:10] not going to get get 300. It's going to
+[00:12:11] be spending that 200% ROAS that you've
+[00:12:14] told it to get. Now, when it comes to a
+[00:12:16] target ROAS or a target CPA,
+[00:12:18] the bench minimum benchmark before you
+[00:12:20] look to setting this up would be 50
+[00:12:22] conversions a month, but pretty much now
+[00:12:25] we like that to be above 100. It in some
+[00:12:28] cases we won't even introduce a target
+[00:12:30] CPA to at least getting, you know, 20 to
+[00:12:32] 30 conversions a week. Now, the one
+[00:12:34] thing I do want you to keep in mind with
+[00:12:36] a target CPA or a target ROAS is that if
+[00:12:38] you deploy this at the wrong time, you
+[00:12:41] can actually ruin the performance of a
+[00:12:44] campaign. And let me give you a perfect
+[00:12:45] example. Let's just say that, you know,
+[00:12:48] one week you're getting you're getting
+[00:12:50] your cost per conversion at $100. The
+[00:12:52] next week it's at $90. The week after
+[00:12:54] that it's at $80. The week after that
+[00:12:55] it's at $60. Um you don't want to be
+[00:12:59] adding in a target ROAS or a target CPA
+[00:13:01] if you're seeing your performance
+[00:13:02] increase week on week. The reason be
+[00:13:05] that example I gave before, let's just
+[00:13:06] say you had your cost per conversion at
+[00:13:08] $100 and then $90 and Google gave you a
+[00:13:12] recommendation, which it will do in the
+[00:13:14] dashboard, to set a target CPA to either
+[00:13:16] $90 or $100. You've told Google that you
+[00:13:19] want to achieve a cost per conversion of
+[00:13:21] $90. But if you hadn't ever added that
+[00:13:23] target CPA, your cost per conversion
+[00:13:26] could have gone down to $80, $70, or
+[00:13:28] $60. So what we want to do is we want to
+[00:13:30] wait until we see a good four weeks of
+[00:13:33] stabilized data. So getting over that 50
+[00:13:36] 50 conversions a month, ideally way more
+[00:13:39] than that. But if you're seeing your
+[00:13:40] conversions stabilize you So not only
+[00:13:43] the number of conversions, but also
+[00:13:44] either the cost per conversion or the
+[00:13:46] ROAS stays stable and pretty flat line,
+[00:13:50] then you know that's the time when you
+[00:13:51] want to implement a target ROAS or a
+[00:13:53] target CPA. All right, that's enough of
+[00:13:55] me talking. Let's jump into a screen
+[00:13:56] share so I can really walk you through a
+[00:13:58] real life example.
+[00:14:01] All right, so let's jump through a real
+[00:14:03] life case study so so that you've got as
+[00:14:04] much contact as possible. Remember how I
+[00:14:07] said before when before you move over to
+[00:14:09] maximize conversions, ideally you should
+[00:14:11] be getting at least 30 conversions a
+[00:14:13] month. And I do know that for some
+[00:14:15] businesses it is actually really hard to
+[00:14:16] get to that amount of conversions a
+[00:14:18] month.
+[00:14:19] I'm going to show you an example here
+[00:14:20] where we actually broke those rules and
+[00:14:23] I'll give you the exact reasons for why
+[00:14:25] we did it because we actually engaged
+[00:14:27] maximized conversions and let me just
+[00:14:29] give you the data. This is the same
+[00:14:31] campaign here.
+[00:14:32] The only difference between the two here
+[00:14:35] is that this is looking at monthly and
+[00:14:37] this is looking at weekly, but it's the
+[00:14:39] same date range. And what I want to what
+[00:14:42] I want to just confirm is that in the
+[00:14:44] 22nd of October, so this week is when we
+[00:14:47] actually engaged maximized conversions.
+[00:14:50] Then in February, we added a target CPA
+[00:14:53] of 75 and then in April, we adjusted
+[00:14:56] that target CPA to 95. This is where we
+[00:14:58] actually added in the maximized
+[00:15:01] conversions. We went from maximized
+[00:15:02] clicks to maximized conversions. Point
+[00:15:04] to note, it was right at the end of the
+[00:15:05] month, remember the 22nd of October. All
+[00:15:07] right. So let me just walk you through
+[00:15:09] the our reasoning and our rationale for
+[00:15:11] why we added maximized conversions
+[00:15:14] even when we hadn't hit that 30 mark.
+[00:15:16] Now, there's a couple of things that we
+[00:15:17] looked at is that one in this account,
+[00:15:19] we were actually scaling it and so this
+[00:15:21] owner had told us that they wanted to
+[00:15:22] scale.
+[00:15:23] The other thing as well is that
+[00:15:26] in September of last year, they actually
+[00:15:28] had their record month, like their best
+[00:15:31] month on record. And the other problem
+[00:15:32] with this business was that they were
+[00:15:34] actually targeting a really, really
+[00:15:35] small population base. This was a
+[00:15:38] business based in the US. It was an
+[00:15:40] actual retail outlet, so people had to
+[00:15:42] come into their business. And they were
+[00:15:44] only targeting a population of base of
+[00:15:47] around about 2 and 1/2 to 3 million
+[00:15:49] people.
+[00:15:50] So it was always going to be hard for
+[00:15:52] them to be able to get that metric or
+[00:15:53] get that volume up. So but what you can
+[00:15:56] see from here is that when we look at
+[00:15:57] the weekly data through September, you
+[00:16:00] can see here that regardless of what
+[00:16:01] we're trying with other optimizations,
+[00:16:03] they're always ranging between that
+[00:16:04] three to four. Sometimes they get up to
+[00:16:07] six conversions a week. But the reason
+[00:16:09] why we engaged it early is that we had
+[00:16:11] two months of 12 conversions and then
+[00:16:13] another month of 14 conversions. So when
+[00:16:16] it comes to Google Ads, it is important
+[00:16:18] to note that when it comes to conversion
+[00:16:19] data, it reaches back 90 days, but your
+[00:16:21] last 30 days is the most important. So,
+[00:16:24] in that time, we had about 60 days of
+[00:16:26] data where we hit that 30 conversions.
+[00:16:29] And we spoke to the owner. We let them
+[00:16:31] know what the, you know, what the
+[00:16:32] potential risks were. And one of the
+[00:16:35] risks were that when you engage maximize
+[00:16:37] conversions, obviously your CPC went up
+[00:16:39] from 290 from $3. The next month it went
+[00:16:41] up by an extra dollar. So that was
+[00:16:43] nearly by 30%. So you can see from here
+[00:16:45] as well is that as soon as we engaged
+[00:16:48] maximize conversions, we had a jump up
+[00:16:49] from 266
+[00:16:52] up to $4.47. Now that did start to come
+[00:16:54] down again, but it was a pretty
+[00:16:55] significant jump. Obviously what worked
+[00:16:57] for the business is that you can see
+[00:16:59] from here
+[00:17:00] the first month there wasn't really too
+[00:17:03] much change with the conversion data at
+[00:17:05] all, but then
+[00:17:07] we really started to ramp up. So it's 17
+[00:17:09] conversions, then up to 39 conversions
+[00:17:12] with that cost per conversion going
+[00:17:13] down. The one thing that I would note
+[00:17:15] with this that if you are going to make
+[00:17:16] a change to maximize conversions,
+[00:17:19] you do have to really ride it out. And
+[00:17:21] this business was prepared to do this.
+[00:17:24] And it actually still went well for
+[00:17:25] them. October was one of their best
+[00:17:26] months.
+[00:17:27] Actually October was better than their
+[00:17:29] September.
+[00:17:30] They did have a little bit of a dip in
+[00:17:31] November, December, but that was also
+[00:17:33] seasonal and now they're actually
+[00:17:34] performing better again. But I do want
+[00:17:37] to sort of show you is that it did take
+[00:17:39] time to really kick in. So November,
+[00:17:41] December there wasn't much change at
+[00:17:43] all. January is when they started to see
+[00:17:45] a real boost and they haven't gone below
+[00:17:48] that 39 or 40 conversions since that
+[00:17:51] date.
+[00:17:52] So the real take home message here is
+[00:17:54] that maximize conversions does work and
+[00:17:57] it is powerful, but because this
+[00:18:00] business had underneath that 30 30
+[00:18:04] conversions a month benchmark, it took
+[00:18:05] them 60 days before they saw any benefit
+[00:18:08] in the number of conversions and they
+[00:18:10] were paying more for the CPC. So when we
+[00:18:13] chuck in the cost per conversion, the
+[00:18:14] cost per conversion went to 146 in
+[00:18:16] October. It went up to 174 in November
+[00:18:19] and then it started coming back down 160
+[00:18:22] in December, but that was still higher
+[00:18:23] than when they made the change. And then
+[00:18:25] they saw a rapid drop uh in January
+[00:18:28] where it it and then since then they've
+[00:18:29] been well below the $100 mark. So the
+[00:18:32] one thing I do want to let you know is
+[00:18:34] that maximize conversions is a great um
+[00:18:37] strategy to use, but you do need to
+[00:18:39] deploy it in the right way. [snorts] And
+[00:18:41] then what I do want to show you in
+[00:18:42] through here as well is that we have
+[00:18:44] been able to engage with target CPA. The
+[00:18:47] reason why we did actually go through
+[00:18:49] and add in this target CPA, let's just
+[00:18:51] jump in this cost per conversion, is
+[00:18:53] that when we added in the the target
+[00:18:55] CPA, remember firstly we didn't add this
+[00:18:57] in see in this section when the the cost
+[00:19:00] per conversions was jumping around
+[00:19:01] everywhere, we waited till we had some
+[00:19:03] stability here. The first target CPA,
+[00:19:05] remember, was added in in February and
+[00:19:07] we had some good stability in through
+[00:19:09] here. When it started increasing, that's
+[00:19:11] when we added in that CPA. So we weren't
+[00:19:14] adding in that target CPA when we saw
+[00:19:15] all this volatility of it going up from
+[00:19:17] you know $90 one week uh
+[00:19:20] 599 the next, then down to 136 and then
+[00:19:23] down to 192. We waited till we had four
+[00:19:25] weeks in a row where it was below that
+[00:19:27] $100 mark before we added in that target
+[00:19:30] CPA. As always, thank you for joining
+[00:19:32] me. It's been an absolute pleasure
+[00:19:33] having you here. And remember, if you
+[00:19:35] want access to that optimization
+[00:19:36] checklist or you want to find out more
+[00:19:38] about any of our Define Digital Academy
+[00:19:40] programs of how we can help you run more
+[00:19:42] profitable ads for your business, just
+[00:19:44] follow that link in the description
+[00:19:45] below. Or if you'd like to stay on
+[00:19:47] YouTube and learn more about how you can
+[00:19:49] optimize your account the right way
+[00:19:51] using our methodology, I want you to go
+[00:19:52] through and watch this video right here.
+[00:19:54] Thanks for joining me. See you next
+[00:19:55] time.

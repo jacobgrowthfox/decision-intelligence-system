@@ -49,6 +49,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [The ONLY Google Ads Metrics That Matter (Copy My Setup)](sources/the-only-google-ads-metrics-that-matter-copy-my-setup/README.md) — collected only; timestamped transcript and metadata.
 
+- [The Complete 2027 Google Ads Smart Bidding Guide](sources/the-complete-2027-google-ads-smart-bidding-guide/README.md) — collected only; timestamped transcript and metadata.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

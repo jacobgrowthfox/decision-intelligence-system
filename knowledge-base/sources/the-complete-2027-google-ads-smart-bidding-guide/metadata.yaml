@@ -1,0 +1,33 @@
+schema_version: 1
+id: src-429LxL3IpWM
+video_id: 429LxL3IpWM
+video_url: https://www.youtube.com/watch?v=429LxL3IpWM
+title: The Complete 2027 Google Ads Smart Bidding Guide
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers:
+- name: Aaron Young
+  expertise_evidence: Self-identifies as Aaron Young from Define Digital Academy at 00:00:43–00:00:44
+    in the supplied transcript; independently unverified.
+channel: Define Digital Academy (transcript self-identification; official channel not independently verified)
+published_on: null
+captured_on: '2026-12-05'
+language: en
+transcript:
+  path: knowledge-base/sources/the-complete-2027-google-ads-smart-bidding-guide/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 582
+  sha256: 075b1b9bd7655bf7f4297fa38cba98cab6a3c76a895e1fd6334478625b6412bb
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - No separate chapter overview supplied.
+  - Visual account examples, linked resources, and platform claims have not been independently checked.
+metadata_gaps:
+- Exact publication date, official channel, and transcript generation method unverified.
+- 2027 is supplied title framing; it does not establish a publication date or verify current platform
+  behavior.
+independence_notes: Same self-identified speaker and organization as src-F4RMNthmyLk and src-RCRPj2JmqCY;
+  these videos do not represent independent expert agreement.
+revision_notes: []

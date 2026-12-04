@@ -1,0 +1,371 @@
+[00:00:00] So, you've got a Google Ads campaign.
+[00:00:02] It's getting conversions. It's hitting
+[00:00:04] your goal, but it's not spending the
+[00:00:06] daily budget that you gave it. So,
+[00:00:08] you're wondering, why the heck is Google
+[00:00:10] not spending the budget? I want to get
+[00:00:12] more, so I'm trying to give it more
+[00:00:14] budget, but it's not spending the daily
+[00:00:16] budget each day. For those of you who
+[00:00:19] don't know me, my name is Austinlair. I
+[00:00:21] am co-founder of a Google Ads agency
+[00:00:23] called Grow My Ads, the YouTube channel
+[00:00:25] you're on right now. We manage over $50
+[00:00:28] million in ad spend per year. So, we
+[00:00:31] know a thing or two about these Google
+[00:00:33] Ads issues. And this is one that we get
+[00:00:36] quite often from clients when it's like,
+[00:00:38] "Hey, I want to spend more, but it's
+[00:00:39] not. What can we do?" So, in this video,
+[00:00:42] I'm going to break down why this happens
+[00:00:44] and what you can do about it. Let's dive
+[00:00:46] in. Okay, so I pulled up an actual
+[00:00:48] account here and I am going to show you
+[00:00:51] in a real campaign this same situation.
+[00:00:54] So, this campaign has a budget of 500,
+[00:00:56] but if we look at the daily spend, it's
+[00:00:59] only spending like $100 to $200 per day.
+[00:01:02] And if I even go back, let's go like 14
+[00:01:04] days. Yeah, it's never reached $500,
+[00:01:07] right? So, they're willing to spend $500
+[00:01:10] per day. Google's like spending 100 or
+[00:01:13] two. And it's like, well, what the heck?
+[00:01:14] Why, Google, why won't you spend the
+[00:01:16] budget? I I tried giving you more and
+[00:01:18] now you're not. Well, the main reason is
+[00:01:22] usually because of your bid. So, this
+[00:01:26] happens a lot when you're using target
+[00:01:28] rorowaz bid strategies or target CPA bid
+[00:01:31] strategy. Right there, you're actually
+[00:01:34] creating a ceiling for Google to operate
+[00:01:38] within. Right? So if you set a campaign
+[00:01:41] to a target rorowaz goal,
+[00:01:44] Google knows it must achieve this goal
+[00:01:46] on average in order for you to be happy.
+[00:01:50] Same if with if it's a target CPA goal,
+[00:01:53] right? Google will only enter auctions
+[00:01:56] then where it knows that it can actually
+[00:01:58] achieve these goals. Now, it will vary.
+[00:02:01] It's not like it's perfectly hitting
+[00:02:03] your goal every conversion it gets, and
+[00:02:05] I'll talk about that in a little bit.
+[00:02:07] But when you set a target rorowaz or
+[00:02:10] target CPA goal on the campaign, you are
+[00:02:13] creating a ceiling for Google to operate
+[00:02:16] within. Which means you cannot
+[00:02:18] infinitely get all of the ad impressions
+[00:02:21] for the keywords you're targeting or the
+[00:02:23] products that you're targeting in your
+[00:02:25] campaigns. So for example, this is a
+[00:02:28] shopping campaign. Again, $500 per day
+[00:02:31] budget. It will only spend one to 200.
+[00:02:33] Well, it's a Toro. They have a T- ROS
+[00:02:36] strategy on here and if I look it's at
+[00:02:39] 900% which is really really high and it
+[00:02:43] is actually hitting 900% in the last 14
+[00:02:46] days. It's right on 900%. So it's
+[00:02:49] hitting the goal but Google knows it
+[00:02:53] can't actually spend more
+[00:02:55] without that rorowaz more than likely
+[00:02:58] dipping. How you can kind of see this is
+[00:03:01] by looking at the impression share
+[00:03:04] metrics. So there is if you go into your
+[00:03:07] columns, you go modify columns, you
+[00:03:09] you'll be able to go to competitive
+[00:03:10] metrics here and you can get these
+[00:03:12] search impression share metrics, right?
+[00:03:14] And this will tell you the ad auctions
+[00:03:17] that you're eligible for, what you're
+[00:03:19] getting from an impression share
+[00:03:21] standpoint, top impression share,
+[00:03:23] absolute, and then you also can get
+[00:03:25] these like search lost due to rank,
+[00:03:28] search lost due to budget, which these
+[00:03:30] are the two that we want to look at in
+[00:03:31] this case. I believe I have a video that
+[00:03:33] breaks a lot of this down. If I truly
+[00:03:35] do, uh the video will be in the
+[00:03:37] description uh below to go further into
+[00:03:39] these search impression metrics. Okay,
+[00:03:42] so when I look at these search
+[00:03:44] impression metrics, I see that we showed
+[00:03:48] in the last 14 days 20 about 25%. Okay,
+[00:03:53] so of the auctions we were eligible for,
+[00:03:55] we showed up 25% of the time. Now, I
+[00:03:59] know Google is not spending my entire
+[00:04:01] daily budget of 500. So, why am I only
+[00:04:05] getting 25% when I'm willing to spend
+[00:04:07] more and Google's not doing it? Well,
+[00:04:09] it's obviously not due to budget. Look,
+[00:04:11] search loss due to budget is 0%.
+[00:04:15] Search loss due to rank is 75. So, I got
+[00:04:20] 25, but I'm losing 75 due to rank. And
+[00:04:24] what does rank mean? Well, in this case,
+[00:04:26] it's due to our bid. We are asking for
+[00:04:30] such a high return on this campaign.
+[00:04:33] Google literally can only operate within
+[00:04:36] 25% of the auctions we're eligible for
+[00:04:39] to actually hit that goal based off of
+[00:04:42] all the historical data that it operates
+[00:04:44] within. Right? So on a daily basis, it
+[00:04:46] can't go spend $500 worth of auctions
+[00:04:50] that we get into in clicks because it
+[00:04:52] knows it will not be able to on average
+[00:04:55] hit a 900% rorowaz for us based off of
+[00:04:59] operating historical data within this
+[00:05:01] campaign and within this goal. And so in
+[00:05:05] short, the reason this campaign can't
+[00:05:07] spend $500 is due to the fact that it's
+[00:05:10] just literally capped by the bid that is
+[00:05:14] set on it, which is set to a 900% bid.
+[00:05:17] So there's going to be a visual
+[00:05:19] somewhere on this screen. It may be the
+[00:05:21] whole screen. I don't really know. But
+[00:05:23] what I'm showing in this is the live
+[00:05:26] auction, right? And the ceiling cap. So
+[00:05:29] let's say your bid ceiling is and in
+[00:05:32] this case in this visual it's like 33
+[00:05:34] cents because you have a bid ceiling and
+[00:05:37] it's because you're asking Google to
+[00:05:38] give you a t row as of 900%. Like in
+[00:05:41] that campaign I showed you Google knows
+[00:05:43] kind of a a a ceiling that it has to
+[00:05:46] operate with on average
+[00:05:49] otherwise you're not going to get the
+[00:05:52] performance that you're asking for it
+[00:05:54] and you're going to be unhappy and not
+[00:05:56] want to continue to pour money into
+[00:05:57] Google ads. So you've again you've
+[00:06:00] created the ceiling when you create a
+[00:06:02] smart bidding cap. And if there are
+[00:06:04] competitors during certain auctions that
+[00:06:07] are very much more aggressive, you just
+[00:06:10] absolutely might not be able to show
+[00:06:11] because Google knows, hey, we can't bid
+[00:06:13] within these auctions due to the fact
+[00:06:16] that we have to bid at this sort of bid
+[00:06:18] cap ceiling due to the fact that this
+[00:06:21] campaign has a 900% target role. So, as
+[00:06:24] a visual, I kind of wanted to show you
+[00:06:26] what like technically there is a ceiling
+[00:06:29] that gets created. And these are made up
+[00:06:31] numbers, but this is what it could
+[00:06:34] absolutely look like. Okay, I have
+[00:06:36] another visual for you, and this is a
+[00:06:39] common question I get then because it's
+[00:06:41] like, well, wait a second. Some days my
+[00:06:44] CPA or rorowaz is like really high. So,
+[00:06:48] my CPA is high, my rorowaz is low. or
+[00:06:51] you know some days it's like it's
+[00:06:53] incredible and my CPA is really low and
+[00:06:55] my rorowaz is incredibly high and it's
+[00:06:57] like you know overachieving right that
+[00:07:00] is what happens on a daily basis but you
+[00:07:05] have to look at it and this is why
+[00:07:06] usually a 30-day time frame is a period
+[00:07:09] of time you should be analyzing data
+[00:07:11] especially if you're judging smart
+[00:07:13] bidding if you're judging the
+[00:07:14] performance of campaigns that have been
+[00:07:16] running at least to the parameters you
+[00:07:18] set within a 30-day time period Because
+[00:07:20] what's going to happen is Google is
+[00:07:23] going to get conversions that are higher
+[00:07:26] than what your goal is and Google's
+[00:07:27] going to also get conversions lower than
+[00:07:30] what your goal is. Right? So in that
+[00:07:32] 900% troaz campaign I showed you earlier
+[00:07:36] there will be days where our rorowaz is
+[00:07:38] 1100%. There will be days where the
+[00:07:39] rorowaz maybe is 600%. it's it's
+[00:07:42] trading, you know, expensive conversions
+[00:07:45] and cheap conversions and over time, so
+[00:07:48] in this visual that should be on the
+[00:07:49] screen, there's a blue line. That blue
+[00:07:51] line is the average, right? And that is
+[00:07:54] what Google's operating at. It's not
+[00:07:56] like it can just perfectly get you your
+[00:07:59] goal conversion, an individual
+[00:08:02] conversion at your goal each and every
+[00:08:04] time. So on an individual conversion
+[00:08:06] basis, it's going to look like, you
+[00:08:08] know, one of these plot charts where
+[00:08:11] you've got bunch of dots all over. But
+[00:08:13] when you average all of those conversion
+[00:08:16] plots out, it usually, if the campaign
+[00:08:19] is performing well, will equate to the
+[00:08:23] average of the campaign goal that you
+[00:08:25] have. So this visual, I just wanted to
+[00:08:28] show you why if you're looking at daily
+[00:08:30] metrics, you're going to some days be
+[00:08:32] like, we did really well. let's crank it
+[00:08:34] up or we did really bad, we got to
+[00:08:35] change this. You do not want to make
+[00:08:37] daily adjustments. It's why any of my
+[00:08:39] training videos where I go into like
+[00:08:42] structuring campaigns or bid strategies
+[00:08:44] and I'll have some of those videos in
+[00:08:45] the description below if you haven't
+[00:08:47] seen any of those or you're new to the
+[00:08:48] channel. I don't I talk about like how
+[00:08:50] you have to give lots of time, right?
+[00:08:52] You you've got to work within these time
+[00:08:54] frames if you make a change, especially
+[00:08:56] with dealing with smart bidding. And
+[00:08:58] this is one of the reasons why you can't
+[00:09:00] make daily changes off of something
+[00:09:02] where it's literally working off
+[00:09:04] basically a 30-day average. And again,
+[00:09:07] it's trading more high conversions on
+[00:09:09] some days with low conversions. And why
+[00:09:11] could that be? Well, every auction is
+[00:09:13] going to be unique, right? Some
+[00:09:15] auctions, maybe your competitors blown
+[00:09:17] their budget by noon, and then later in
+[00:09:19] the afternoon, you're able to enter
+[00:09:20] auctions on a cheaper CPC basis and get
+[00:09:24] conversions. Google thinks it can get
+[00:09:25] conversions cheaper during those time
+[00:09:27] frames. Other time frames, maybe a
+[00:09:29] competitor's uh really aggressive or
+[00:09:32] someone shows intent, but then uh high
+[00:09:35] intent to purchase from you based off of
+[00:09:36] your historical conversion data points,
+[00:09:38] but the competition is very, very high
+[00:09:40] then. So, it may say, "Look, we're still
+[00:09:42] going to bid really high. Yes, we're
+[00:09:43] going to go above what the goal is, but
+[00:09:45] we're going to be able to get a
+[00:09:47] conversion during this time period, and
+[00:09:48] we're just also going to have to average
+[00:09:50] it out during some lower time periods
+[00:09:52] for lower conversions." And this again
+[00:09:56] is a parameter constraint that you've
+[00:09:58] set a ceiling for Google to operate
+[00:10:00] within. So this is why when you're on a
+[00:10:04] bid strategy that is not TCPA or TRO. So
+[00:10:08] let's say you're on max clicks for
+[00:10:09] instance or you're on max conversions
+[00:10:12] with no goal set. Usually you can spend
+[00:10:15] budget, right? Because you're not really
+[00:10:18] setting a ceiling in those cases. And in
+[00:10:20] those cases, if it's not spending
+[00:10:22] budget, it's more than likely due to the
+[00:10:24] fact you're actually getting most of the
+[00:10:26] available impressions. And how you would
+[00:10:28] be able to check that is going and
+[00:10:31] looking at those search impression
+[00:10:32] metrics again. So, okay. So, I'm I'm
+[00:10:34] brought up a a campaign and it will be
+[00:10:37] blurred, but I want to show you
+[00:10:38] something. So, here's last 14 days,
+[00:10:39] right? We have a 97% impression share.
+[00:10:43] 0% is lost due to budget. 3%'s lost to
+[00:10:47] rank, right? So this campaign is not
+[00:10:51] spending the daily budget either. So if
+[00:10:53] I look at my cost here, it spends like
+[00:10:56] you know 100 bucks to 50 bucks a day.
+[00:10:59] Well, the reason isn't due to rank or
+[00:11:02] budget. It's literally because that is
+[00:11:05] like all of the available impressions we
+[00:11:07] can even get. Somehow we lost out on 3%.
+[00:11:10] And I can verify that due to these two
+[00:11:13] metrics. I didn't lose basically
+[00:11:14] anything due to rank and I lost nothing
+[00:11:16] due to budget. So I am also getting a
+[00:11:19] extremely high search impression share
+[00:11:21] there. That means that's just like all
+[00:11:23] of the available people in the last 14
+[00:11:25] days literally searching for these
+[00:11:27] keywords. Right now in this case it is a
+[00:11:30] brand campaign. So you'll usually find
+[00:11:32] really really high impression share
+[00:11:34] metrics like this one on a brand
+[00:11:36] campaign. Uh and you know that's the
+[00:11:39] amount of people literally searching for
+[00:11:42] your brand and you're available to show
+[00:11:44] uh an ad impression too. Okay. So when
+[00:11:47] you have a campaign that will not spin
+[00:11:50] the daily budget, go check the search
+[00:11:53] impression share metrics, what have you
+[00:11:55] lost due to rank is rank is it is it
+[00:11:57] truly the bidding your bidding parameter
+[00:12:00] that you set whether it's a troaz or a
+[00:12:02] TCPA that's limiting you and if it is
+[00:12:06] and depending on the performance of the
+[00:12:08] campaign if you want more volume and
+[00:12:10] it's not Google's not spending the daily
+[00:12:13] budget you're giving then now you need
+[00:12:15] to re-evaluate am I willing to be more
+[00:12:18] aggressive on bidding because now I have
+[00:12:20] to in order to spend more in order to
+[00:12:23] enter more auctions. Otherwise, you have
+[00:12:26] now capped yourself with a ceiling that
+[00:12:29] I visualized earlier in this video and
+[00:12:31] you simply will not be able to enter
+[00:12:33] more auctions due to that bid cap. So,
+[00:12:36] this is now a strategic decision you
+[00:12:38] have to make. Are you willing or can you
+[00:12:40] financially
+[00:12:42] afford to bid more aggressively to enter
+[00:12:45] more auctions or do you have to live
+[00:12:48] with kind of what you're getting now
+[00:12:49] knowing it's not tactically anything
+[00:12:52] that you screwed up? It's just you have
+[00:12:54] now capped yourself due to the
+[00:12:56] performance request on your bid strategy
+[00:12:59] that you're asking from Google to get,
+[00:13:00] which is now limiting the amount it can
+[00:13:03] spend per day in order for it to average
+[00:13:06] over a 30-day period the goal that
+[00:13:08] you've set, whether it's CPA, whether
+[00:13:10] it's TRAZ. Okay, I hope that made sense.
+[00:13:12] I like to use visuals when I can to
+[00:13:14] explain some of these concepts. Uh, and
+[00:13:16] sometimes I'm like, man, I really hope
+[00:13:18] this makes sense to people. So hopefully
+[00:13:21] this video helped provide some value if
+[00:13:24] you are struggling with this question as
+[00:13:27] to why Google's not spending your daily
+[00:13:29] budget. There's two ways I can help you
+[00:13:31] if you are running Google ads. One, I
+[00:13:32] have a group where I do Q&A calls and
+[00:13:35] threads and training and courses and my
+[00:13:37] team's in there answering questions.
+[00:13:38] That is called PPC Copilot. The link to
+[00:13:41] that group will be in the description
+[00:13:42] below. You can get access to me and my
+[00:13:44] team and this is more learning Google
+[00:13:46] Ads yourself. So, go check that out if
+[00:13:48] that's what you're interested in. Or if
+[00:13:50] you spend money on ads now and you're
+[00:13:52] like, I just need a experienced team to
+[00:13:54] come in and management manage it for me,
+[00:13:57] then go get a free audit. The link to go
+[00:13:59] get that audit will be in the
+[00:14:01] description below. It's a free audit.
+[00:14:02] It'll take you like 10 seconds to fill
+[00:14:04] the form out. If you qualify, we will
+[00:14:06] actually do a complete analysis of your
+[00:14:09] account, tell you what you should be
+[00:14:10] doing or what we think you should be
+[00:14:12] doing, what you shouldn't be doing, how
+[00:14:13] to make more money, how to save money,
+[00:14:15] etc. It's totally practical. You can use
+[00:14:18] it yourself. You can give it to your
+[00:14:19] team, your current agency, whatever. We
+[00:14:21] actually don't really care. Obviously, a
+[00:14:22] lot of people will hire us after that
+[00:14:25] audit process because they like what we
+[00:14:26] tell them uh to do and they're like,
+[00:14:28] "Hey, we just want you guys to do it."
+[00:14:29] So, if you spend money on ads and you
+[00:14:31] need a team, an elite team of Google Ads
+[00:14:36] strategists, then go fill out that free
+[00:14:39] audit form. Again, that will be in the
+[00:14:41] description below. And if you qualify,
+[00:14:43] we will absolutely give you a free
+[00:14:44] audit. And if you don't want any of
+[00:14:46] that, that is cool, too. I'll see you on
+[00:14:47] the next video.
+[00:14:49] [Music]

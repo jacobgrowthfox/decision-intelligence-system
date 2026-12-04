@@ -53,6 +53,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [UPDATED Google Ads Conversion Tracking (2026) with Google Tag Manager](sources/updated-google-ads-conversion-tracking-2026-with-google-tag-manager/README.md) — collected only; timestamped transcript, metadata, and eight chapter anchors.
 
+- [Why Google Isn’t Spending Your Google Ads Budget (and How to Fix)](sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/README.md) — collected only; timestamped transcript and metadata.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

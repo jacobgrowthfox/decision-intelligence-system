@@ -1,0 +1,624 @@
+[00:00:00] If you're running Google ads, you must
+[00:00:02] measure how well they perform. This can
+[00:00:04] be done with conversion tracking. For
+[00:00:05] example, a user clicks an ad, lands on
+[00:00:08] your website, and subscribes to a
+[00:00:09] newsletter, you should send that
+[00:00:11] conversion to Google Ads because you
+[00:00:13] will see which campaigns and keywords
+[00:00:15] perform better and which ones are not
+[00:00:17] worth your money. In this video, I will
+[00:00:19] explain how to track Google Ads
+[00:00:21] conversions with Google Tag Manager,
+[00:00:23] including enhanced conversions.
+[00:00:26] You might be wondering which approach to
+[00:00:28] choose. Should you track conversions
+[00:00:30] natively with Google Ads conversion
+[00:00:32] tracking or should you import
+[00:00:34] conversions from Google Analytics?
+[00:00:36] Personally, I always prefer using the
+[00:00:38] native Google Ads conversion tracking
+[00:00:40] because I've noticed that those numbers
+[00:00:42] usually are more accurate and Google
+[00:00:44] keeps changing Google Analytics so often
+[00:00:46] that it's just more stable. At least
+[00:00:48] that's how I feel when I am using the
+[00:00:51] native Google Ads conversion tracking.
+[00:00:53] And this is exactly what I will be
+[00:00:55] showing and using in this tutorial. So
+[00:00:58] here I have a demo website where
+[00:01:00] visitors can submit this form and
+[00:01:03] subscribe to my newsletter. Of course
+[00:01:05] this is a fake website and when someone
+[00:01:07] submits this form I want to track a
+[00:01:10] conversion and send that conversion to
+[00:01:11] Google ads. So first let's see how can
+[00:01:14] we track this form submission with
+[00:01:16] Google tag manager. So I will go to
+[00:01:18] Google tag manager which is installed on
+[00:01:20] this particular website. I will click
+[00:01:23] preview then copy the URL of the
+[00:01:26] website. enter it right here and click
+[00:01:28] connect. Once the preview mode has
+[00:01:30] connected, I will submit the form and
+[00:01:32] click subscribe. So let's see what is
+[00:01:34] happening in the preview mode. Let's say
+[00:01:36] that in this particular example, I asked
+[00:01:38] a developer to push the event to the
+[00:01:41] data layer once the form is submitted.
+[00:01:43] That's why I have the subscribed event
+[00:01:45] right here. If you have no idea what
+[00:01:47] data layer is, then I will post some
+[00:01:50] resources below the video. But once I
+[00:01:52] click this subscribed, I expand it. I
+[00:01:54] see the name of the event and the email
+[00:01:56] that was submitted. So technically I
+[00:01:59] could instruct Google tech manager then
+[00:02:01] when the event subscribed happens then
+[00:02:04] we should send this as a conversion to
+[00:02:06] Google ads. There are also some other
+[00:02:08] form tracking methods. So I will share
+[00:02:11] resources related to that in the
+[00:02:13] description of the video as well because
+[00:02:15] since there are many ways how the forms
+[00:02:17] work and how they are coded, there are
+[00:02:19] many ways how they can be tracked and
+[00:02:21] you will need to pick the correct
+[00:02:22] method. But for this video, I am using
+[00:02:24] the data layer option right here. By the
+[00:02:27] way, I release Google Analytics or
+[00:02:29] Google Tech Manager tutorials every
+[00:02:31] week. If you want consistent flow of
+[00:02:33] fresh knowledge and to stay upto-date,
+[00:02:35] then subscribe to this channel. It will
+[00:02:37] help us a lot. Now, the next step is to
+[00:02:40] create a conversion in Google Ads
+[00:02:42] because it will give us certain IDs that
+[00:02:44] we will need to use in Google Tag
+[00:02:46] Manager when we will create a conversion
+[00:02:48] tag. Now this part might be a bit tricky
+[00:02:51] and somewhat annoying because Google
+[00:02:53] keeps changing the interface and the
+[00:02:55] process of how you create conversions.
+[00:02:58] So what I see in the interface right now
+[00:03:00] might look different. So you will need
+[00:03:02] to adapt and try to find those options
+[00:03:05] somewhere in the interface of Google
+[00:03:06] ads. So once you log in to
+[00:03:08] ads.google.com
+[00:03:10] go to goals and then you will be
+[00:03:12] redirected to summary of conversions.
+[00:03:15] Then here, keep looking for a button
+[00:03:17] called create conversion action. It
+[00:03:20] might be here. It might be somewhere in
+[00:03:21] the middle of the screen, but just keep
+[00:03:24] looking for create conversion action.
+[00:03:26] Then you will need to select a group of
+[00:03:28] your conversion. This is the view that
+[00:03:30] you might see or maybe you're working
+[00:03:32] with a new Google Ads account and in
+[00:03:35] that case you will see a view like this.
+[00:03:37] Here you will need to select conversions
+[00:03:38] on a website. In this particular flow, I
+[00:03:41] have not installed Google tag.
+[00:03:42] Therefore, it tells me this. So I will
+[00:03:45] need to do that in one of the upcoming
+[00:03:46] steps. I will disable phone calls
+[00:03:49] because now I will be focusing only on
+[00:03:51] conversions on a website. So click save
+[00:03:53] and continue. And here I see the step
+[00:03:55] where I have to select the category.
+[00:03:57] This is the same step that I showed you
+[00:03:58] like several moments ago. Since I am
+[00:04:01] tracking the newsletter subscription
+[00:04:03] form and this is when I will be firing
+[00:04:06] my conversion tag, I will need to find
+[00:04:08] something related to newsletter or
+[00:04:10] subscribe or something like that. So
+[00:04:12] here I have that category right here. If
+[00:04:15] you don't find anything useful here,
+[00:04:16] then you can click see all to expand the
+[00:04:19] list. Anyway, I will select subscribe.
+[00:04:21] Now, if you're working with a new Google
+[00:04:24] Ads account and you haven't installed a
+[00:04:26] Google tag on your website, you might be
+[00:04:28] prompted to enter the website URL so
+[00:04:31] that Google Ads would scan. So here you
+[00:04:33] can enter the domain of your website.
+[00:04:35] Click scan and it will tell you that
+[00:04:38] Google tag is not installed yet. Later
+[00:04:40] in this tutorial, I will show you how to
+[00:04:42] install it. So, for now, I think it's
+[00:04:44] enough just to click done and then go
+[00:04:47] and select the conversion action
+[00:04:50] category in one of the upcoming steps.
+[00:04:52] Then create conversion and then I will
+[00:04:54] select the data source. So, this is the
+[00:04:56] Google tag that I will be using to track
+[00:05:00] conversions. In your case, you might not
+[00:05:02] have the Google tag yet. So, maybe you
+[00:05:04] will be prompted to create that. In this
+[00:05:06] case, do so. Anyway, this is my data
+[00:05:09] source and this is the website and then
+[00:05:11] I'm asked whether I want to create a
+[00:05:13] conversion manually or automatically
+[00:05:15] without a code. In this case, I will be
+[00:05:17] using manually with code. And here I
+[00:05:19] will have certain conversion settings
+[00:05:21] that I can expand and see what kind of
+[00:05:24] options do we have. Then I select that
+[00:05:26] they're usually the primary action used
+[00:05:28] for bidding optimization. Then here you
+[00:05:30] can enter the name. For me, subscribe
+[00:05:32] seems fine. Then you can decide what
+[00:05:34] kind of values are you going to assign
+[00:05:37] to these conversions. Will every
+[00:05:39] conversion have the same value or will
+[00:05:41] they have different values? For now, I
+[00:05:43] will keep the setting as it is. Then you
+[00:05:45] can decide how are you going to count
+[00:05:48] those conversions. Do you want to count
+[00:05:50] each conversion or if a visitor
+[00:05:52] completes several conversions in the
+[00:05:54] same session, would you like to track
+[00:05:55] only one conversion? So normally for
+[00:05:58] non-purchase conversions I select one
+[00:06:01] because for me it does not matter
+[00:06:03] whether the same user submits the form
+[00:06:06] three times or one time. I just want to
+[00:06:08] count the fact that the user converted.
+[00:06:10] But if we're looking at some very
+[00:06:12] important conversions where every
+[00:06:14] conversion matters like purchase. So
+[00:06:17] even if the visitor completes a couple
+[00:06:19] of purchases in the same session, I
+[00:06:21] still want to track every conversion. So
+[00:06:24] for purchases I would select every. But
+[00:06:26] for most other conversions, I keep one.
+[00:06:29] And then you can keep all other settings
+[00:06:31] as they are. And then click done. Then
+[00:06:34] click save and continue. And you will
+[00:06:37] get the instructions on how to install
+[00:06:40] it in several ways. In this tutorial, I
+[00:06:42] am focusing on Google Tag Manager. So I
+[00:06:45] will be using that. If you don't see the
+[00:06:48] use Google Tag Manager option, then I
+[00:06:50] will post a link to a troubleshooting
+[00:06:52] guide below the video. And here I have
+[00:06:54] several things. So I have conversion ID,
+[00:06:57] I have conversion label and I will need
+[00:07:00] to use them in Google tag manager. So
+[00:07:02] let's go to Google tag manager tags new
+[00:07:06] tag configuration then Google ads Google
+[00:07:10] ads conversion tracking and then here I
+[00:07:12] will paste the conversion ID. So copy
+[00:07:16] that and then conversion label is right
+[00:07:19] here. So copy that and paste right here.
+[00:07:22] Then once I enter conversion ID, I am
+[00:07:25] prompted to add a Google tag because in
+[00:07:28] this particular container Google tag
+[00:07:30] related to this conversion was not
+[00:07:32] found. That's why I can click create
+[00:07:34] tag. It is already prefilled and I can
+[00:07:38] just keep these settings as they are and
+[00:07:40] click save. Then for the very basic
+[00:07:42] setup, if you just care about the counts
+[00:07:44] of conversions, this is enough. When it
+[00:07:47] comes to tag configuration, the next
+[00:07:49] step is triggering. So click triggering
+[00:07:52] right here. And we have to configure
+[00:07:55] when exactly do we want this tag to
+[00:07:57] fire. And in my case, it's when this
+[00:07:59] form is submitted. In the context of
+[00:08:01] this form, when the form is submitted, I
+[00:08:04] get the subscribed event. In your case,
+[00:08:06] you might get something else. This
+[00:08:08] depends on what kind of form are you
+[00:08:10] tracking. But in my case, I can just
+[00:08:12] copy this and we will create a trigger
+[00:08:14] based on this event. So I will go to
+[00:08:17] Google Tag Manager. Click plus right
+[00:08:19] here. trigger configuration then custom
+[00:08:22] event and paste this event right here.
+[00:08:25] Then let's give this trigger a name and
+[00:08:27] click save. This trigger will be
+[00:08:29] automatically added to the tag. And
+[00:08:31] right now this is what will happen when
+[00:08:32] I submit the form. This trigger will be
+[00:08:35] activated and it will fire this tag that
+[00:08:37] will send conversion ID and conversion
+[00:08:40] label to Google ads. Let's name this tag
+[00:08:43] and click save. Now let's test if this
+[00:08:46] is working. So click preview. Then
+[00:08:49] continue and my website has reloaded. I
+[00:08:53] will now submit the form again. Click
+[00:08:55] subscribe. The page reloaded. Subscribe
+[00:08:58] event happened. My tag fired. Now there
+[00:09:01] is a bug in Google tech manager preview
+[00:09:03] mode and sometimes you will see a known
+[00:09:05] tag type. This is a temporary thing and
+[00:09:08] after a little while this error should
+[00:09:11] go away and then you will start seeing
+[00:09:13] Google ads conversion tracking label
+[00:09:15] right here. So even though you have a
+[00:09:17] known tag type, it's not a problem. If
+[00:09:19] we click on our Google tag ID right
+[00:09:22] here, we will see the requests sent to
+[00:09:25] Google ads and some of them are related
+[00:09:28] to our conversion. So for example, I can
+[00:09:30] click this one and this one was sent to
+[00:09:33] this domain while the second one was
+[00:09:35] sent to this particular URL. So in my
+[00:09:37] case, the domains are the same but the
+[00:09:39] paths of requests were different. So
+[00:09:42] don't worry, don't think that you're
+[00:09:44] sending duplicate requests. In fact,
+[00:09:46] this is still related to the same
+[00:09:48] conversion. Then you can go back to the
+[00:09:50] interface of Google Ads and even though
+[00:09:53] it asks you to add the conversion linker
+[00:09:56] tag, we kind of don't need it because we
+[00:09:58] have created a Google tag right here
+[00:10:00] which serves a similar purpose. In fact,
+[00:10:03] Google tag handles many more things, but
+[00:10:05] one of them is related to cookies which
+[00:10:07] conversion linker previously did. So
+[00:10:10] once this is done, click finish. And
+[00:10:13] then if your goal was to have a basic
+[00:10:16] conversion tracking, this is pretty much
+[00:10:18] done. The final step would be for you to
+[00:10:20] click submit and then publish this
+[00:10:22] container version so that your Google
+[00:10:25] conversion tags would go live to website
+[00:10:27] visitors. Now another thing that you
+[00:10:29] could do is that instead of sending just
+[00:10:31] the conversion, you could also send the
+[00:10:34] value with it. For example, if a
+[00:10:36] purchase is made on your website and one
+[00:10:38] user purchases for $10 while the other
+[00:10:41] one purchases for $50, you could send
+[00:10:43] those values and in this case I mean 10
+[00:10:46] or $50 to Google ads. That way you could
+[00:10:49] measure not only how many conversions
+[00:10:50] you get but also how much revenue do you
+[00:10:53] get. So here I have another demo page on
+[00:10:56] my website. And here if I click purchase
+[00:10:59] then I will be redirected to the order
+[00:11:02] confirmation page and some purchase data
+[00:11:04] will become available in the data layer.
+[00:11:07] This is also one of those situations
+[00:11:08] where you could ask the developer to
+[00:11:11] push some data to the data layer or if
+[00:11:13] maybe you're using some popular
+[00:11:15] e-commerce platform they might have some
+[00:11:18] native integration or maybe they have
+[00:11:20] Google tech plugins that you can install
+[00:11:22] and they will push the data to the data
+[00:11:24] layer. So now I will open the preview
+[00:11:27] mode and we'll test what is happening on
+[00:11:30] this particular page. So click connect
+[00:11:33] and once the preview mode is connected I
+[00:11:35] will click purchase and I have made the
+[00:11:38] purchase successfully and here I have an
+[00:11:40] event called purchase. Then I will
+[00:11:42] expand it and here I have not only the
+[00:11:46] event name but also some purchase
+[00:11:49] information for example the order total.
+[00:11:52] I could send this to Google ads. To do
+[00:11:54] this, let's go to Google ads, then goals
+[00:11:58] summary, and let's create another
+[00:12:00] conversion action. This time I will be
+[00:12:02] tracking purchase. So click here, then
+[00:12:05] create conversion. Then I will select my
+[00:12:07] website manually code. Then this time I
+[00:12:11] will select every account. And this is
+[00:12:13] actually the default for the purchase
+[00:12:15] because that's what Google recommends as
+[00:12:17] well. And then click done. Save and
+[00:12:20] continue. And again, let's use Google
+[00:12:23] Tag Manager. This is the conversion ID
+[00:12:25] and this is conversion label. Let's go
+[00:12:27] to Google tag manager tags. Click new
+[00:12:30] tag configuration Google ads and Google
+[00:12:33] ads conversion tracking. Here I will
+[00:12:36] paste the conversion ID. So it's the
+[00:12:38] same as it was in the previous
+[00:12:41] conversion but conversion label is
+[00:12:43] different. So let's copy that and paste
+[00:12:46] it right here. Then here we have
+[00:12:48] additional fields. For example,
+[00:12:50] conversion value or currency code also
+[00:12:53] transaction ID. Even though these are
+[00:12:55] optional, they are quite useful. For
+[00:12:57] example, conversion value will help us
+[00:13:00] inform Google ads that one particular
+[00:13:02] conversion generated more revenue. Thus,
+[00:13:05] it's more valuable to our business. So,
+[00:13:07] let's go to the preview mode. And here I
+[00:13:10] see value, I see currency, and also I
+[00:13:13] see transaction ID. We could send this
+[00:13:15] information to Google Ads. Transaction
+[00:13:18] ID for example is useful because if you
+[00:13:21] send the same transaction ID multiple
+[00:13:24] times, Google ads will duplicate that.
+[00:13:26] So to access these values, we will need
+[00:13:28] to create variables in Google tech
+[00:13:30] manager. One variable for value, one for
+[00:13:32] currency and one for transaction ID. So
+[00:13:34] let's do that. I will go to Google tech
+[00:13:37] manager and in the conversions value,
+[00:13:39] click this button to insert the
+[00:13:40] variable. I don't have the variable
+[00:13:42] related to value. Therefore, I will
+[00:13:44] create a new one. Click plus right here.
+[00:13:47] Then variable configuration and data
+[00:13:50] layer variable. Here we will have to
+[00:13:52] enter the name of the variable which is
+[00:13:54] value but that value is inside the
+[00:13:57] e-commerce. So we have to enter the
+[00:13:59] entire path which is e-commerce
+[00:14:02] value. So enter like that. Then let's
+[00:14:05] give this variable a name. DLV stands
+[00:14:08] for data layer variable and click save.
+[00:14:11] And let's do the same thing for
+[00:14:12] transaction ID. So click this. Then
+[00:14:15] let's create a new data layer variable
+[00:14:18] where the parameter name or the data
+[00:14:21] layer variable name will be
+[00:14:22] e-commerce.transaction
+[00:14:25] ID. If in your case the parameter names
+[00:14:27] are different then you will need to
+[00:14:28] adapt. So e-commerce.transaction
+[00:14:32] id and then let's name this variable.
+[00:14:35] Click save. And finally currency code.
+[00:14:38] You can either create a variable if you
+[00:14:40] have that parameter. But if your store
+[00:14:43] always operates in one currency, then
+[00:14:45] you can just enter manually that
+[00:14:47] currency code in the tag. In my case,
+[00:14:50] the store always operates in euros.
+[00:14:52] Therefore, I can just enter euros like
+[00:14:54] that and it will be just fine. Then in
+[00:14:57] the trigger ink, let's create a
+[00:14:59] condition when we want this tag to fire.
+[00:15:01] In my case, it should fire when event is
+[00:15:05] purchased. So copy the name and then
+[00:15:09] let's create a trigger which is custom
+[00:15:12] event and its name is like this. Then
+[00:15:15] give it a name and click save. So when
+[00:15:18] the purchase happens on a page, this tag
+[00:15:20] will fire and it will send this
+[00:15:22] conversion to Google together with the
+[00:15:25] conversion value, transaction ID and
+[00:15:27] currency. Then let's name this tag and
+[00:15:30] click save. Let's test if this is
+[00:15:32] working. So click preview to refresh the
+[00:15:34] preview mode. I am now again on the
+[00:15:37] initial purchase page. Then I will click
+[00:15:39] purchase right here. And if I go to tag
+[00:15:43] assistant, click purchase. I will see
+[00:15:45] that my tag fired. I can click it. And
+[00:15:47] if I switch from names to values, I can
+[00:15:50] see what kind of values were sent. Also,
+[00:15:52] I can close this, go to my Google tag
+[00:15:55] ID, and I will see the purchase hit. The
+[00:15:58] reason why I see five right here is
+[00:16:00] because I have other four conversions
+[00:16:02] created in that particular Google Ads
+[00:16:04] account. So don't worry about that. Now
+[00:16:06] if I click here, I can see what kind of
+[00:16:08] information was sent to Google. For
+[00:16:10] example, value, conversion label,
+[00:16:13] currency, then there's transaction ID
+[00:16:15] and so on. Once you are done testing,
+[00:16:18] then go back to Google Ads, click
+[00:16:20] finish, and then in Google Tag Manager,
+[00:16:22] click submit and publish these changes
+[00:16:25] so that purchase tracking would also go
+[00:16:27] live to website visitors. When it comes
+[00:16:29] to verifying whether Google ads received
+[00:16:32] those conversions, the process is a bit
+[00:16:34] more complex. First of all, there is no
+[00:16:36] real-time report where you can check the
+[00:16:38] incoming data. So you will need to wait
+[00:16:41] for at least 24 hours to start seeing
+[00:16:43] that data and basically one of the ways
+[00:16:46] how you could do that is go to goals
+[00:16:48] summary and again imagine that I'm doing
+[00:16:51] this the next day and then here try to
+[00:16:54] find that conversions. So this is my
+[00:16:56] purchase and here right now I see zeros
+[00:16:59] but as you collect more data over time
+[00:17:02] you will start seeing some numbers right
+[00:17:03] here. Also to make sure that the status
+[00:17:06] of the conversion becomes active first
+[00:17:08] you will need to click on one of your
+[00:17:10] live ads that redirects visitors to your
+[00:17:13] website and after that click make a
+[00:17:15] purchase or complete your conversion in
+[00:17:17] general and then after a while the
+[00:17:19] status of the conversion will change.
+[00:17:22] It's not enough that we just send this
+[00:17:24] data with Google Tag Manager. First,
+[00:17:26] there must be an ad click. By the way,
+[00:17:29] did you know that I have a bunch of free
+[00:17:31] ebooks on Google Tech Manager and Google
+[00:17:33] Analytics? So, if you want to better
+[00:17:35] learn these topics, then click the link
+[00:17:37] below the video, download those ebooks,
+[00:17:39] and get started. And now, the final
+[00:17:42] thing is enhanced conversions. By
+[00:17:44] default, Google Ads tags use cookies,
+[00:17:46] but cookies these days are quite
+[00:17:48] limited. People can use multiple
+[00:17:50] devices. They might be using some
+[00:17:51] browser extensions that can interfere
+[00:17:53] with your data accuracy. So an
+[00:17:55] additional layer of data that you can
+[00:17:57] send to Google in order to make your
+[00:18:00] attribution more accurate is user data.
+[00:18:02] For example, if you know the customer's
+[00:18:05] email address, you can send that to
+[00:18:07] Google with your conversions. And this
+[00:18:09] is done with the help of enhanced
+[00:18:11] conversions. So first of all, you should
+[00:18:13] check whether enhanced conversions in
+[00:18:15] general are enabled in your account.
+[00:18:17] Normally it will be but it's better be
+[00:18:20] safe than sorry. So just double check
+[00:18:22] whether it has conversions are enabled.
+[00:18:24] So let's start sending user data and in
+[00:18:27] this case email with the purchase. So
+[00:18:29] first go to the purchase conversion and
+[00:18:31] then here in the settings keep an eye on
+[00:18:34] enhanced conversions. If it says manage
+[00:18:36] through Google tech manager then you're
+[00:18:38] good to go but if not then click edit
+[00:18:40] settings then enhance conversions and
+[00:18:43] enable this checkbox right here and
+[00:18:45] click save. Now the next step is to
+[00:18:46] configure the it has conversions in
+[00:18:49] Google tag manager in the preview mode
+[00:18:51] when the purchase happens and by the way
+[00:18:53] again switch to your Google tag manager
+[00:18:55] container. So if you go to purchase and
+[00:18:57] then expand it I see that I have the
+[00:18:59] user email. So I could send this to
+[00:19:02] Google ads to access this information.
+[00:19:04] We have to create a data layer variable.
+[00:19:07] So let's do that. I will go to Google
+[00:19:09] tag manager then variables then new
+[00:19:13] variable configuration data layer
+[00:19:15] variable and I will have to enter user
+[00:19:18] email in your case it might be something
+[00:19:20] else so again you will need to adapt
+[00:19:23] once you copy this go back here and
+[00:19:26] paste this email and then let's give
+[00:19:28] this variable a name then the next step
+[00:19:30] is to configure a special variable
+[00:19:33] needed for enhanced conversions and that
+[00:19:35] is called user provided data So let's go
+[00:19:38] to userdefined variables in Google tech
+[00:19:40] manager. Click new variable
+[00:19:42] configuration and then keep looking for
+[00:19:45] the user provided data. Then here keep
+[00:19:48] manual configuration and then in this
+[00:19:50] fields you should add the variables that
+[00:19:53] returns certain user information. For
+[00:19:55] example I have created an email
+[00:19:57] variable. Therefore in the email field I
+[00:20:00] will add that variable. Then let's call
+[00:20:02] this variable user provided data and
+[00:20:06] click save. Once that variable is
+[00:20:08] created, we have to include it in our
+[00:20:11] conversion tag. So I will go to tags and
+[00:20:14] again I will be sending user provided
+[00:20:17] data with the purchase conversion. So
+[00:20:19] click here on the purchase tag then
+[00:20:22] expand it then event parameters and then
+[00:20:25] here add a parameter which is called
+[00:20:27] exactly user data like this. And we see
+[00:20:32] the checkbox because this is a known
+[00:20:34] parameter to Google Ads. In this field,
+[00:20:37] let's insert the user provided data
+[00:20:39] variable. Click the button, then user
+[00:20:41] provided data. And that's pretty much
+[00:20:43] it. So, click save, then click preview
+[00:20:46] to refresh the preview mode, and let's
+[00:20:49] make a purchase again. So, click
+[00:20:51] purchase, then go back to the preview
+[00:20:54] mode. We can click on the purchase here.
+[00:20:56] Then switch to Google ads tag and then
+[00:20:59] select the purchase again or actually no
+[00:21:01] sorry we should select the conversion
+[00:21:03] because on purchase the tag fired and
+[00:21:05] then it sent the conversion. Now if I
+[00:21:07] click this tag I will see some
+[00:21:09] information and also ICM. So this is the
+[00:21:13] user provided data and Google ads tag
+[00:21:16] hashed that user email which if we
+[00:21:18] simply put means that Google ads made
+[00:21:21] the user email not readable for the
+[00:21:24] human eye. So this is the hashed email
+[00:21:28] value and em means email. If you send
+[00:21:31] for example phone number then you would
+[00:21:33] see ph and then additional value
+[00:21:35] somewhere right here. We can also use
+[00:21:37] one more thing to verify the enhanced
+[00:21:40] conversions and that is a chrome
+[00:21:42] extension which is called EC assist. I
+[00:21:45] will post a link to it below the video.
+[00:21:47] So click that link, install the
+[00:21:48] extension and then let's go to the
+[00:21:51] website then click EC assist then get
+[00:21:55] started and then enter the URL where we
+[00:21:58] want to start monitoring this. So I will
+[00:22:01] try to enter this start monitoring and
+[00:22:05] then what will happen is that this thank
+[00:22:07] you page will be reloaded and since my
+[00:22:10] tag has fired again I mean the
+[00:22:14] purchase tag right here I can see the
+[00:22:17] conversion captured by this extension. I
+[00:22:21] can click it and I see what kind of
+[00:22:23] information was captured and together
+[00:22:26] with the conversion we also see that the
+[00:22:28] email address was sent. This is the
+[00:22:30] hashed value and this is the email that
+[00:22:34] was actually eventually sent to Google
+[00:22:37] Ads. Since we see this green success
+[00:22:40] message, it means that everything is
+[00:22:42] working fine. I wasn't sending the phone
+[00:22:44] number. So that one was not found. So it
+[00:22:47] looks like everything is working fine. I
+[00:22:49] sent the email and the EC assist
+[00:22:51] extension confirmed that. So the final
+[00:22:53] step here will be once again to publish
+[00:22:56] these Google tech manager changes. You
+[00:22:58] should go to Google Tag Manager, click
+[00:23:00] submit and then publish so that these
+[00:23:03] enhanced conversion changes would go
+[00:23:05] live. One final thing which is important
+[00:23:08] if your business is operating in
+[00:23:10] European Union or United Kingdom or
+[00:23:13] Switzerland is consent mode. Google
+[00:23:15] requires you to also send consent
+[00:23:18] information together with your
+[00:23:20] conversions if you want your conversion
+[00:23:22] tracking to work properly. For example,
+[00:23:24] if consent is given, then you send that
+[00:23:26] information together with your
+[00:23:28] conversion date. For example, if the
+[00:23:30] visitor gives consent, then you send
+[00:23:31] that information together with your
+[00:23:33] conversion to Google ads. But consent
+[00:23:35] mode is a very extensive topic. It goes
+[00:23:37] out of scope of this tutorial and there
+[00:23:39] are many things to learn and many gotas
+[00:23:41] and various nuances. If you want to
+[00:23:43] learn ins and outs of the consent mode,
+[00:23:46] then take a look at my Google tech
+[00:23:48] manager course for beginners. It
+[00:23:49] contains a separate module where I
+[00:23:51] explain consent mode very in-depth and I
+[00:23:54] even show several methods. So if this is
+[00:23:56] something you're interested in, then
+[00:23:58] take a look below the video where I will
+[00:24:00] post a link to the course. And that's
+[00:24:01] how you can track Google Ads conversions
+[00:24:03] with Google Tag Manager. To make your
+[00:24:05] conversion tracking even more accurate,
+[00:24:07] you should consider doing this with
+[00:24:09] serverside Tag Manager. I explain all of
+[00:24:11] that in my intermediate/advanced Google
+[00:24:13] Tag Manager course. You will find the
+[00:24:15] link to it below the video. If you found
+[00:24:17] this video useful, hit the like button.
+[00:24:19] That will help me understand what videos
+[00:24:21] do you like and what should I create in
+[00:24:23] the future. Also, if you want to learn
+[00:24:25] more about Google Tag Manager or Google
+[00:24:26] Analytics 4, then subscribe to this
+[00:24:29] channel. My name is Julius. This is
+[00:24:30] Analytics Mania and I'll see you in next
+[00:24:33] video.
+[00:24:39] [music]

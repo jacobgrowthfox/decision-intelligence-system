@@ -1,0 +1,28 @@
+source_id: src-YNvOZVP3xcE
+provenance: User-supplied chapter overview; navigation anchors, not independently
+  verified quote boundaries.
+chapters:
+- start_seconds: 0
+  title: Intro
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=0s
+- start_seconds: 25
+  title: Imported conversions from GA4 vs native Google Ads conversions
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=25s
+- start_seconds: 58
+  title: Google ads conversion tracking with Google Tag Manager
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=58s
+- start_seconds: 628
+  title: Sending dynamic values with Google Ads conversions
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=628s
+- start_seconds: 931
+  title: Verifying and testing
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=931s
+- start_seconds: 1060
+  title: Enhanced Conversions in Google Ads
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=1060s
+- start_seconds: 1386
+  title: Consent mode
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=1386s
+- start_seconds: 1441
+  title: Final words
+  url: https://www.youtube.com/watch?v=YNvOZVP3xcE&t=1441s

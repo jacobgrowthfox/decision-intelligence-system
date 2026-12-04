@@ -51,6 +51,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [The Complete 2027 Google Ads Smart Bidding Guide](sources/the-complete-2027-google-ads-smart-bidding-guide/README.md) — collected only; timestamped transcript and metadata.
 
+- [UPDATED Google Ads Conversion Tracking (2026) with Google Tag Manager](sources/updated-google-ads-conversion-tracking-2026-with-google-tag-manager/README.md) — collected only; timestamped transcript, metadata, and eight chapter anchors.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

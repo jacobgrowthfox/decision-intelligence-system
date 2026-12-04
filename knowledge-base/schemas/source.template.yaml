@@ -1,0 +1,20 @@
+schema_version: 1
+id: "src-<youtube-video-id>"
+video_id: "<youtube-video-id>"
+video_url: "https://www.youtube.com/watch?v=<youtube-video-id>"
+title: "<original title>"
+speakers:
+  - name: "<speaker>"
+    expertise_evidence: "<verifiable experience and reference; unknown if unverified>"
+channel: "<channel name and URL>"
+published_on: null
+captured_on: "<YYYY-MM-DD>"
+language: "<language code>"
+transcript:
+  path: "knowledge-base/sources/src-<youtube-video-id>/transcript.vtt"
+  method: "<manual captions | automatic captions | supplied transcript>"
+  timestamps_available: true
+  limitations: []
+metadata_gaps: []
+independence_notes: "<original source, syndication, or shared speaker relationships>"
+revision_notes: []

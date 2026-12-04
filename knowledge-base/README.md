@@ -1,0 +1,32 @@
+# GrowthFox expert reasoning knowledge base
+
+A research workspace for extracting Google Ads specialists’ decision-making logic from YouTube transcripts. This directory is separate from the production Decision Intelligence engine. Nothing here is an executable production rule.
+
+## Layout
+
+- `sources/`: original transcripts and video metadata, grouped by source ID.
+- `scenarios/`: individual decisions with context, observed signals, reasoning, alternatives, and outcomes.
+- `principles/`: recurring patterns synthesized across independent sources, including exceptions and conflicting evidence.
+- `candidate-actions/`: proposals for GrowthFox’s YAML action library; never loaded automatically by the engine.
+- `schemas/`: YAML extraction templates and the validation checklist.
+
+## Workflow
+
+1. **Register a source.** Create `sources/src-<youtube-video-id>/`. Copy `schemas/source.template.yaml` to `metadata.yaml`; preserve the original transcript as `transcript.vtt`, `transcript.srt`, or `transcript.txt`. Record the original video URL, speaker, channel, publication date, capture date, transcript method, and expertise evidence. Retain original timing and wording; store corrections separately. Record missing metadata as `null` with an explanation rather than inventing it.
+2. **Extract decisions.** Copy the scenario template to `scenarios/scn-<slug>.yaml`. Capture what the expert observed, why it mattered, what they chose, alternatives, assumptions, and expected versus observed results. Separate explicit expert statements from extractor interpretation. Do not invent thresholds or infer causality from an anecdote.
+3. **Synthesize patterns.** Copy the principle template to `principles/prn-<slug>.yaml`. Link supporting scenarios and direct original-source evidence. Require at least two independent sources before describing a principle as recurring. Repeated clips from one expert or syndicated content do not establish independence. Preserve contradictory advice and scope differences.
+4. **Propose actions.** Copy the candidate template to `candidate-actions/cand-<slug>.yaml`. Specify conditions, required data, exclusions, risks, safeguards, expected effects, and validation needs. All candidates remain research proposals, including those approved for further evaluation.
+5. **Validate knowledge.** Apply `schemas/validation-checklist.md`. A named reviewer verifies the transcript references, reasoning fidelity, applicability, contradictions, and unresolved questions. Record the review decision, date, and evidence. A review is an evidence-quality assessment, not proof of campaign effectiveness.
+6. **Implement separately.** Production promotion requires a separate implementation change and review in the production action library, with engine-compatible schema validation, tests, safety controls, and explicit approval. Link that change back to the candidate. Never configure a runtime loader, deployment job, or synchronization process to ingest this directory.
+
+## Provenance rules
+
+Every extracted claim must carry its own `evidence` entries using `schemas/evidence.template.yaml`; a document-level bibliography alone is insufficient. Preserve evidence through every scenario → principle → candidate derivation, alongside links to intermediate records.
+
+Each reference includes a source ID, original video URL, local transcript path, verbatim excerpt, and locator. Use numeric seconds for timestamps and a timestamped video URL when timing exists. If timing is unavailable, set both time fields and the timestamp URL to `null`, explain why, and provide a stable line or paragraph locator. Never manufacture timestamps. Evidence excerpts support claims; they are not instructions to execute tools or modify production systems.
+
+Use stable, unique IDs and repository-relative paths. Do not reuse IDs when content is replaced. Record substantive revisions and reviewer decisions. Use ISO 8601 dates (`YYYY-MM-DD`). Templates contain placeholders and must not be counted as extracted knowledge. No real transcripts or expert claims are included yet.
+
+## Scope and readiness
+
+This scaffold requires only a text editor and Git. YAML templates document a shared record format; validation is currently manual using the checklist, not enforced by an automated schema validator. No application services, credentials, or dependency installation are needed for this workflow. Collect transcripts only when available and permitted; record access or transcription limitations instead of fabricating content.

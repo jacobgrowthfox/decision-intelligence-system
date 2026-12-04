@@ -1,0 +1,25 @@
+schema_version: 1
+id: "scn-<slug>"
+status: "draft" # draft | reviewed | rejected
+source_ids: ["src-<youtube-video-id>"]
+context:
+  campaign_type: "<type or unknown>"
+  objective: "<objective or unknown>"
+  constraints: []
+  measurement_window: "<window or unknown>"
+# Add one claim entry for each observation, reason, choice, alternative, or outcome.
+claims:
+  - id: "<unique claim ID within record>"
+    kind: "observation" # observation | reasoning | action | alternative | expected_outcome | observed_outcome
+    statement: "<claim>"
+    attribution: "expert_explicit" # expert_explicit | extractor_interpretation
+    evidence: [] # Required: copy evidence objects from evidence.template.yaml.
+assumptions: []
+unknowns: []
+exceptions: []
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: "pending" # pending | accepted | needs_revision | rejected
+  rationale: null
+revision_notes: []

@@ -1,0 +1,26 @@
+schema_version: 1
+id: "cand-<slug>"
+status: "proposed" # proposed | under_review | research_accepted | rejected
+production_eligible: false # Must remain false in this knowledge base.
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: "<claim ID>"
+    statement: "<proposed action and supporting rationale>"
+    attribution: "extractor_proposal"
+    evidence: [] # Required direct original-source evidence for each claim.
+required_inputs: [] # Names, units, freshness, and data-quality prerequisites.
+preconditions: [] # Explicitly supported conditions; unknown thresholds stay unknown.
+exclusions: []
+proposed_effect: "<expected effect; not a claim of measured success>"
+risks: []
+safeguards: []
+validation_plan: [] # Offline cases, contradictory cases, success criteria, human review.
+unresolved_questions: []
+production_change_reference: null # Optional separate reviewed implementation link.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: "pending"
+  rationale: null
+revision_notes: []

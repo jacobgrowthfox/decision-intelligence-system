@@ -1,0 +1,22 @@
+schema_version: 1
+id: "prn-<slug>"
+status: "hypothesis" # hypothesis | recurring | reviewed | rejected
+scenario_ids: ["scn-<slug>"]
+independent_source_ids: [] # At least two for recurring status.
+independence_rationale: "<explain why sources are independent>"
+claims:
+  - id: "<claim ID>"
+    statement: "<if context/signals, then decision, because rationale>"
+    attribution: "extractor_synthesis"
+    evidence: [] # Required original-source evidence for this claim.
+applicability: []
+exceptions: []
+conflicting_claims: [] # Each conflict requires statement and original-source evidence.
+unknowns: []
+validation_needed: []
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: "pending"
+  rationale: null
+revision_notes: []

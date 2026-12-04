@@ -1,0 +1,580 @@
+[00:00:00] The way that most Google Ads accounts
+[00:00:02] are structured right now will not be
+[00:00:04] profitable in 2027. And this is
+[00:00:06] especially true since August when Google
+[00:00:09] made significant changes to the way that
+[00:00:12] the algorithm works when it comes to
+[00:00:14] smart bidding and especially target rows
+[00:00:16] and target CPA. And here at Defin
+[00:00:18] Digital Academy, we've got very, very
+[00:00:20] clear data that if you don't have
+[00:00:23] significant conversion data at the
+[00:00:25] campaign level, that your campaigns are
+[00:00:27] always going to struggle to be able to
+[00:00:29] perform profitably as we move forward
+[00:00:31] and especially in 2027. So, in this
+[00:00:34] video, I'm going to walk you through how
+[00:00:35] you should be structuring your accounts
+[00:00:38] in 2027 so that you can see success and
+[00:00:41] profitability for your business and
+[00:00:43] brand in 2027. Now, I do want to make
+[00:00:46] this video as practical as possible. So,
+[00:00:48] we'll be taking you through some core
+[00:00:49] principles that we found in the data and
+[00:00:52] then we will also be jumping into some
+[00:00:53] live account reviews once again so it
+[00:00:56] can be super practical for you and your
+[00:00:58] business. But with all that said, let's
+[00:01:00] jump straight into the teaching.
+[00:01:03] Now, your account structure has always
+[00:01:05] been important and it will always be
+[00:01:07] important in for success with Google
+[00:01:10] Ads. But the reason for why it's taken
+[00:01:13] an extra layer of importance as we move
+[00:01:15] into Google pushing more AI features
+[00:01:19] inside of its different campaigns and
+[00:01:21] and remembering as we've been discussing
+[00:01:23] for a long time that these new features
+[00:01:25] are in a direct response to the way that
+[00:01:27] people's search patterns are changing.
+[00:01:29] Now, if you say, "Well, that doesn't
+[00:01:31] affect me because I'm still using a very
+[00:01:33] manual approach or what we would call a
+[00:01:35] traditional approach to how you're
+[00:01:37] structuring and optimizing your Google
+[00:01:38] Ads campaigns." The problem will be that
+[00:01:41] is as more and more of your competitors
+[00:01:43] who are advertising in the same space
+[00:01:45] start leveraging off this new type of
+[00:01:48] data points that we're able to get,
+[00:01:50] you're going to struggle to be able to
+[00:01:51] continue to perform at the same level
+[00:01:54] which you were for the previous months
+[00:01:55] and years. Now, the reason for why your
+[00:01:57] account structure is so important is
+[00:01:59] because that's the direct data that
+[00:02:00] you're feeding the algorithm so that it
+[00:02:02] can decide whether to one either show
+[00:02:04] your ads into certain auctions and two
+[00:02:07] how high it should rank. Now, I don't
+[00:02:09] want to get too high into the data
+[00:02:10] levels because we have been sharing
+[00:02:12] quite a lot of videos about this, but
+[00:02:14] for this video, I do want you to think
+[00:02:16] that the minimum benchmark that you need
+[00:02:18] per campaign inside of Google Ads is at
+[00:02:20] least 10 conversions a week. Now, we saw
+[00:02:23] that as the minimum benchmark and but
+[00:02:25] the goal is 50 conversions a week at the
+[00:02:28] campaign level, not the account level.
+[00:02:30] Now, I know some businesses won't be
+[00:02:32] able to achieve that. So, that's why we
+[00:02:33] did that data analysis about that
+[00:02:35] minimum benchmark. And if you'd like to
+[00:02:37] see more, now we've got two different
+[00:02:39] videos that dive into this data on a
+[00:02:41] whole another level. So if you stick
+[00:02:42] around to the end of this video, I'll
+[00:02:43] show you where you can watch those
+[00:02:44] videos. But but right now, that's all
+[00:02:46] you really need to understand is that we
+[00:02:48] do have some data from well over 500
+[00:02:50] campaigns, over 122,000 conversion
+[00:02:53] actions off close to $9 million in
+[00:02:56] spend. And that's the real two data
+[00:02:58] points that we got is that you do need
+[00:02:59] to be making sure that you're getting at
+[00:03:00] least 10 conversions a week, but
+[00:03:02] obviously more the better. And ideally,
+[00:03:04] you want to be targeting at least 50
+[00:03:06] conversions in a campaign each and every
+[00:03:08] week inside of your Google Ads account.
+[00:03:10] Now, and this brings us to the first
+[00:03:12] core thing that I want you to go through
+[00:03:13] and look at when you're structuring your
+[00:03:15] account is that you do need to take into
+[00:03:17] account how many conversions your total
+[00:03:20] account is triggering. [snorts] And
+[00:03:23] obviously, these need to be real
+[00:03:24] conversions. So, not add to carts or not
+[00:03:27] form fills. It needs to need to be your
+[00:03:29] qualified leads or your completed sales.
+[00:03:32] is because when you look at that number
+[00:03:33] of conversions you should get on average
+[00:03:36] that then dictates how many different
+[00:03:38] campaigns you can have in your account.
+[00:03:41] Let me give you an example. So let's
+[00:03:43] just say across your account you have 50
+[00:03:45] conversions a week that are not part of
+[00:03:47] your branded campaigns. That would mean
+[00:03:49] that for your generic you know outreach
+[00:03:51] campaigns you should ideally be having
+[00:03:53] no more than four but ideally only about
+[00:03:56] two maybe three campaigns. Whereas, if
+[00:03:58] you've got an account which has over 500
+[00:04:01] conversions a week, that gives you a lot
+[00:04:03] more leverage to add in extra campaigns.
+[00:04:06] Now, that doesn't mean that you should
+[00:04:07] be adding in extra campaigns. It just
+[00:04:09] means that you can do that in a
+[00:04:11] profitable. Hey there. I'm going to get
+[00:04:13] you right back to the teaching real real
+[00:04:14] soon. But I did want to let you know
+[00:04:16] about an exciting new tool that we've
+[00:04:18] released inside of Define Digital
+[00:04:20] Academy, which I built specifically for
+[00:04:23] you. I can't tell you the amount of
+[00:04:24] times we get people reaching out to us
+[00:04:27] about a new AI tool that they're using
+[00:04:29] or a new ad tool that they want us to
+[00:04:31] use. And what we wanted to create here
+[00:04:33] inside [snorts] of Define Digital
+[00:04:34] Academy is that this tool had to do two
+[00:04:37] core things. One, it had to take into
+[00:04:39] account the real business data because
+[00:04:41] analyzing Google Ads data doesn't really
+[00:04:44] mean anything if you're not tying it
+[00:04:45] back to what's happening in your
+[00:04:47] business. And then we also wanted this
+[00:04:49] to be a diagnostic tool only. So we
+[00:04:51] didn't want it to make any live changes.
+[00:04:52] You can export your data uh directly out
+[00:04:55] into it, but I ultimately you are the
+[00:04:58] decision maker and you are the
+[00:04:59] strategist. But let me just show you a
+[00:05:00] quick lead here. It works both for
+[00:05:02] e-commerce and lead genen. You can put
+[00:05:03] in all of your details. Uh and then it
+[00:05:05] goes through and does everything. So
+[00:05:06] your search term and keyword audit, your
+[00:05:08] ad copywriter, your landing page expert,
+[00:05:10] smart bidding, let you know when you
+[00:05:12] should be adding these. Uh also whether
+[00:05:14] you've got campaigns ready to scale.
+[00:05:16] It's also got a GMC Google merchant feed
+[00:05:19] audit. And you can use this for two two
+[00:05:21] things. One, if you're starting new or
+[00:05:23] you're setting up a new account, it'll
+[00:05:25] walk you through how to set up or what
+[00:05:27] you should be doing and how you should
+[00:05:28] start your campaign. Secondly, if you've
+[00:05:31] got active campaigns running now and you
+[00:05:33] want to know what is the data and what
+[00:05:35] do you need to change in your account
+[00:05:37] for the best results, this is what you
+[00:05:39] can use. Hey, if you'd like to find out
+[00:05:40] more about our Google Ads toolkit, just
+[00:05:42] follow that link in the description
+[00:05:43] below. But right now, let's get back
+[00:05:45] into the teaching. So, the first thing
+[00:05:46] you need to be thinking about when it
+[00:05:48] comes to your account structure is that
+[00:05:50] you need to be having the least amount
+[00:05:52] of campaigns as possible that your
+[00:05:55] business allows. And this brings us to
+[00:05:57] the second core point. And this is a
+[00:06:00] really important one is that your
+[00:06:01] account structure needs to fit your
+[00:06:04] business goals, not Google's
+[00:06:06] recommendations. Now here at define
+[00:06:09] digital academy before we even do any
+[00:06:11] audit for a new member coming on board
+[00:06:14] we need to firstly before we even look
+[00:06:16] at their Google ads account we want to
+[00:06:18] firstly understand not only how their
+[00:06:20] business makes money but what are the
+[00:06:22] important metrics and levers that they
+[00:06:24] need for their business and that's when
+[00:06:27] we go through and go start to have a
+[00:06:29] look at their account structure keeping
+[00:06:30] in mind we need to we want to be getting
+[00:06:32] at least 10 conversions a week ideally
+[00:06:34] 50 conversions a week at a campaign
+[00:06:36] level and then We look at all of these
+[00:06:38] different considerations. Now, for a
+[00:06:41] business when it talk when we talk about
+[00:06:42] those levers, it's really about what
+[00:06:45] where do you need to be able to control
+[00:06:46] the spending inside of Google Ads at a
+[00:06:49] campaign level. Now, this usually has
+[00:06:51] got to do around things like your
+[00:06:53] product or your service uh cost of goods
+[00:06:56] sold or profitability. So, for example,
+[00:06:58] if you've got a set of products or
+[00:07:00] services which have a high level of
+[00:07:02] profitability, but they may have a lower
+[00:07:05] search volume, it makes sense to pull
+[00:07:06] them out into a separate campaign. Or
+[00:07:09] you might have some concerns around
+[00:07:10] different locations. So, let's just say
+[00:07:12] you're advertising in different
+[00:07:14] countries or you may have different
+[00:07:15] franchise locations. Or if you're an
+[00:07:18] e-commerce brand, which also has some
+[00:07:20] retail space, you may want to focus some
+[00:07:22] spending around those different uh
+[00:07:24] geographic areas. Or you also may have
+[00:07:26] some seasonality concerns. So you might
+[00:07:28] have products or services which are
+[00:07:30] really really popular in summer but then
+[00:07:32] they're not as popular in winter or vice
+[00:07:34] versa. So they're the type of
+[00:07:36] considerations you want to start
+[00:07:37] thinking about. And then there's also
+[00:07:39] the other consideration where you want
+[00:07:40] to be thinking about you may have some
+[00:07:42] high-erforming products that have a low
+[00:07:45] search impression share. And we call
+[00:07:47] these your scalable products where you
+[00:07:49] can see that they're converting but
+[00:07:51] because they're grouped up with some
+[00:07:52] other products they're not getting
+[00:07:53] enough spend. So what you can do is
+[00:07:55] break them out into their own campaign
+[00:07:57] so that you can force more spending into
+[00:08:00] those different products or services and
+[00:08:02] that's where we talk about those
+[00:08:04] different levers that you need in your
+[00:08:06] account so that you can either a throw
+[00:08:08] more money into areas where you're
+[00:08:10] getting more conversions or you can pull
+[00:08:12] back spend for different seasons or
+[00:08:15] different locations. So, it's really
+[00:08:17] that's why we use that picture of those
+[00:08:19] levers so that you as the business owner
+[00:08:20] or brand owner can really throw extra
+[00:08:23] money into different areas and different
+[00:08:24] into an account structure that gives you
+[00:08:27] that potential to increase spend when
+[00:08:29] you need to and also pull it back when
+[00:08:31] you need to. But remembering that point
+[00:08:34] one, you do want to making sure that
+[00:08:35] you're keeping at least those 10
+[00:08:37] conversions a week running through those
+[00:08:39] campaigns. All right, now I jumped over
+[00:08:41] here because we are going to jump into
+[00:08:43] that screen share. Now the next thing I
+[00:08:45] do want to point out when it comes to
+[00:08:46] your account structure is that ideally
+[00:08:49] you want fewer campaigns with more
+[00:08:52] conversions. Now that fewer campaigns
+[00:08:54] really become does become relative to
+[00:08:56] your business. Remembering what we spoke
+[00:08:58] about before. You need to think about
+[00:09:00] your location targeting your products
+[00:09:02] and services and the different profit
+[00:09:04] margins and search volumes. And then you
+[00:09:06] also need to think about just
+[00:09:08] fundamentally as a business where do you
+[00:09:09] want to be able to control the spending
+[00:09:11] in your account. So, what you want to be
+[00:09:13] looking at is the least amount of
+[00:09:15] campaigns as possible is really going to
+[00:09:18] help you see more stability with your
+[00:09:21] results in 2027. And it all comes back
+[00:09:23] to what we've been speaking about for a
+[00:09:25] number of weeks here is that it's all
+[00:09:27] about really making sure that you're
+[00:09:29] getting the highest amount of
+[00:09:30] conversions as possible at an individual
+[00:09:33] campaign level. So, what I want to do
+[00:09:35] through here is I really do want to show
+[00:09:36] you some different examples of this and
+[00:09:39] and because this can look different for
+[00:09:41] all different types of businesses. You
+[00:09:43] can see from here we've got a business
+[00:09:45] which is only spending a budget of $275
+[00:09:47] a day. So, on the smaller end when they
+[00:09:49] started with uh Define Digital Academy,
+[00:09:51] they're only spending $50 a day. We've
+[00:09:52] been able to scale them up to here and
+[00:09:55] for a really long time they're only
+[00:09:56] running one search campaign. We've then
+[00:09:59] now added in a performance max and a
+[00:10:01] branded uh campaign. The branded
+[00:10:03] campaign is just to obviously uh because
+[00:10:05] they are starting to now get some more
+[00:10:06] brand uh branded searches. So, we've
+[00:10:09] added that in there. But essentially,
+[00:10:11] we've got just two campaigns in here.
+[00:10:13] And for a long time, they they were able
+[00:10:15] to scale from uh $50 up to 225 without
+[00:10:19] adding in any extra um types of
+[00:10:21] campaigns. And the only reason we added
+[00:10:23] in this performance max campaign was
+[00:10:25] because we just weren't able to scale
+[00:10:27] this search campaign any further because
+[00:10:30] it was heavily relying on one keyword
+[00:10:32] theme and you know we tried other
+[00:10:34] breakout campaigns but that was the
+[00:10:35] structure that we've got. So we
+[00:10:37] essentially got a brand campaign which
+[00:10:38] you can take out of there. core search
+[00:10:40] campaign which is acting as their bottom
+[00:10:42] funnel and then they've got this new
+[00:10:44] performance max campaign on the top
+[00:10:46] which is going out some colder audiences
+[00:10:48] and also some related keywords but it's
+[00:10:51] driven by the conversion data. Now this
+[00:10:53] one we've got uh a business they're
+[00:10:56] spending just under $2,000 a day. Um for
+[00:10:59] this one as well is that they've got a
+[00:11:02] pretty simple structure in here as well.
+[00:11:04] Now uh you can see from here they've got
+[00:11:06] two search campaigns which are for the
+[00:11:08] the reason why they've been broken out
+[00:11:10] into two different searches. They did
+[00:11:12] initially start with one search
+[00:11:14] campaign. We broke it out to two because
+[00:11:16] this one here which has the higher
+[00:11:18] budget is much more profitable to the
+[00:11:21] business. Uh let me just go show you in
+[00:11:24] through here in terms of the actual
+[00:11:25] conversions. So the conversions in
+[00:11:28] through here, it doesn't have nearly as
+[00:11:30] many conversions, but those conversions
+[00:11:31] are just so much more valuable to the
+[00:11:33] business, which is why it's why that is
+[00:11:36] scaled at a higher level. And then
+[00:11:38] they've got these two other campaigns.
+[00:11:40] Now, we are doing an uplift test, which
+[00:11:42] I don't want to go too much into this
+[00:11:43] video, but they are doing a test uh just
+[00:11:45] because their CPCs are so high, two
+[00:11:48] largest states uh to see if they can
+[00:11:50] start uh getting some more branded
+[00:11:51] searches and brand awareness. And then
+[00:11:53] once again, they've got that performance
+[00:11:54] max campaign which is allowing them to
+[00:11:57] get some cheaper traffic. I just
+[00:11:59] switched this over to their last 30 days
+[00:12:00] so we can see the new relevant data in
+[00:12:02] here. Now, the reason for why we've got
+[00:12:05] that performance max campaign in through
+[00:12:07] here is you can see they operate in a
+[00:12:09] really really highly expensive uh niche
+[00:12:12] where their clicks are around about well
+[00:12:14] not super high expensive but it is
+[00:12:16] expensive up at that you know $9 or $6
+[00:12:18] whereas their performance max campaign
+[00:12:20] does drive a lower CPC. Now, we've done
+[00:12:23] some really interesting test testing on
+[00:12:25] this that when we stopped this
+[00:12:26] performance max campaign, the CPC on
+[00:12:29] their top core campaign went up to $11
+[00:12:31] and their conversion metrics blew out.
+[00:12:33] But fundamentally through here, they've
+[00:12:35] really got two services. We've focused
+[00:12:37] on those two search campaigns. Uh the
+[00:12:39] reason why we separated them is because
+[00:12:41] they needed some more control between
+[00:12:42] those two services. And then we've added
+[00:12:45] in these two campaigns which is all
+[00:12:47] about getting some more brand awareness
+[00:12:48] or getting some cheaper traffic which is
+[00:12:51] improving the total efficiency of this
+[00:12:53] account. And then finally I do want to
+[00:12:55] show you another account which is a
+[00:12:56] little bit more um complex and the
+[00:12:59] reason for that is it's an e-commerce
+[00:13:00] brand which is running across uh
+[00:13:03] different locations but even still what
+[00:13:05] we did with this is that we removed
+[00:13:07] about four uh campaigns. Initially they
+[00:13:09] had four branded uh search campaigns or
+[00:13:12] all on brand. We brought that into one
+[00:13:14] branded campaign. We then also merged
+[00:13:17] their generic campaigns. They had two
+[00:13:18] different generic campaigns into one. So
+[00:13:20] now they just got two search campaigns,
+[00:13:22] a branded campaign and non-branded or a
+[00:13:25] generic search campaign. I've had to
+[00:13:27] hide obviously the campaign names for
+[00:13:28] for privacy. Then we've got two
+[00:13:31] performance max campaigns and two
+[00:13:32] shopping campaigns. And what these ones
+[00:13:35] are these ones are actually partnered
+[00:13:36] together. Now the way that they are
+[00:13:38] partnered together is that they've got a
+[00:13:40] high season or low season. it comes down
+[00:13:42] to their type of products. They've got
+[00:13:43] some products which are really, really
+[00:13:45] popular in summer and then they drop
+[00:13:46] away in winter. So, we've partnered
+[00:13:49] these two up together, the performance
+[00:13:50] max and shopping campaign around their
+[00:13:53] different seasonality for this brand.
+[00:13:55] So, that one is a little bit more
+[00:13:57] complex, which is also got the
+[00:13:58] seasonality in there, but you can see
+[00:14:00] once again we tried to keep it as
+[00:14:02] condensed as possible. Now the main
+[00:14:04] thing I just wanted to really really
+[00:14:05] show you there is what you need to be
+[00:14:07] able to do is that when you are looking
+[00:14:08] at your account structure just like I
+[00:14:10] went through and explained the structure
+[00:14:12] and how each of those campaigns work and
+[00:14:15] how they fit together. That's ideally
+[00:14:17] what you need to be doing in your
+[00:14:19] account. You need to have a real clear
+[00:14:21] reason for why every campaign exists.
+[00:14:24] And it's coming back to those core
+[00:14:26] reasons of do you need it to in order
+[00:14:28] for seasonality for your different prof
+[00:14:30] uh profit metrics for your cost of goods
+[00:14:31] sold or do you need it to actually be
+[00:14:33] able to pull out to get some more
+[00:14:35] spending in your top performing products
+[00:14:38] or keywords. So, but as long as you
+[00:14:40] understand that and then you're always
+[00:14:41] thinking at the same time that it's not
+[00:14:44] just about creating more campaigns
+[00:14:45] because you need to really be mindful of
+[00:14:48] the conversion level at the campaign
+[00:14:50] data because you always need to be
+[00:14:51] mindful of the number of conversions at
+[00:14:53] the campaign level in order to keep that
+[00:14:55] as high as possible. Now, obviously I
+[00:14:58] can't get into too complex uh dependent
+[00:15:00] on what your business is. There's a
+[00:15:01] whole heap of another considerations you
+[00:15:03] need to keep there around your different
+[00:15:05] target row metrics or your target target
+[00:15:08] CPAs. But the core foundation I just
+[00:15:11] really want you to get a gauge of is if
+[00:15:13] you can always be remembering to have
+[00:15:15] the least amount of campaigns with the
+[00:15:17] highest level of conversions at a
+[00:15:19] campaign level and then you're only
+[00:15:21] breaking out new campaigns where you've
+[00:15:23] got a really valid reason to do so.
+[00:15:26] All right. Now, the last little thing I
+[00:15:28] do want to finish on is I just do did
+[00:15:29] want to give you a real quick checklist
+[00:15:31] of some of the settings that you need to
+[00:15:32] be thinking about with your structure.
+[00:15:35] And the first one is that I did also
+[00:15:37] already mention it is that you do very
+[00:15:38] much want to separate your brand and
+[00:15:40] your non-branded spending. Now, I'm sure
+[00:15:43] most of you are already doing this, but
+[00:15:45] it does make sense to go through and
+[00:15:46] double check that. Now, the way that you
+[00:15:48] do that properly is obviously if you're
+[00:15:50] running performance max, you need to add
+[00:15:52] in your brand exclusions and you can
+[00:15:55] also add in your brand as negative
+[00:15:57] keywords just as a little safeguard. If
+[00:15:59] you are running search campaigns, you
+[00:16:01] want to make sure your brand campaign is
+[00:16:03] only operating on exact match. In some
+[00:16:05] cases, you may want to branch that out
+[00:16:07] to a phrase match. If you've got a lot
+[00:16:10] of different products, so for example,
+[00:16:12] you may have a e-commerce brand that has
+[00:16:14] a lot of different variations. So,
+[00:16:16] you're wanting to grab your brand name
+[00:16:18] with your summer collection or with your
+[00:16:20] winter collection. And then also in
+[00:16:22] brand, we are very strongly finding and
+[00:16:24] recommending that in most cases for your
+[00:16:26] branded campaigns, you want to be
+[00:16:28] running on a maximize clicks with a CPC
+[00:16:30] bid limit and rem and removing or smart
+[00:16:33] bidding from that campaign. And the
+[00:16:35] reason being is because if you are
+[00:16:37] running a branded campaign, many
+[00:16:39] businesses may not need to do this.
+[00:16:40] you're really just looking to for that
+[00:16:42] visibility because you already know that
+[00:16:44] your branded traffic already converts
+[00:16:46] and it's very much more on the defensive
+[00:16:48] play. Uh you're doing this because you
+[00:16:50] got other competitors spending on your
+[00:16:52] brand. So, you just want to make sure
+[00:16:53] that they're not swooping in and taking
+[00:16:55] any of your cheap cheap traffic. The
+[00:16:57] core goal there is that you want to get
+[00:16:59] as many clicks as possible on your brand
+[00:17:00] for the lowest possible price. Number
+[00:17:03] two, even right now in 2027, in most
+[00:17:07] cases, you will still start with search
+[00:17:10] and a combination of search and shopping
+[00:17:12] if you're e-commerce. Now, there are a
+[00:17:14] couple of little caveats. If you are
+[00:17:16] running a lot of meta-ps,
+[00:17:20] it can sometimes make sense to start
+[00:17:22] with uh to also add in a performance max
+[00:17:24] campaign right at the start. But in most
+[00:17:26] cases, you'll be starting with search
+[00:17:28] and a combination of search and
+[00:17:29] shopping. search if you're lead genen
+[00:17:31] search and shopping if you're e-commerce
+[00:17:33] and you want to be really focusing on
+[00:17:34] those ad groups built out by individual
+[00:17:37] themes. So historically you would have
+[00:17:40] single keyword ad groups. Now you want
+[00:17:42] to go into single themed ad groups. So
+[00:17:44] you're grouping in all of your themes
+[00:17:46] together in one ad group. And and if
+[00:17:48] you're wondering whether you should have
+[00:17:50] these different themes in a different ad
+[00:17:51] group. For me it really comes down to
+[00:17:53] the landing page. If people were all go
+[00:17:55] through to the same landing page and it
+[00:17:57] was going to make sense and be a good
+[00:17:59] user experience, those keywords can be
+[00:18:01] in the same ad group. Number three, you
+[00:18:03] really want to be remembering that
+[00:18:05] performance max or even things like AIAX
+[00:18:07] have to earn their place. Now, what I
+[00:18:09] mean by that is that at their core,
+[00:18:12] these types of campaigns or features
+[00:18:14] because Aomax isn't its own campaign,
+[00:18:16] they work when you've got enough
+[00:18:18] conversion data running in that
+[00:18:20] campaign. So what you want to really be
+[00:18:22] remembering with performance max and
+[00:18:24] AIAX is that your conversion data
+[00:18:26] becomes the guardrail. So if you don't
+[00:18:28] have enough high quality conversion in
+[00:18:30] your campaign, you don't want to be
+[00:18:32] starting that yet. And then finally, if
+[00:18:34] you are going to be using demand gen,
+[00:18:36] what I would recommend is that you do
+[00:18:38] start with an uplift test. Now this is
+[00:18:40] something that I mentioned earlier and
+[00:18:42] an uplift test is essentially where you
+[00:18:45] are choosing if possible two states or a
+[00:18:48] country where you can go through and and
+[00:18:50] run demand gen for a period of 60 to 90
+[00:18:53] days and then look at the total business
+[00:18:55] data just to see look when we started
+[00:18:57] you know what happened 90 days before we
+[00:18:59] ran demand genen what happened 90 days
+[00:19:00] after you did we see branded searches
+[00:19:03] increase did we see our total revenue
+[00:19:05] for those states where we were running
+[00:19:06] demand gen increase did we see the CPC
+[00:19:09] sees drop in uh the locations where
+[00:19:12] you're running that uplift test. But
+[00:19:14] once again, coming back to an
+[00:19:15] understanding that you're running demand
+[00:19:17] gen for a reason and not just turning it
+[00:19:19] on because Google gave you that
+[00:19:21] recommendation. Thank you for joining
+[00:19:22] me. My name is Aaron Young from Define
+[00:19:24] Digital Academy. It's been my absolute
+[00:19:25] pleasure having you here. And remember,
+[00:19:28] if you would like to learn more about
+[00:19:30] that data I spoke about at the top where
+[00:19:32] we reviewed over 500 different
+[00:19:34] campaigns, I want you to go through and
+[00:19:35] watch this video right here. That's
+[00:19:37] going to give you some more information
+[00:19:38] about how you need to be thinking about
+[00:19:40] how many conversions you want at that
+[00:19:42] campaign level. So, enjoy that teaching
+[00:19:44] and I'll see you in that video right
+[00:19:46] now.

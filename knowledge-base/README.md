@@ -35,7 +35,7 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [How to ACTUALLY Optimize Google Ads (Ultimate Checklist)](sources/how-to-actually-optimize-google-ads-ultimate-checklist/README.md) — 33 draft scenarios, four single-source hypotheses, and six proposed diagnostic review actions.
 
-- [The Old Google Ads Structure Is Dead (Do This in 2027)](sources/the-old-google-ads-structure-is-dead-do-this-in-2027/README.md) — collected only; transcript, metadata, and six chapter anchors.
+- [The Old Google Ads Structure Is Dead (Do This in 2027)](sources/the-old-google-ads-structure-is-dead-do-this-in-2027/README.md) — collected only; original and timestamped transcripts, metadata, and six chapter anchors.
 
 - [Google Ads Bidding Strategies: The Only Guide You'll Ever Need (With Free Cheat Sheet)](sources/google-ads-bidding-strategies-the-only-guide-youll-ever-need-with-free-cheat-sheet/README.md) — collected only; approximately three years old per user, freshness review required.
 

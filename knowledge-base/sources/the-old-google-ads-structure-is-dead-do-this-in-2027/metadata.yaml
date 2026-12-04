@@ -29,4 +29,18 @@ metadata_gaps:
 - The 2027 wording is part of the supplied title and transcript; it does not establish publication date.
 independence_notes: Separate video with a different self-identified speaker from the first source; independence
   and affiliations not investigated.
-revision_notes: []
+revision_notes:
+- '2026-12-05: Added user-supplied timestamped transcript; original untimed transcript and six chapter
+  markers retained.'
+timestamped_transcript:
+  path: knowledge-base/sources/the-old-google-ads-structure-is-dead-do-this-in-2027/transcript-timestamped.txt
+  method: separately supplied timestamped transcript
+  captured_on: '2026-12-05'
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 580
+  sha256: 12f9659ea35c3f387c346fdc4871b203051e228f3b8b2faafb128e0e3c09edbf
+  preferred_for_future_citations: true
+  limitations:
+  - Timing and wording not independently verified against playback.
+  - Timestamped and untimed versions preserved separately; equivalence not assumed.

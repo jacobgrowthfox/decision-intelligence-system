@@ -1,0 +1,36 @@
+schema_version: 1
+id: src-hvEjXZWAUUo
+video_id: hvEjXZWAUUo
+video_url: https://www.youtube.com/watch?v=hvEjXZWAUUo
+title: Google Ads Keyword Match Types and Bidding 2027 - Surfside PPC Podcast Episode 35
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers:
+- name: null
+  role: Podcast host
+  expertise_evidence: Introduces Surfside PPC podcast episode 35 in the supplied transcript; individual
+    identity and experience unverified.
+channel: Surfside PPC (user title and transcript introduction; official channel not independently verified)
+series: Surfside PPC Podcast
+episode: 35
+published_on: null
+captured_on: '2026-12-04'
+language: en
+transcript:
+  path: knowledge-base/sources/google-ads-keyword-match-types-and-bidding-2027-surfside-ppc-podcast-episode-35/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 522
+  sha256: 32cb52c59e371be88ea1ade4c0cbe670fb1eb9df2314805edb5cc1f87c86c29b
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - No separate chapter overview supplied.
+  - Visual account examples and platform claims have not been independently checked.
+metadata_gaps:
+- Individual speaker identity, exact publication date, and transcript generation method unverified.
+- 2027 is supplied title and transcript framing; it does not establish a publication date or verify current
+  platform behavior.
+independence_notes: Different named series from previously collected sources; speaker identity, affiliations,
+  and independence not investigated.
+revision_notes: []

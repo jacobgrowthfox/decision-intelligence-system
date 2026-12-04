@@ -1,0 +1,522 @@
+[00:00:00] What's up everyone. Welcome to the
+[00:00:01] Surfside PPC podcast. This is episode
+[00:00:03] number 35 and in this one I'm going to
+[00:00:05] be going over basically what I'm seeing
+[00:00:07] as far as keyword targeting, keyword
+[00:00:09] match types, bidding, everything that
+[00:00:11] that is really important within your
+[00:00:13] Google Ads campaign as we go into 2027.
+[00:00:15] I will say Google has thrown, you know,
+[00:00:17] a few wrenches in things I would say
+[00:00:19] over the past few months not only with
+[00:00:21] the prevalence of AI mode. I think
+[00:00:23] there's a lot of new ad formats within
+[00:00:25] search, things that I am seeing every
+[00:00:26] day that look like ad formats that are
+[00:00:28] just a little bit different with the way
+[00:00:30] ads are being presented and you know
+[00:00:32] some of the challenges that I'm
+[00:00:33] currently seeing with keyword targeting
+[00:00:35] and
+[00:00:36] trying to set the right bidding
+[00:00:37] strategy. So coming over here we'll show
+[00:00:39] a few examples of keywords and you know
+[00:00:42] what bidding looks like for some of
+[00:00:43] these keywords and how you should
+[00:00:45] approach Google Ads based on the the
+[00:00:47] data that you see in terms of costs per
+[00:00:49] click, in terms of what an an actual bid
+[00:00:52] is going to be for some of these ultra
+[00:00:55] competitive keywords and you know why
+[00:00:57] you might be better off you know either
+[00:00:59] not running ads or being prepared to
+[00:01:01] invest money to make sure that you're
+[00:01:02] getting enough data in your Google Ads
+[00:01:04] account. So coming in here to keyword
+[00:01:06] targeting and bidding basically we're
+[00:01:07] going to go over exact match, phrase
+[00:01:09] match, broad match and then what AI Max
+[00:01:12] looks like so far. I'll have some
+[00:01:13] examples from a previous performance Max
+[00:01:16] campaign that I ran that looks similar
+[00:01:18] to what AI Max does but AI Max is
+[00:01:20] essentially a new match type that Google
+[00:01:22] has introduced. Basically as you move
+[00:01:24] down this list exact is going to be your
+[00:01:26] most relevant phrase. You lose a little
+[00:01:28] relevancy, gain a little volume. Broad
+[00:01:30] lose a little bit more relevancy but
+[00:01:32] gain more volume and AI Max kind of the
+[00:01:35] same exact thing. So
+[00:01:36] the goal with all of these is
+[00:01:38] essentially how do we find the right
+[00:01:40] strategy so we spend our budget
+[00:01:42] effectively without wasting dollars on
+[00:01:44] random clicks that aren't really going
+[00:01:46] to convert that only serve Google which
+[00:01:48] is really one of the headaches within
+[00:01:50] Google Ads accounts. So how match types
+[00:01:52] work in 2027. I would say phrase match
+[00:01:55] is the new broad match keyword. So when
+[00:01:56] you're looking at these exact match has
+[00:01:59] has which historically more, you know,
+[00:02:01] targeted that exact keyword and very
+[00:02:03] close variants. Exact match has probably
+[00:02:05] gotten a little closer to phrase match.
+[00:02:07] It's not necessarily targeting like
+[00:02:09] these long tail keywords, but
+[00:02:10] chiropractor PPC company will target
+[00:02:13] things like chiropractor PPC agency,
+[00:02:15] chiropractor PPC firm, you know, PPC
+[00:02:18] companies for chiropractors. So it will
+[00:02:21] target different variations and it's
+[00:02:22] definitely expanded in some of the
+[00:02:24] different match types. So let's just
+[00:02:25] look at if we look at some of these
+[00:02:27] keywords that I've gotten impressions
+[00:02:29] on, you'll get an understanding of,
+[00:02:30] okay, dental advertising agency as an
+[00:02:33] exact match keyword drove 244
+[00:02:35] impressions. If we look at what those
+[00:02:37] impressions are, you're going to see
+[00:02:38] dental digital marketing agency. So
+[00:02:41] always somewhat similar to
+[00:02:44] dental advertising agency, but even, you
+[00:02:46] know, dental marketers, dental marketing
+[00:02:48] consultants firms USA. So exact match
+[00:02:51] itself targeted 29 different search
+[00:02:53] terms, all pretty relevant to the
+[00:02:55] keyword that I'm targeting. The
+[00:02:56] challenge with exact match is you just
+[00:02:58] don't get volume through it anymore. So
+[00:03:00] if you're just targeting exact match
+[00:03:01] keywords, you really are going to
+[00:03:03] struggle to get enough volume with a
+[00:03:05] keyword like tile removal. And you'll
+[00:03:07] see it will match search terms like
+[00:03:09] this, but ultimately phrase match goes a
+[00:03:12] little bit more broad, a little bit more
+[00:03:14] off the rails in terms of like what you
+[00:03:15] would expect from a keyword. So let's
+[00:03:17] see if we have any good phrase match
+[00:03:18] examples in here with some impressions.
+[00:03:20] We may not. So not quite. Looks like
+[00:03:23] most of these are going to be Yes, we
+[00:03:25] have like Google advertising consultant,
+[00:03:27] but most of these exact match have the
+[00:03:29] majority of impressions. So when you're
+[00:03:31] looking at phrase match keywords, the
+[00:03:32] way that I would these are good examples
+[00:03:34] overall. If you're targeting tile
+[00:03:36] removal as a phrase match keyword,
+[00:03:37] you're going to get things bathroom tile
+[00:03:39] removal cost, tile removal service. You
+[00:03:41] get good intent. You also get some
+[00:03:43] things in there where it's, you know, if
+[00:03:45] you're just targeting tile removal, you
+[00:03:47] may get things like DIY tile removal,
+[00:03:49] you know, tools for tile removal. So
+[00:03:51] targeting this as a phrase match
+[00:03:53] keyword, truly you have to look at it as
+[00:03:55] we're targeting everything related to
+[00:03:57] any search related to tile removal. So
+[00:03:59] when you look at who's actually
+[00:04:01] searching for that, you're going to have
+[00:04:02] a combination of DIY and a combination
+[00:04:04] of service. You'll probably have an a
+[00:04:06] combination of some people that are just
+[00:04:08] looking to learn as well who aren't even
+[00:04:10] doing a job, who are just looking for
+[00:04:11] videos, and you may appear for some of
+[00:04:13] those as well. So with phrase match
+[00:04:14] keywords, generally something like this
+[00:04:16] is going to expand and target a few
+[00:04:19] additional things, you know, as far as
+[00:04:21] best practices, tools, you know,
+[00:04:23] anything related to tile removal in
+[00:04:26] addition to potentially service
+[00:04:28] keywords, tile removal near me. So with
+[00:04:31] phrase you kind of give up a little bit
+[00:04:32] of overall relevancy, but you do keep
+[00:04:36] good overall intent. What I always
+[00:04:38] recommend is if you're targeting a
+[00:04:39] keyword like tile removal, targeting the
+[00:04:41] actual keyword tile removal services,
+[00:04:44] tile removal near me, tile removing, you
+[00:04:46] know, companies. So having some type of
+[00:04:48] intent behind it where somebody's
+[00:04:50] actively seeking either a service or
+[00:04:53] seeking, you know, somebody to do
+[00:04:55] something for them that is located
+[00:04:57] nearby, you know, if it's tile removal
+[00:04:58] Boston, you know, wherever whatever area
+[00:05:00] you're located in. So for phrase match
+[00:05:02] keywords, that's generally how I try to
+[00:05:04] use my keyword targeting. When I'm
+[00:05:06] looking at, you know, what types of
+[00:05:08] keywords I want to target, it's
+[00:05:09] generally going to be and we'll look at
+[00:05:11] the this example we have in here where
+[00:05:13] we have commercial pest control. So this
+[00:05:15] one we also did exact match. So Corey's
+[00:05:17] landscaping services. There we go. This
+[00:05:19] is probably the best example.
+[00:05:20] Landscaping near me, landscape
+[00:05:22] contractors near me, landscaping
+[00:05:24] companies near me, landscape gardeners.
+[00:05:26] So targeting a lot of keywords with near
+[00:05:27] me in them with Myrtle's Inlet. So
+[00:05:29] that's, you know, city where I'm
+[00:05:30] located. Didn't get any data through
+[00:05:32] this campaign. This was just built as
+[00:05:33] part of a tutorial that I did. But
+[00:05:36] ultimately phrase match, that's
+[00:05:37] generally my starting point. If you're
+[00:05:39] asking, you know, Corey, how do you
+[00:05:40] start campaigns? Phrase match high
+[00:05:42] intent keywords maximize conversions.
+[00:05:44] You know, we can end the video right
+[00:05:45] there and that's that's kind of the what
+[00:05:47] I would do best practice, but it's not
+[00:05:48] always a one size fits all approach. Now
+[00:05:50] broad keyword tile removal, you're going
+[00:05:53] to get all sorts of different searches
+[00:05:54] in there. Like I've seen people target
+[00:05:56] the broad keyword of like awning. And
+[00:05:58] there's so many different searches
+[00:05:59] related to awnings that targeting a
+[00:06:01] broad keyword of just awning is very
+[00:06:04] broad. Even targeting a keyword like
+[00:06:06] awnings near me, you know, you don't
+[00:06:07] know necessarily if somebody's looking
+[00:06:09] to search, you know, does my Home Depot
+[00:06:11] have awnings in stock stock? Is there an
+[00:06:13] awning store I can go to? So if you're
+[00:06:15] going to target broad match, the number
+[00:06:16] one thing to me is really focusing on
+[00:06:19] the overall intent of the keyword. Tile
+[00:06:21] removal as a broad match keyword is
+[00:06:23] generally not going to perform that
+[00:06:25] great unless you have a ton of great
+[00:06:27] conversion data already firing into your
+[00:06:29] Google Ads account. Then you can almost
+[00:06:31] do whatever you want targeting wise, but
+[00:06:33] still tile removal is going to, you
+[00:06:35] know, bathroom demolition company. You
+[00:06:36] know, it might be a service you do, but
+[00:06:38] ultimately if you're focusing on tile
+[00:06:39] removal, bathroom demolition is its
+[00:06:41] whole other type of service that it
+[00:06:43] might be something yeah, that's not
+[00:06:44] something we do. Now you spend $50 a
+[00:06:47] click on this, you end up driving a lead
+[00:06:49] or maybe not, and you know, it just ends
+[00:06:51] up being a lot of waste when you're
+[00:06:52] targeting broad keywords with broad
+[00:06:54] search intent. So number one takeaway
+[00:06:56] from this, exact match keywords are
+[00:06:58] going to keep it very close to what the
+[00:07:00] actual search is. This is really the
+[00:07:02] only one that targets keywords. Phrase
+[00:07:05] match keyword, think of this as an
+[00:07:07] audience, the tile removal audience, and
+[00:07:10] basically keep it pretty relevant
+[00:07:11] overall within anybody who is searching
+[00:07:14] for anything related to tile removal,
+[00:07:16] you are going to target. The broad match
+[00:07:18] keyword tile removal is basically phrase
+[00:07:20] match with, you know, any of the
+[00:07:22] restrictions Google puts behind phrase
+[00:07:24] match keywords are kind of off the
+[00:07:25] rails. So with broad keywords, you're
+[00:07:27] going to find things where, you know,
+[00:07:29] tile removal could be something where
+[00:07:30] it's like, you know, travertine
+[00:07:32] scratched. You know, travertine
+[00:07:34] scratched scratched, what do I do? So
+[00:07:36] you're going to target all of these
+[00:07:37] different things where it's very broad
+[00:07:40] in terms of the search intent, but
+[00:07:41] ultimately the way Google looks at it is
+[00:07:43] this person might need tile removal
+[00:07:45] eventually. They're searching something
+[00:07:47] related to tile removal. Tile removal is
+[00:07:49] involved in this service. So if you're
+[00:07:51] targeting broad match keywords,
+[00:07:53] definitely focus on higher intent
+[00:07:54] keywords that contain things like near
+[00:07:56] me or contractors or companies or
+[00:07:58] services, something that is actually
+[00:08:00] somebody searching that specifically. So
+[00:08:03] that is my number one, you know, when it
+[00:08:04] comes to keyword match types. The
+[00:08:06] challenge with broad match keywords they
+[00:08:08] do work really well, but they can also
+[00:08:10] waste a lot of money. So, when you're
+[00:08:11] doing, you know, you're getting
+[00:08:13] conversion data in and trying to figure
+[00:08:14] out what's working, I tend to stray away
+[00:08:16] from broad match keywords too much. But
+[00:08:18] over time in an account that's
+[00:08:19] performing well, broad match keywords
+[00:08:21] can work fine. You just need negative
+[00:08:22] keywords around them and it needs to be
+[00:08:24] actively managed. But it's a great way
+[00:08:26] to spend more money, get more volume,
+[00:08:28] and really try to get as many leads as
+[00:08:29] possible. Same service, two keywords,
+[00:08:31] tile removal, tile removal near me. Now,
+[00:08:34] this is basically the way that I look at
+[00:08:35] it. Tile removal, the exact phrase in
+[00:08:37] broad may have this amount of volume.
+[00:08:40] What is volume? It's kind of it's kind
+[00:08:43] of hard to to explain at this point, but
+[00:08:45] essentially if Google is saying, okay,
+[00:08:47] 14,800
+[00:08:49] searches go into the broad match keyword
+[00:08:52] of tile removal. That's what what that's
+[00:08:54] saying is there are a lot of available
+[00:08:56] impressions for a keyword depending on
+[00:08:58] what the actual search is, what the
+[00:09:00] intent behind it is, is it a short tail
+[00:09:03] or is it more of a long tail keyword?
+[00:09:05] And what's the match type? So, if you
+[00:09:07] take an exact match keyword, tile
+[00:09:08] removal near me, phrase broad, it's
+[00:09:11] saying you're going to have more intent
+[00:09:12] here, but you are giving up some volume
+[00:09:14] where there's going to be good searches
+[00:09:15] in here that ultimately you're not
+[00:09:17] targeting. What Google would argue is if
+[00:09:20] you have maximized conversion setup, if
+[00:09:22] you're using broad match, if you're
+[00:09:24] using even keywords like this with a
+[00:09:25] little more broad search intent, but you
+[00:09:27] have really good conversion data, we
+[00:09:29] will find you more conversions. I see
+[00:09:31] that sometimes and other times I see,
+[00:09:32] you know, a random click here, a random
+[00:09:34] click there, overly expensive, not
+[00:09:36] exactly what I want to target. So, it's
+[00:09:37] really trying to, you know, manage what
+[00:09:39] comes in from this and there's a lot of
+[00:09:40] testing involved in it. There's not like
+[00:09:42] one right answer, but I will say
+[00:09:44] targeting a phrase match tile removal
+[00:09:46] near me out of all the options here, you
+[00:09:48] know, going after this is ultimately
+[00:09:51] where I would kind of lean towards. Tile
+[00:09:54] removal as a phrase would be a secondary
+[00:09:56] option. I do just find broad works much
+[00:09:58] better. This worked works much better
+[00:10:00] with broad with good conversion data and
+[00:10:03] making sure you have a good negative
+[00:10:04] keyword list and you're actively, you
+[00:10:06] know, watching the search terms on a
+[00:10:07] weekly basis. When exact match still
+[00:10:10] works and when I still use it. So I have
+[00:10:13] definitely switched my strategies all
+[00:10:15] over the place and it just depends on
+[00:10:16] what I'm seeing in Google. That's why
+[00:10:17] there's never really a right strategy
+[00:10:19] when I'm doing a Google Ads tutorial. In
+[00:10:21] this case, landscaping services, the
+[00:10:23] overall cost per click is not, you know,
+[00:10:26] out of this world. Whereas if you look
+[00:10:27] at something like if I'm starting a
+[00:10:29] brand new campaign, no conversion data
+[00:10:31] and it's a car accident attorney. So a
+[00:10:33] car accident lawyer, we'll just use
+[00:10:36] that. This is United States. Okay, I had
+[00:10:38] to do another search by just the car
+[00:10:40] accident attorney. Now I'm not getting
+[00:10:42] the full average monthly search data
+[00:10:44] because I'm not running an active
+[00:10:45] campaign. I wouldn't worry about that
+[00:10:46] too much. They still give you the
+[00:10:47] rankings and ultimately what you're
+[00:10:49] looking for is what do the bid ranges
+[00:10:51] look like. So let's just say I'm a car
+[00:10:52] accident attorney. I am serving, let's
+[00:10:54] say the state of Oklahoma. Okay, so we
+[00:10:57] have 6 million people. So car accident
+[00:11:00] lawyers near me. Let's just say we want
+[00:11:02] to target that keyword as a broad match
+[00:11:04] keyword. They're saying within Oklahoma,
+[00:11:06] car accident lawyer near me gets 1,000
+[00:11:08] to 10,000 monthly searches. That doesn't
+[00:11:10] mean this exact keyword is getting that
+[00:11:12] many searches. This is saying how many
+[00:11:14] searches actually fit into this keyword.
+[00:11:17] When when you're targeting this and I
+[00:11:19] always think of it, if you're targeting
+[00:11:20] this as a broad match keyword, what is
+[00:11:22] the overall inventory for that keyword?
+[00:11:24] It's not really going to be exactly this
+[00:11:26] is the exact number of searches for
+[00:11:27] that. It's the average number of times
+[00:11:29] people search for a keyword and similar
+[00:11:31] terms based on the month range. So we
+[00:11:33] have the last 12 months. These are the
+[00:11:35] bid ranges for it. This is the
+[00:11:37] challenge. So you want to target car
+[00:11:39] accident lawyers near me, car you know,
+[00:11:41] traffic accident lawyer near me. The
+[00:11:44] actual clicks on those keywords start.
+[00:11:46] This is the low range for being at the
+[00:11:48] top of the page is $84. So if you're
+[00:11:51] looking at these ranges here, I would
+[00:11:53] basically estimate, okay, my clicks are
+[00:11:54] going to cost
+[00:11:56] $150 to $200. So where I still use exact
+[00:12:00] match keywords is take these keywords as
+[00:12:02] exact match, bid up so you can get to
+[00:12:05] the top of page bid. So basically what
+[00:12:06] that looks like is when you are within
+[00:12:09] your campaigns and keywords over here,
+[00:12:11] you can see I had a few where the match
+[00:12:12] type was exact match. Let's see the one
+[00:12:14] with impressions. Okay, and you'll see
+[00:12:16] some examples here. Dental advertising
+[00:12:18] agency, dental advertising companies,
+[00:12:20] dental ad agency. The first page bid,
+[00:12:22] $45, $49, $57. When I look at that,
+[00:12:26] basically what I say is take that
+[00:12:27] number, you know, add 10% to it, add 15%
+[00:12:31] to it, add 20% to it. So if you said,
+[00:12:33] okay, we're going to take $57, let's up
+[00:12:36] let's make our bid You could start at
+[00:12:39] $60 if you really want to stay low, but
+[00:12:41] say let's make our bid $65, $70 so that
+[00:12:44] we're getting impressions, we're in the
+[00:12:46] top of the page for Google. And
+[00:12:48] ultimately that that's the challenge
+[00:12:50] right now is if you're like, okay, we
+[00:12:51] want to start advertising, we're a
+[00:12:53] personal injury law firm. Well, the
+[00:12:54] average cost per click is $185 last 30
+[00:12:57] days, we have six total leads. There's
+[00:12:59] not enough data for smart bidding and to
+[00:13:01] switch to maximize conversions. So there
+[00:13:03] is still an element where you need to
+[00:13:04] collect conversion data. In high cost
+[00:13:07] per click industries, high cost per
+[00:13:08] click accounts, I am more likely to use
+[00:13:11] more exact match keywords to get started
+[00:13:13] because ultimately I can't go to my
+[00:13:15] client and say, yeah, we spent $1,000.
+[00:13:17] The first click was $250 on a
+[00:13:19] competitor, the second click was, you
+[00:13:21] know, $300 on somebody searching what to
+[00:13:24] do after a car accident. So it's like I
+[00:13:26] would rather bid high on the exact match
+[00:13:28] keywords, get, you know, as many click
+[00:13:31] You almost have to go with a we need a
+[00:13:32] lot of clicks strategy to start because
+[00:13:34] those clicks need to turn into
+[00:13:36] conversions. If you go maximize
+[00:13:38] conversions, high cost per click, the
+[00:13:39] the goal is getting conversions,
+[00:13:41] conversion data in the account as
+[00:13:43] quickly as possible, and that's when
+[00:13:44] smart bidding actually makes more sense.
+[00:13:46] So
+[00:13:47] phase and broad really need smart
+[00:13:49] bidding to work effectively. You can try
+[00:13:51] to start with an exact match keyword
+[00:13:53] strategy and maximize conversions. I
+[00:13:56] have found that that doing exact and
+[00:13:58] maximize conversions to start, sometimes
+[00:14:00] I struggle to get any volume whatsoever.
+[00:14:03] So it's really, you know, trying to
+[00:14:04] balance what do the numbers actually
+[00:14:07] look like? What is our cost per click?
+[00:14:08] We're entering a really competitive
+[00:14:10] market, you know, dental advertising
+[00:14:12] agency. There's a a of companies not
+[00:14:14] only advertising for, you know,
+[00:14:16] advertising agency, but also
+[00:14:17] specifically targeting dental. And
+[00:14:19] everybody's basically getting mixed in
+[00:14:21] with with that keyword, even if you're
+[00:14:22] targeting as exact match. It's going to
+[00:14:24] be
+[00:14:25] more limited volume, but ultimately it's
+[00:14:27] about finding what is the right
+[00:14:29] match type, what are the right keywords,
+[00:14:31] and what is the right bidding strategy.
+[00:14:33] That has been kind of what's changed
+[00:14:35] from a Google Ads manager is you're not
+[00:14:37] really sitting there doing manual
+[00:14:39] bidding on all these different keywords.
+[00:14:40] Maybe in the very beginning, but as time
+[00:14:42] goes, you want to switch to a phrase
+[00:14:44] plus smart bidding strategy. That will
+[00:14:46] give you a lot of volume, you know, more
+[00:14:48] volume than exact manual CPC. And if you
+[00:14:51] have conversion data, Google is good at
+[00:14:53] finding additional conversions based on
+[00:14:55] your setup. Now, broad plus smart
+[00:14:57] bidding can work as you get even more
+[00:14:59] conversion data. And then broad plus AI
+[00:15:01] Max is really built for, you know, if
+[00:15:03] you're a high spender, high volume, we
+[00:15:05] want to go after these long tail
+[00:15:06] keywords. We want to We want our ads to
+[00:15:08] show all the time. Same thing I kind of
+[00:15:10] see is as you get down this list, you're
+[00:15:12] going to see more irrelevant keywords,
+[00:15:14] searches, things coming in that, you
+[00:15:16] know, ultimately you just have to
+[00:15:17] continuously clean up, which that's why
+[00:15:19] you hire a Google Ads manager like
+[00:15:21] Surfside PPC. So
+[00:15:23] this, you know, what to do next
+[00:15:24] basically, I would start here, phrase
+[00:15:26] match and maximize conversions. That's
+[00:15:27] my standard start. Exact match plus
+[00:15:30] manual CPC for very high cost per click,
+[00:15:33] things where you want a little bit more
+[00:15:34] control to start. Now, if you have a law
+[00:15:35] firm that's like, hey, we want to spend
+[00:15:36] 50k this month, you know, you could
+[00:15:39] probably start here because that gives
+[00:15:40] you enough budget. You just kind of have
+[00:15:42] to go to the law firm and say, look, we
+[00:15:44] can do this. It's just a matter of, you
+[00:15:46] know, there's going to be a data
+[00:15:48] collection period for the first couple
+[00:15:49] of weeks. And ultimately, if you have
+[00:15:51] $50,000 a month to spend, it's it's
+[00:15:53] easier to collect that data compared to,
+[00:15:55] hey, we have $10,000 as a law firm. You
+[00:15:57] know, it's it's one of those you really
+[00:15:59] higher budgets do give you much better
+[00:16:01] results from Google Ads. Kind of the the
+[00:16:03] challenge with it, especially in the
+[00:16:04] last few years where higher budget is
+[00:16:07] definitely getting the priority in in
+[00:16:08] the Google Ads auction. More volume,
+[00:16:10] earn it with data, broad match and smart
+[00:16:12] bidding, broad match plus AI Max. Broad
+[00:16:14] match plus smart bidding can be
+[00:16:15] something you start on a lower cost per
+[00:16:18] click industry, something where you are
+[00:16:19] getting conversion data in. And it's
+[00:16:21] something I use in certain accounts. So
+[00:16:23] it's just a matter of, you know, what is
+[00:16:24] the right strategy to use over time. I
+[00:16:27] like to switch to a target CPA strategy
+[00:16:29] so that I can have a little bit more
+[00:16:31] consistency in terms of, hey, we're
+[00:16:33] getting calls for this amount, we're
+[00:16:34] getting conversions for this amount,
+[00:16:36] target return on ad spend more built for
+[00:16:38] e-commerce. So depending on what you're
+[00:16:40] what you're targeting and what your
+[00:16:41] goals are. But this will wrap up
+[00:16:43] Surfside PPC podcast episode number 35
+[00:16:46] really talking about keyword match types
+[00:16:48] and then also how bidding fits in with
+[00:16:50] keyword targeting bidding in 2027 for
+[00:16:52] Google Ads.

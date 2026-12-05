@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-correct-unintended-negative
+status: proposed
+production_eligible: false
+title: "Correct a negative keyword that blocks intended demand"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: correct-unintended-negative-proposal
+    statement: "Correct the confirmed exclusion at the narrowest applicable scope. Check which other campaigns use the same list before changing a shared exclusion."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-paid-search-podcast-539"
+        video_url: "https://www.chrisschaeffer.com/episodes/episode-539-before-you-overhaul-google-ads-try-these-small-changes"
+        transcript_path: "knowledge-base/sources/episode-539-before-you-overhaul-google-ads-try-these-small-changes/transcript-timestamped.txt"
+        excerpt: "try adding some negative keywords"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 27, characters 4434–4466"
+        relationship: "supports"
+      - source_id: "src-hvEjXZWAUUo"
+        video_url: "https://www.youtube.com/watch?v=hvEjXZWAUUo"
+        transcript_path: "knowledge-base/sources/google-ads-keyword-match-types-and-bidding-2027-surfside-ppc-podcast-episode-35/transcript-timestamped.txt"
+        excerpt: "negative keywords around them and it needs to be actively managed"
+        start_seconds: 501
+        end_seconds: 506
+        timestamp_url: "https://www.youtube.com/watch?v=hvEjXZWAUUo&t=501s"
+        transcript_locator: "lines 262–264"
+        relationship: "supports"
+      - source_id: "src-SZKyWw7KkRQ"
+        video_url: "https://www.youtube.com/watch?v=SZKyWw7KkRQ"
+        transcript_path: "knowledge-base/sources/how-to-optimise-your-google-ads-search-campaigns-in-2026/transcript-timestamped.txt"
+        excerpt: "stuffing your account with as many negative keywords as possible"
+        start_seconds: 482
+        end_seconds: 488
+        timestamp_url: "https://www.youtube.com/watch?v=SZKyWw7KkRQ&t=482s"
+        transcript_locator: "lines 267–269"
+        relationship: "supports"
+required_inputs:
+  - "Matched query or keyword, negative text and match type, applied scope, shared-list membership, intended routing"
+preconditions:
+  - "The exclusion is confirmed and the campaign is intended to serve this demand."
+exclusions:
+  - "Preserve deliberate routing, brand protection, and exclusions for offerings the business does not serve. Investigate if intent is unknown."
+proposed_effect: "Room to regain eligibility for the affected demand. Volume is unconfirmed."
+risks:
+  - "A shared exclusion change could affect unrelated campaigns."
+safeguards:
+  - "Preserve deliberate routing, brand protection, and exclusions for offerings the business does not serve. Investigate if intent is unknown."
+validation_plan:
+  - "Confirm the desired query can become eligible while representative excluded searches and other campaigns retain the intended controls."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "An identifiable negative keyword blocks a query or keyword the business intends this campaign to cover."
+  action: "Correct the confirmed exclusion at the narrowest applicable scope. Check which other campaigns use the same list before changing a shared exclusion."
+  impact: "Room to regain eligibility for the affected demand. Volume is unconfirmed."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

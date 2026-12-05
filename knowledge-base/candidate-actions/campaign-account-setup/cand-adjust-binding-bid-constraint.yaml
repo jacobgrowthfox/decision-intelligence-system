@@ -1,0 +1,71 @@
+schema_version: 1
+id: cand-adjust-binding-bid-constraint
+status: proposed
+production_eligible: false
+title: "Adjust a bid target or cap that is limiting eligible delivery"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: adjust-binding-bid-constraint-proposal
+    statement: "Confirm the constraint is binding and check the business’s acceptable economics. Test one adjustment within those limits and define a rollback condition."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-57dmkmi9vmE"
+        video_url: "https://www.youtube.com/watch?v=57dmkmi9vmE"
+        transcript_path: "knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt"
+        excerpt: "search lost due to rank, search lost due to budget"
+        start_seconds: 205
+        end_seconds: 210
+        timestamp_url: "https://www.youtube.com/watch?v=57dmkmi9vmE&t=205s"
+        transcript_locator: "lines 82–83"
+        relationship: "supports"
+      - source_id: "src-429LxL3IpWM"
+        video_url: "https://www.youtube.com/watch?v=429LxL3IpWM"
+        transcript_path: "knowledge-base/sources/the-complete-2027-google-ads-smart-bidding-guide/transcript-timestamped.txt"
+        excerpt: "wait until we see a good four weeks of stabilized data"
+        start_seconds: 810
+        end_seconds: 816
+        timestamp_url: "https://www.youtube.com/watch?v=429LxL3IpWM&t=810s"
+        transcript_locator: "lines 393–394"
+        relationship: "supports"
+      - source_id: "src-UBu8_wnIEdc"
+        video_url: "https://www.youtube.com/watch?v=UBu8_wnIEdc"
+        transcript_path: "knowledge-base/sources/google-ads-optimization-checklist-2026-edition/transcript-timestamped.txt"
+        excerpt: "potentially adjust your CPA"
+        start_seconds: 297
+        end_seconds: 299
+        timestamp_url: "https://www.youtube.com/watch?v=UBu8_wnIEdc&t=297s"
+        transcript_locator: "line 169"
+        relationship: "supports"
+required_inputs:
+  - "Current and historical targets, strategy, qualified outcomes and lag, rank and budget evidence where available, acceptable cost or return"
+preconditions:
+  - "Evidence links the constraint to limited delivery and the business permits a test."
+exclusions:
+  - "Rank loss alone does not establish a binding bid setting. Preserve mandatory profitability or spend limits."
+proposed_effect: "Room to grow if bidding is the constraint. Any change in acquisition cost or return must be measured."
+risks:
+  - "Looser targets can increase costs or reduce return."
+safeguards:
+  - "Rank loss alone does not establish a binding bid setting. Preserve mandatory profitability or spend limits."
+validation_plan:
+  - "Allow for conversion lag and compare delivery and qualified efficiency with the pre-test baseline."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  - action_id: cand-diagnose-limited-delivery
+    when: "Diagnose delivery first when the cause is ambiguous."
+  - action_id: cand-verify-conversion-signal
+    when: "Verify the conversion signal before relying on CPA or ROAS."
+app_answer:
+  insight: "A bid cap, CPA target, or ROAS target appears to restrict delivery relative to recent comparable performance."
+  action: "Confirm the constraint is binding and check the business’s acceptable economics. Test one adjustment within those limits and define a rollback condition."
+  impact: "Room to grow if bidding is the constraint. Any change in acquisition cost or return must be measured."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

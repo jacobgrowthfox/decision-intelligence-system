@@ -1,0 +1,63 @@
+schema_version: 1
+id: cand-restore-brand-routing
+status: proposed
+production_eligible: false
+title: "Restore intended brand and non-brand routing"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: restore-brand-routing-proposal
+    statement: "Confirm the intended brand destination, then test the narrowest applicable brand exclusion or routing change across the affected campaigns."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-ngNw8xJ8Rq8"
+        video_url: "https://www.youtube.com/watch?v=ngNw8xJ8Rq8"
+        transcript_path: "knowledge-base/sources/the-right-way-to-optimize-google-search-ads-campaigns-step-by-step-tutorial/transcript-timestamped.txt"
+        excerpt: "brand terms are showing in their non-brand campaigns"
+        start_seconds: 298
+        end_seconds: 303
+        timestamp_url: "https://www.youtube.com/watch?v=ngNw8xJ8Rq8&t=298s"
+        transcript_locator: "lines 128–129"
+        relationship: "supports"
+      - source_id: "src-F4RMNthmyLk"
+        video_url: "https://www.youtube.com/watch?v=F4RMNthmyLk"
+        transcript_path: "knowledge-base/sources/the-old-google-ads-structure-is-dead-do-this-in-2027/transcript.txt"
+        excerpt: "add in your brand exclusions"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 1, characters 17792–17819"
+        relationship: "supports"
+required_inputs:
+  - "Brand policy and variants, query evidence, campaign roles, exclusions, intended brand destination and eligibility"
+preconditions:
+  - "Brand traffic is verified, separation is intentional, and the intended destination is eligible."
+exclusions:
+  - "Do not force separation where a joint campaign has a deliberate role. Avoid broad exclusions that capture generic demand or leave a brand coverage gap."
+proposed_effect: "Clearer acquisition reporting and spending control. Incremental growth is unconfirmed."
+risks:
+  - "Exclusions can shift or suppress intended demand."
+safeguards:
+  - "Do not force separation where a joint campaign has a deliberate role. Avoid broad exclusions that capture generic demand or leave a brand coverage gap."
+validation_plan:
+  - "Verify representative brand queries route as intended and generic query coverage is preserved."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  - action_id: cand-diagnose-limited-delivery
+    when: "Check destination eligibility when uncertain. Correct confirmed exclusion conflicts if they would leave intended brand demand unserved."
+  - action_id: cand-correct-unintended-negative
+    when: undefined
+app_answer:
+  insight: "Brand queries are reaching a campaign intended to acquire non-brand demand and affecting how its results are interpreted."
+  action: "Confirm the intended brand destination, then test the narrowest applicable brand exclusion or routing change across the affected campaigns."
+  impact: "Clearer acquisition reporting and spending control. Incremental growth is unconfirmed."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

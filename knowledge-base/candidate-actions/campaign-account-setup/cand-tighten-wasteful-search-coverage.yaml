@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-tighten-wasteful-search-coverage
+status: proposed
+production_eligible: false
+title: "Tighten coverage for confirmed irrelevant Search traffic"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: tighten-wasteful-search-coverage-proposal
+    statement: "Add a narrowly scoped negative for the confirmed irrelevant cluster, then reassess coverage and budget pressure."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-paid-search-podcast-539"
+        video_url: "https://www.chrisschaeffer.com/episodes/episode-539-before-you-overhaul-google-ads-try-these-small-changes"
+        transcript_path: "knowledge-base/sources/episode-539-before-you-overhaul-google-ads-try-these-small-changes/transcript-timestamped.txt"
+        excerpt: "try adding some negative keywords"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 27, characters 4434–4466"
+        relationship: "supports"
+      - source_id: "src-hvEjXZWAUUo"
+        video_url: "https://www.youtube.com/watch?v=hvEjXZWAUUo"
+        transcript_path: "knowledge-base/sources/google-ads-keyword-match-types-and-bidding-2027-surfside-ppc-podcast-episode-35/transcript-timestamped.txt"
+        excerpt: "negative keywords around them and it needs to be actively managed"
+        start_seconds: 501
+        end_seconds: 506
+        timestamp_url: "https://www.youtube.com/watch?v=hvEjXZWAUUo&t=501s"
+        transcript_locator: "lines 262–264"
+        relationship: "supports"
+      - source_id: "src-SZKyWw7KkRQ"
+        video_url: "https://www.youtube.com/watch?v=SZKyWw7KkRQ"
+        transcript_path: "knowledge-base/sources/how-to-optimise-your-google-ads-search-campaigns-in-2026/transcript-timestamped.txt"
+        excerpt: "stuffing your account with as many negative keywords as possible"
+        start_seconds: 482
+        end_seconds: 488
+        timestamp_url: "https://www.youtube.com/watch?v=SZKyWw7KkRQ&t=482s"
+        transcript_locator: "lines 267–269"
+        relationship: "supports"
+required_inputs:
+  - "Search terms, spend, intended offerings, existing exclusions, representative relevant queries, reporting coverage"
+preconditions:
+  - "The terms are confirmed irrelevant and the proposed exclusion preserves relevant variants."
+exclusions:
+  - "Do not infer irrelevance solely from zero conversions, especially with sparse data or conversion lag."
+proposed_effect: "Observed spend on the identified terms is addressable exposure. Actual savings or reallocation will depend on where future spend goes."
+risks:
+  - "Overbroad negatives could suppress relevant demand."
+safeguards:
+  - "Do not infer irrelevance solely from zero conversions, especially with sparse data or conversion lag."
+validation_plan:
+  - "Review subsequent query mix and spend and check for unintended loss of relevant coverage."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "Visible Search terms show spend on a coherent cluster of queries outside the business’s intended demand."
+  action: "Add a narrowly scoped negative for the confirmed irrelevant cluster, then reassess coverage and budget pressure."
+  impact: "Observed spend on the identified terms is addressable exposure. Actual savings or reallocation will depend on where future spend goes."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

@@ -1,0 +1,81 @@
+schema_version: 1
+id: cand-test-budget-increase
+status: proposed
+production_eligible: false
+title: "Test more budget for a proven budget-constrained campaign"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: test-budget-increase-proposal
+    statement: "If incremental budget is authorized and there is no material unresolved waste, test a higher daily budget within the approved cap."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-57dmkmi9vmE"
+        video_url: "https://www.youtube.com/watch?v=57dmkmi9vmE"
+        transcript_path: "knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt"
+        excerpt: "search lost due to rank, search lost due to budget"
+        start_seconds: 205
+        end_seconds: 210
+        timestamp_url: "https://www.youtube.com/watch?v=57dmkmi9vmE&t=205s"
+        transcript_locator: "lines 82–83"
+        relationship: "supports"
+      - source_id: "src-paid-search-podcast-539"
+        video_url: "https://www.chrisschaeffer.com/episodes/episode-539-before-you-overhaul-google-ads-try-these-small-changes"
+        transcript_path: "knowledge-base/sources/episode-539-before-you-overhaul-google-ads-try-these-small-changes/transcript-timestamped.txt"
+        excerpt: "try adding some negative keywords"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 27, characters 4434–4466"
+        relationship: "supports"
+      - source_id: "src-ngNw8xJ8Rq8"
+        video_url: "https://www.youtube.com/watch?v=ngNw8xJ8Rq8"
+        transcript_path: "knowledge-base/sources/the-right-way-to-optimize-google-search-ads-campaigns-step-by-step-tutorial/transcript-timestamped.txt"
+        excerpt: "performing well, hitting my goal"
+        start_seconds: 997
+        end_seconds: 999
+        timestamp_url: "https://www.youtube.com/watch?v=ngNw8xJ8Rq8&t=997s"
+        transcript_locator: "line 413"
+        relationship: "supports"
+      - source_id: "src-_ohVgj5mIyA"
+        video_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA"
+        transcript_path: "knowledge-base/sources/the-only-google-ads-metrics-that-matter-copy-my-setup/transcript-timestamped.txt"
+        excerpt: "Google is trying to encourage us to spend more money"
+        start_seconds: 68
+        end_seconds: 71
+        timestamp_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA&t=68s"
+        transcript_locator: "lines 40–41"
+        relationship: "supports"
+required_inputs:
+  - "Search impression share lost to budget, recent spend and budget, qualified results and lag, approved budget headroom, query mix"
+preconditions:
+  - "The budget constraint is evidenced and qualified economics support testing additional spend."
+exclusions:
+  - "Address material irrelevant spend or verify unreliable outcomes before prescribing an increase. Route fixed-budget reallocation to Spend & optimization."
+proposed_effect: "Room to grow. Lost impression share alone does not quantify incremental qualified leads."
+risks:
+  - "Marginal leads may cost more than historical leads."
+safeguards:
+  - "Address material irrelevant spend or verify unreliable outcomes before prescribing an increase. Route fixed-budget reallocation to Spend & optimization."
+validation_plan:
+  - "Measure incremental spend and qualified outcomes after lag, compare marginal acquisition cost with the agreed ceiling, and stop if the test breaches it."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  - action_id: cand-verify-conversion-signal
+    when: "Verify the conversion signal if qualified outcomes are untrusted."
+  - action_id: cand-tighten-wasteful-search-coverage
+    when: "Address confirmed material irrelevant spend before an increase when it could resolve the budget pressure."
+app_answer:
+  insight: "Search is losing eligible impressions to budget and recent qualified results meet the business’s efficiency target."
+  action: "If incremental budget is authorized and there is no material unresolved waste, test a higher daily budget within the approved cap."
+  impact: "Room to grow. Lost impression share alone does not quantify incremental qualified leads."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

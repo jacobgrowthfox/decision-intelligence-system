@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-separate-for-business-control
+status: proposed
+production_eligible: false
+title: "Separate a segment that needs its own campaign-level control"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: separate-for-business-control-proposal
+    statement: "Confirm the required control and whether it can be achieved in the current structure. If a separate campaign is justified, define its scope, protected control, and test plan."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-hYEujorNIsk"
+        video_url: "https://www.youtube.com/watch?v=hYEujorNIsk"
+        transcript_path: "knowledge-base/sources/the-best-google-ads-account-structure-for-your-business/transcript-timestamped.txt"
+        excerpt: "decide what levers you need in your business"
+        start_seconds: 136
+        end_seconds: 142
+        timestamp_url: "https://www.youtube.com/watch?v=hYEujorNIsk&t=136s"
+        transcript_locator: "lines 73–74"
+        relationship: "supports"
+      - source_id: "src-PPDBldQMWc0"
+        video_url: "https://www.youtube.com/watch?v=PPDBldQMWc0"
+        transcript_path: "knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt"
+        excerpt: "get more volume out of it"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 1, characters 37169–37193"
+        relationship: "supports"
+      - source_id: "src-fk7X_A7b1VM"
+        video_url: "https://www.youtube.com/watch?v=fk7X_A7b1VM"
+        transcript_path: "knowledge-base/sources/100m-in-google-ads-spend-what-he-learned-tested-vs-best-practices-bob-meijer/transcript-timestamped.txt"
+        excerpt: "extra humongous load of management complexity"
+        start_seconds: 2207
+        end_seconds: 2213
+        timestamp_url: "https://www.youtube.com/watch?v=fk7X_A7b1VM&t=2207s"
+        transcript_locator: "lines 858–859"
+        relationship: "supports"
+required_inputs:
+  - "Business priority and constraints, current campaign structure and settings, segment volume, qualified results and economics"
+preconditions:
+  - "A specific business need requires an independent control and there is a credible plan for operating the resulting campaigns."
+exclusions:
+  - "Avoid splitting only for reporting or without a workable volume and measurement plan."
+proposed_effect: "Better control over delivery for the priority segment. Incremental outcomes are unconfirmed."
+risks:
+  - "Splitting can thin data and increase management effort."
+safeguards:
+  - "Avoid splitting only for reporting or without a workable volume and measurement plan."
+validation_plan:
+  - "Verify the segment receives the intended control and monitor its delivery and qualified results alongside the original campaign."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "A priority segment shares a campaign but needs a budget, bid target, or conversion goal distinct from its peers."
+  action: "Confirm the required control and whether it can be achieved in the current structure. If a separate campaign is justified, define its scope, protected control, and test plan."
+  impact: "Better control over delivery for the priority segment. Incremental outcomes are unconfirmed."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

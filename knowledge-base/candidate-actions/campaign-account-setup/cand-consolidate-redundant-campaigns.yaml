@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-consolidate-redundant-campaigns
+status: proposed
+production_eligible: false
+title: "Consolidate campaigns that share the same job"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: consolidate-redundant-campaigns-proposal
+    statement: "Compare their goals, budgets, targeting and constraints. Test combining the redundant campaigns once necessary controls can be preserved."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-hYEujorNIsk"
+        video_url: "https://www.youtube.com/watch?v=hYEujorNIsk"
+        transcript_path: "knowledge-base/sources/the-best-google-ads-account-structure-for-your-business/transcript-timestamped.txt"
+        excerpt: "decide what levers you need in your business"
+        start_seconds: 136
+        end_seconds: 142
+        timestamp_url: "https://www.youtube.com/watch?v=hYEujorNIsk&t=136s"
+        transcript_locator: "lines 73–74"
+        relationship: "supports"
+      - source_id: "src-PPDBldQMWc0"
+        video_url: "https://www.youtube.com/watch?v=PPDBldQMWc0"
+        transcript_path: "knowledge-base/sources/how-to-actually-optimize-google-ads-ultimate-checklist/transcript.txt"
+        excerpt: "get more volume out of it"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 1, characters 37169–37193"
+        relationship: "supports"
+      - source_id: "src-fk7X_A7b1VM"
+        video_url: "https://www.youtube.com/watch?v=fk7X_A7b1VM"
+        transcript_path: "knowledge-base/sources/100m-in-google-ads-spend-what-he-learned-tested-vs-best-practices-bob-meijer/transcript-timestamped.txt"
+        excerpt: "extra humongous load of management complexity"
+        start_seconds: 2207
+        end_seconds: 2213
+        timestamp_url: "https://www.youtube.com/watch?v=fk7X_A7b1VM&t=2207s"
+        transcript_locator: "lines 858–859"
+        relationship: "supports"
+required_inputs:
+  - "Campaign roles, budgets, goals, settings, conversion volume and lag, constraints, change history"
+preconditions:
+  - "The campaigns serve compatible audiences and goals and do not require independent controls."
+exclusions:
+  - "Keep separations with a demonstrated business purpose, including protected spend, materially different economics, or deliberate brand routing."
+proposed_effect: "Potentially more usable conversion volume per campaign and simpler management. Performance uplift is unconfirmed."
+risks:
+  - "Migration could change delivery or remove a needed control."
+safeguards:
+  - "Keep separations with a demonstrated business purpose, including protected spend, materially different economics, or deliberate brand routing."
+validation_plan:
+  - "Confirm retained campaign controls and compare coverage, qualified efficiency, and usable volume after the transition."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "Several campaigns serve the same objective with similar economics and controls, while each has limited usable data."
+  action: "Compare their goals, budgets, targeting and constraints. Test combining the redundant campaigns once necessary controls can be preserved."
+  impact: "Potentially more usable conversion volume per campaign and simpler management. Performance uplift is unconfirmed."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

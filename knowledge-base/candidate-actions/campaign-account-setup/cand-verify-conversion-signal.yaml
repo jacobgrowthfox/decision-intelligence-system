@@ -1,0 +1,60 @@
+schema_version: 1
+id: cand-verify-conversion-signal
+status: proposed
+production_eligible: false
+title: "Verify the campaign’s conversion signal"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: verify-conversion-signal-proposal
+    statement: "Trace one real outcome from the site or CRM to the selected Google Ads conversion action. Correct a confirmed tracking or goal mismatch before using the affected metric to make bidding or budget decisions."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-YNvOZVP3xcE"
+        video_url: "https://www.youtube.com/watch?v=YNvOZVP3xcE"
+        transcript_path: "knowledge-base/sources/updated-google-ads-conversion-tracking-2026-with-google-tag-manager/transcript-timestamped.txt"
+        excerpt: "Now let's test if this is working"
+        start_seconds: 523
+        end_seconds: 529
+        timestamp_url: "https://www.youtube.com/watch?v=YNvOZVP3xcE&t=523s"
+        transcript_locator: "lines 231–232"
+        relationship: "supports"
+      - source_id: "src-spotify-4i811LG46zvN3PP3BQivf1"
+        video_url: "https://www.buzzsprout.com/57538/episodes/19749924-rebuilding-your-google-ads-based-on-revenue"
+        transcript_path: "knowledge-base/sources/rebuilding-google-ads-based-on-revenue/transcript-timestamped.txt"
+        excerpt: "offline conversion tracking refers to the phone call"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        timing_unavailable_reason: "The relevant passage has no line-level timestamp in this transcript edition."
+        transcript_locator: "line 3, characters 2353–2404"
+        relationship: "supports"
+required_inputs:
+  - "Campaign goal settings and action IDs, event or CRM records, test event, and normal reporting delay"
+preconditions:
+  - "A goal mismatch or reliability concern has been observed, or a proposed change depends on an unverified signal."
+exclusions:
+  - "A proxy can be intentional. Confirm its role with the business before changing it."
+proposed_effect: "To look into. Reliable conversion data will let us judge lead quality and acquisition cost."
+risks:
+  - "A proxy goal change could disrupt bidding or discard a useful signal."
+safeguards:
+  - "A proxy can be intentional. Confirm its role with the business before changing it."
+validation_plan:
+  - "Compare test and source-system outcomes with the reported conversion action after normal processing. Confirm which goal the campaign bids toward."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "The campaign is bidding toward a proxy, or its primary conversion is missing, inconsistent, or unverified."
+  action: "Trace one real outcome from the site or CRM to the selected Google Ads conversion action. Correct a confirmed tracking or goal mismatch before using the affected metric to make bidding or budget decisions."
+  impact: "To look into. Reliable conversion data will let us judge lead quality and acquisition cost."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

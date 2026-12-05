@@ -1,0 +1,59 @@
+schema_version: 1
+id: cand-diagnose-limited-delivery
+status: proposed
+production_eligible: false
+title: "Diagnose why an enabled Search campaign is barely serving"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: diagnose-limited-delivery-proposal
+    statement: "Check entity eligibility and recent changes first. Then use available Search impression-share loss, bids, targeting restrictions, and search demand to isolate the likely cause."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-57dmkmi9vmE"
+        video_url: "https://www.youtube.com/watch?v=57dmkmi9vmE"
+        transcript_path: "knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt"
+        excerpt: "search lost due to rank, search lost due to budget"
+        start_seconds: 205
+        end_seconds: 210
+        timestamp_url: "https://www.youtube.com/watch?v=57dmkmi9vmE&t=205s"
+        transcript_locator: "lines 82–83"
+        relationship: "supports"
+      - source_id: "src-RCRPj2JmqCY"
+        video_url: "https://www.youtube.com/watch?v=RCRPj2JmqCY"
+        transcript_path: "knowledge-base/sources/how-to-optimise-google-ads-search-campaigns-updated-for-2026/transcript-timestamped.txt"
+        excerpt: "you can pull up the change history"
+        start_seconds: 567
+        end_seconds: 569
+        timestamp_url: "https://www.youtube.com/watch?v=RCRPj2JmqCY&t=567s"
+        transcript_locator: "line 286"
+        relationship: "supports"
+required_inputs:
+  - "Campaign, ad and keyword statuses, reporting window, spend and budget, impression share where available, targeting, change history"
+preconditions:
+  - "The campaign is intended to serve in the observed period."
+exclusions:
+  - "Allow for start date, intended schedule, small markets, and incomplete impression-share data. Missing metrics are an unknown."
+proposed_effect: "To look into. The likely gains depend on what is limiting delivery."
+risks:
+  - "An incomplete report could misidentify the cause of low delivery."
+safeguards:
+  - "Allow for start date, intended schedule, small markets, and incomplete impression-share data. Missing metrics are an unknown."
+validation_plan:
+  - "Record the specific constraint or next evidence needed. After a confirmed fix, verify eligibility or delivery in the intended window."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "An enabled Search campaign has materially fewer eligible impressions than expected, or is spending below plan."
+  action: "Check entity eligibility and recent changes first. Then use available Search impression-share loss, bids, targeting restrictions, and search demand to isolate the likely cause."
+  impact: "To look into. The likely gains depend on what is limiting delivery."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

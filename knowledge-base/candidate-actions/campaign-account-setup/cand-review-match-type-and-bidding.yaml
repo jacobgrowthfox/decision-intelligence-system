@@ -1,0 +1,69 @@
+schema_version: 1
+id: cand-review-match-type-and-bidding
+status: proposed
+production_eligible: false
+title: "Review whether broad match fits the bidding setup"
+category: "Campaign & account setup"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: review-match-type-and-bidding-proposal
+    statement: "Review a representative search-term sample alongside the campaign’s goal, bid strategy, and negatives. If broad coverage is demonstrably unsuitable, test narrower coverage on the affected segment."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-hvEjXZWAUUo"
+        video_url: "https://www.youtube.com/watch?v=hvEjXZWAUUo"
+        transcript_path: "knowledge-base/sources/google-ads-keyword-match-types-and-bidding-2027-surfside-ppc-podcast-episode-35/transcript-timestamped.txt"
+        excerpt: "negative keywords around them and it needs to be actively managed"
+        start_seconds: 501
+        end_seconds: 506
+        timestamp_url: "https://www.youtube.com/watch?v=hvEjXZWAUUo&t=501s"
+        transcript_locator: "lines 262–264"
+        relationship: "supports"
+      - source_id: "src-UBu8_wnIEdc"
+        video_url: "https://www.youtube.com/watch?v=UBu8_wnIEdc"
+        transcript_path: "knowledge-base/sources/google-ads-optimization-checklist-2026-edition/transcript-timestamped.txt"
+        excerpt: "potentially adjust your CPA"
+        start_seconds: 297
+        end_seconds: 299
+        timestamp_url: "https://www.youtube.com/watch?v=UBu8_wnIEdc&t=297s"
+        transcript_locator: "line 169"
+        relationship: "supports"
+      - source_id: "src-SZKyWw7KkRQ"
+        video_url: "https://www.youtube.com/watch?v=SZKyWw7KkRQ"
+        transcript_path: "knowledge-base/sources/how-to-optimise-your-google-ads-search-campaigns-in-2026/transcript-timestamped.txt"
+        excerpt: "stuffing your account with as many negative keywords as possible"
+        start_seconds: 482
+        end_seconds: 488
+        timestamp_url: "https://www.youtube.com/watch?v=SZKyWw7KkRQ&t=482s"
+        transcript_locator: "lines 267–269"
+        relationship: "supports"
+required_inputs:
+  - "Keyword match types, strategy and goals, search terms and spend, signal quality, conversion lag, existing controls"
+preconditions:
+  - "Broad coverage is materially relevant to the flagged campaign."
+exclusions:
+  - "Broad match or the absence of Smart Bidding alone is insufficient evidence for a change. Retain proven useful coverage."
+proposed_effect: "To look into. A narrower test could improve relevance, with a possible reduction in reach."
+risks:
+  - "Narrowing could lose profitable reach."
+safeguards:
+  - "Broad match or the absence of Smart Bidding alone is insufficient evidence for a change. Retain proven useful coverage."
+validation_plan:
+  - "Track query relevance, qualified outcomes and reach across comparable periods or an experiment."
+unresolved_questions:
+  - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
+candidate_dependencies:
+  - action_id: cand-verify-conversion-signal
+    when: "Verify the conversion signal before judging bidding performance if measurement is suspect."
+app_answer:
+  insight: "Broad match is active and the account lacks a trustworthy bidding signal, adequate query controls, or evidence that the traffic is relevant."
+  action: "Review a representative search-term sample alongside the campaign’s goal, bid strategy, and negatives. If broad coverage is demonstrably unsuitable, test narrower coverage on the affected segment."
+  impact: "To look into. A narrower test could improve relevance, with a possible reduction in reach."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

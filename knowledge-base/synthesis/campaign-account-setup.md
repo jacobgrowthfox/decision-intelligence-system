@@ -17,3 +17,12 @@ Render each result as **Insight → Action → Impact**. A diagnostic action is 
 Start with these conditional relationships. Measurement verification can unblock performance-based bidding and budget decisions. Delivery diagnosis can identify a binding bid constraint or a routing issue. Confirmed waste can take priority over increasing spend. Eligibility diagnosis can proceed while measurement is under investigation. Use the walkthrough to verify which relationships belong in the graph.
 
 The first batch emphasizes Search delivery, measurement, configuration, and structure. Offering coverage, location or network changes, and Shopping-specific configuration can be evaluated against the incoming scenarios.
+
+## Rendering the recommendation
+
+- **Insight** names the observation and the most decision-relevant evidence. Explain what it suggests and mark unverified causes or missing report fields.
+- **Action** names the entity and a specific next step. If a missing fact changes the intervention, state the check and the supported branch. Describe the setting and scope for a proposed change.
+- **Impact** follows the selected action. Use “To look into” when the current step is to verify evidence. Use “Room to grow” when evidence supports a growth test. Keep recorded spend or conversion counts distinct from projected savings or incremental enquiries.
+- Carry account-wide data limitations into any scenario that relies on them. Hue Therapy is in Establish Baseline for this pilot. Use specific prerequisites to decide whether individual actions can proceed.
+
+See the [pilot dependency graph](../candidate-actions/campaign-account-setup/dependencies.yaml).

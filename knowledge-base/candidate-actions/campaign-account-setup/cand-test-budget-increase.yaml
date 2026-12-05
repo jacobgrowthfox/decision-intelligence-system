@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: test-budget-increase-proposal
-    statement: "If incremental budget is authorized and there is no material unresolved waste, test a higher daily budget within the approved cap."
+    statement: "If measurement or acceptable acquisition cost is unverified, hold the budget and resolve the missing evidence. If qualified economics support expansion, confirm budget headroom and test one increase within the approved cap after addressing material unresolved waste."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-57dmkmi9vmE"
@@ -54,7 +54,7 @@ preconditions:
   - "The budget constraint is evidenced and qualified economics support testing additional spend."
 exclusions:
   - "Address material irrelevant spend or verify unreliable outcomes before prescribing an increase. Route fixed-budget reallocation to Spend & optimization."
-proposed_effect: "Room to grow. Lost impression share alone does not quantify incremental qualified leads."
+proposed_effect: "To look into when holding budget to verify economics. Room to grow when an increase is justified. Use an incremental estimate only when adequately supported."
 risks:
   - "Marginal leads may cost more than historical leads."
 safeguards:
@@ -69,13 +69,14 @@ candidate_dependencies:
   - action_id: cand-tighten-wasteful-search-coverage
     when: "Address confirmed material irrelevant spend before an increase when it could resolve the budget pressure."
 app_answer:
-  insight: "Search is losing eligible impressions to budget and recent qualified results meet the business’s efficiency target."
-  action: "If incremental budget is authorized and there is no material unresolved waste, test a higher daily budget within the approved cap."
-  impact: "Room to grow. Lost impression share alone does not quantify incremental qualified leads."
+  insight: "State loss to budget alongside available rank loss, actual spend versus the dated budget and cost per verified outcome. Mark unknown budget history, conversion lag or lead quality where they change the decision."
+  action: "If measurement or acceptable acquisition cost is unverified, hold the budget and resolve the missing evidence. If qualified economics support expansion, confirm budget headroom and test one increase within the approved cap after addressing material unresolved waste."
+  impact: "To look into when holding budget to verify economics. Room to grow when an increase is justified. Use an incremental estimate only when adequately supported."
 production_change_reference: null
 review:
   reviewer: null
   reviewed_on: null
   decision: pending
   rationale: null
-revision_notes: []
+revision_notes:
+  - "Hue Therapy S05 aligned the impact label with the selected branch and added context for interpreting budget pressure."

@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: restore-brand-routing-proposal
-    statement: "Confirm the intended brand destination, then test the narrowest applicable brand exclusion or routing change across the affected campaigns."
+    statement: "Confirm the paid-brand policy and check organic visibility and competitor ads where available. If a separate paid-brand test is warranted, use exact brand keywords in a dedicated campaign for independent control and scope any non-brand exclusions to verified brand terms. Verify the destination can serve before changing non-brand routing."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-ngNw8xJ8Rq8"
@@ -31,12 +31,12 @@ claims:
         transcript_locator: "line 1, characters 17792–17819"
         relationship: "supports"
 required_inputs:
-  - "Brand policy and variants, query evidence, campaign roles, exclusions, intended brand destination and eligibility"
+  - "Brand policy and variants, query evidence, campaign roles, exclusions and match types, intended brand destination and eligibility, organic visibility and competitor ad presence where available"
 preconditions:
-  - "Brand traffic is verified, separation is intentional, and the intended destination is eligible."
+  - "Observed brand traffic is misrouted or available settings indicate a potential brand coverage gap. Require confirmed paid-brand intent and an eligible destination before changing routing."
 exclusions:
   - "Do not force separation where a joint campaign has a deliberate role. Avoid broad exclusions that capture generic demand or leave a brand coverage gap."
-proposed_effect: "Clearer acquisition reporting and spending control. Incremental growth is unconfirmed."
+proposed_effect: "To look into when brand intent is unresolved. A justified test can restore or separate paid coverage. Incremental enquiries depend on demand and organic overlap."
 risks:
   - "Exclusions can shift or suppress intended demand."
 safeguards:
@@ -47,17 +47,18 @@ unresolved_questions:
   - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
 candidate_dependencies:
   - action_id: cand-diagnose-limited-delivery
-    when: "Check destination eligibility when uncertain. Correct confirmed exclusion conflicts if they would leave intended brand demand unserved."
+    when: "Check destination eligibility when paid brand coverage is wanted and delivery is uncertain."
   - action_id: cand-correct-unintended-negative
-    when: undefined
+    when: "Paid brand coverage is wanted and a confirmed negative blocks the intended brand destination."
 app_answer:
-  insight: "Brand queries are reaching a campaign intended to acquire non-brand demand and affecting how its results are interpreted."
-  action: "Confirm the intended brand destination, then test the narrowest applicable brand exclusion or routing change across the affected campaigns."
-  impact: "Clearer acquisition reporting and spending control. Incremental growth is unconfirmed."
+  insight: "Name the observed brand query or exclusion, its scope, and whether an eligible brand destination exists. Explain the likely routing or coverage issue and identify any unknown match type."
+  action: "Confirm the paid-brand policy and check organic visibility and competitor ads where available. If a separate paid-brand test is warranted, use exact brand keywords in a dedicated campaign for independent control and scope any non-brand exclusions to verified brand terms. Verify the destination can serve before changing non-brand routing."
+  impact: "To look into when brand intent is unresolved. A justified test can restore or separate paid coverage. Incremental enquiries depend on demand and organic overlap."
 production_change_reference: null
 review:
   reviewer: null
   reviewed_on: null
   decision: pending
   rationale: null
-revision_notes: []
+revision_notes:
+  - "Hue Therapy S01 added a diagnostic branch for a potential brand coverage gap and separate conditions for destination eligibility and confirmed exclusion conflicts."

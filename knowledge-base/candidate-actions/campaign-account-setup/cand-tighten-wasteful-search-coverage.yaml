@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: tighten-wasteful-search-coverage-proposal
-    statement: "Add a narrowly scoped negative for the confirmed irrelevant cluster, then reassess coverage and budget pressure."
+    statement: "Confirm the cluster is outside intended demand. Use campaign-level phrase negatives for recurring unwanted wording when relevant variants are protected. Use exact for isolated queries and shared lists only when the exclusion applies across all affected campaigns. Validate relevant coverage and reassess budget pressure."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-paid-search-podcast-539"
@@ -51,14 +51,14 @@ risks:
 safeguards:
   - "Do not infer irrelevance solely from zero conversions, especially with sparse data or conversion lag."
 validation_plan:
-  - "Review subsequent query mix and spend and check for unintended loss of relevant coverage."
+  - "Before applying, check representative wanted and unwanted searches against the proposed negatives. After applying, review query mix and spend for intended coverage and reduced leakage."
 unresolved_questions:
   - "Confirm evidence availability and decision quality in the upcoming scenario walkthrough."
 candidate_dependencies:
   []
 app_answer:
-  insight: "Visible Search terms show spend on a coherent cluster of queries outside the business’s intended demand."
-  action: "Add a narrowly scoped negative for the confirmed irrelevant cluster, then reassess coverage and budget pressure."
+  insight: "Name the query variants, observed spend, and known negative match types and levels. Exact negatives at the ad group level can leave longer or differently worded searches eligible. Treat unverified intent and campaign-level match types as unknown."
+  action: "Confirm the cluster is outside intended demand. Use campaign-level phrase negatives for recurring unwanted wording when relevant variants are protected. Use exact for isolated queries and shared lists only when the exclusion applies across all affected campaigns. Validate relevant coverage and reassess budget pressure."
   impact: "Observed spend on the identified terms is addressable exposure. Actual savings or reallocation will depend on where future spend goes."
 production_change_reference: null
 review:
@@ -66,4 +66,5 @@ review:
   reviewed_on: null
   decision: pending
   rationale: null
-revision_notes: []
+revision_notes:
+  - "Hue Therapy S02 exposed the need to specify match type, scope and coverage checks for recurring unwanted query variants."

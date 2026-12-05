@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: adjust-binding-bid-constraint-proposal
-    statement: "Confirm the constraint is binding and check the business’s acceptable economics. Test one adjustment within those limits and define a rollback condition."
+    statement: "Check the campaign-level target, strategy status and verified outcome economics. If a binding target or cap is confirmed, test one adjustment against recent verified results and business limits. If no binding setting is confirmed, defer this action and establish comparable performance while the campaign is intended to run."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-57dmkmi9vmE"
@@ -59,8 +59,8 @@ candidate_dependencies:
   - action_id: cand-verify-conversion-signal
     when: "Verify the conversion signal before relying on CPA or ROAS."
 app_answer:
-  insight: "A bid cap, CPA target, or ROAS target appears to restrict delivery relative to recent comparable performance."
-  action: "Confirm the constraint is binding and check the business’s acceptable economics. Test one adjustment within those limits and define a rollback condition."
+  insight: "Show the current strategy and confirmed target or cap alongside qualified outcome volume, comparable performance and delivery interruptions. Mark missing campaign-level settings and bid-strategy status as unknown."
+  action: "Check the campaign-level target, strategy status and verified outcome economics. If a binding target or cap is confirmed, test one adjustment against recent verified results and business limits. If no binding setting is confirmed, defer this action and establish comparable performance while the campaign is intended to run."
   impact: "Room to grow if bidding is the constraint. Any change in acquisition cost or return must be measured."
 production_change_reference: null
 review:
@@ -68,4 +68,5 @@ review:
   reviewed_on: null
   decision: pending
   rationale: null
-revision_notes: []
+revision_notes:
+  - "Hue Therapy S06 clarified the difference between reviewing bidding readiness and adjusting a confirmed binding setting."

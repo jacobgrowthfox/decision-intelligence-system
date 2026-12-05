@@ -12,3 +12,5 @@ These ten research candidates are ready for a manual scenario walkthrough. See t
 - [Consolidate campaigns that share the same job](cand-consolidate-redundant-campaigns.yaml)
 - [Separate a segment that needs its own campaign-level control](cand-separate-for-business-control.yaml)
 - [Restore intended brand and non-brand routing](cand-restore-brand-routing.yaml)
+
+The [pilot dependency graph](dependencies.yaml) records conditional relationships for manual review.

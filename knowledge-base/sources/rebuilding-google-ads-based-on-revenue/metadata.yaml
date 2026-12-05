@@ -1,21 +1,20 @@
 schema_version: 1
 id: src-spotify-4i811LG46zvN3PP3BQivf1
 source_type: podcast
-episode: null
-title: Rebuilding Google Ads Based on Revenue
-title_provenance: Provisional descriptive label from opening transcript topic; official episode title
-  unknown.
+episode: 529
+title: Rebuilding Your Google Ads Based on Revenue (Episode 529)
+title_provenance: User-supplied publisher screenshot showing full episode heading.
 spotify_url: https://open.spotify.com/episode/4i811LG46zvN3PP3BQivf1
 link_relationship_provenance: User supplied this transcript in response to discussion of this Spotify
   episode; correspondence not independently verified.
 collection_status: collected_only
-series: Paid Search Podcast (inferred from conversation context and PSP reference; transcript renders
-  introduction as FateSearch podcast)
+series: The Paid Search Podcast | A Weekly Podcast About Google Ads and Online Marketing
 speakers:
-- name: Chris (likely Chris Schaeffer; not independently verified)
-  expertise_evidence: Introduces himself as Chris; closing transcript renders name as Chris Chaffer. Attribution
-    to Chris Schaeffer is contextual, not a verified exact transcript spelling.
-published_on: null
+- name: Chris Schaeffer
+  expertise_evidence: User-supplied screenshot names Chris Schaeffer in show description; transcript introduces
+    host as Chris and contains recognition errors. Expertise claims remain publisher statements, not independently
+    verified.
+published_on: '2026-09-06'
 captured_on: '2026-12-05'
 language: en
 transcript:
@@ -30,9 +29,17 @@ transcript:
     show title.
   - Timing and speaker attribution not independently verified against playback.
   - Official episode metadata and publisher page not available.
+  - Only one supplied time label (0:19); the full text cannot support exact timestamps for later passages
+    without additional timing evidence.
 metadata_gaps:
-- Official title, episode number, publication date, runtime, publisher page, exact speaker identity, and
-  transcript generation method unverified.
-independence_notes: Likely same host as src-paid-search-podcast-539 based on context; not independent
-  expert agreement.
-revision_notes: []
+- Publisher episode URL and transcript generation method unverified.
+independence_notes: Same host as src-paid-search-podcast-539 according to user-supplied screenshot; not
+  independent expert agreement.
+revision_notes:
+- '2026-12-05: Replaced provisional metadata with title, episode, date, runtime, series, and host shown
+  in user-supplied screenshot. Source ID and original transcript retained.'
+duration_seconds: 1872
+duration_display: '31:12'
+metadata_provenance: Title, episode 529, September 06, 2026 publication date, 31:12 player runtime, series
+  name, and host Chris Schaeffer are visible in the user-supplied screenshot; not independently fetched
+  from publisher.

@@ -59,6 +59,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [Rebuilding Your Google Ads Based on Revenue (Episode 529)](sources/rebuilding-google-ads-based-on-revenue/README.md) — collected only; transcript with one opening timestamp, Spotify link, and episode metadata from user-supplied screenshot.
 
+- [How To Optimise Your Google Ads Search Campaigns in 2026](sources/how-to-optimise-your-google-ads-search-campaigns-in-2026/README.md) — collected only; timestamped transcript and seven auto-generated chapter markers.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

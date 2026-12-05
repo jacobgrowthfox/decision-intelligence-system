@@ -10,7 +10,7 @@ speakers:
   expertise_evidence: Self-identifies as Julius from Analytics Mania at 00:24:29–00:24:30 in supplied
     transcript; independently unverified.
 channel: Analytics Mania (transcript self-identification; official channel not independently verified)
-published_on: null
+published_on: '2026-01-27'
 captured_on: '2026-12-05'
 language: en
 transcript:
@@ -24,8 +24,12 @@ transcript:
   - Original wording and timing preserved; not independently verified against playback.
   - Visual tag configuration, linked resources, and platform claims have not been independently checked.
 metadata_gaps:
-- Exact publication date, surname, official channel, and transcript generation method unverified.
-- 2026 title wording does not establish an exact publication date or verify current platform behavior.
+- Surname, official channel, and transcript generation method unverified.
+- Year in title is framing, not independent evidence that platform advice is current.
 independence_notes: Different self-identified speaker and organization from earlier sources; affiliations
   and independence not independently investigated.
-revision_notes: []
+revision_notes:
+- '2026-12-05: Recorded user-supplied publication date and provenance; formal knowledge extraction remains
+  deferred.'
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day

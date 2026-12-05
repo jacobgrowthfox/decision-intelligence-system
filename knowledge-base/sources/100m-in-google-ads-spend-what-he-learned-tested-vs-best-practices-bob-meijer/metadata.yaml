@@ -15,7 +15,7 @@ speakers:
   expertise_evidence: Transcript opens with Masters of Search talk; host identity unverified.
 channel: null
 series: Masters of Search (as introduced in supplied transcript)
-published_on: null
+published_on: '2025-08-15'
 captured_on: '2026-12-04'
 language: en
 transcript:
@@ -33,8 +33,11 @@ transcript:
   - Reported spend, results, awards, and testing claims are attributed statements, not independently verified
     evidence.
 metadata_gaps:
-- Official channel, publication date, host identity, participant identities, and transcript generation
-  method unverified.
+- Official channel, host identity, participant identities, and transcript generation method unverified.
 independence_notes: Adds a differently named guest from earlier sources; affiliations and source independence
   have not been independently investigated.
-revision_notes: []
+revision_notes:
+- '2026-12-05: Recorded user-supplied publication date and provenance; formal knowledge extraction remains
+  deferred.'
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day

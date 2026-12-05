@@ -9,7 +9,7 @@ speakers:
   expertise_evidence: Transcript self-identifies as Austin, references Grow My Ads and claims over ten
     years managing budgets; independently unverified.
 channel: null
-published_on: null
+published_on: '2025-07-28'
 captured_on: '2026-12-04'
 language: en
 transcript:
@@ -23,6 +23,10 @@ transcript:
   - Client account names and some visual evidence are unavailable; outcomes are speaker reports, not independently
     measured results.
 metadata_gaps:
-- Official channel identity, surname, publication date, and transcript generation method unverified.
+- Official channel identity, surname, transcript generation method unverified.
 independence_notes: One video and one apparent speaker; chapter repetitions are not independent sources.
-revision_notes: []
+revision_notes:
+- '2026-12-05: Recorded user-supplied publication date and provenance; formal knowledge extraction remains
+  deferred.'
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day

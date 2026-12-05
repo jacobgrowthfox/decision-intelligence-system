@@ -10,11 +10,12 @@ speakers:
   expertise_evidence: Introduces himself as Austin from Grow My Ads in the supplied transcript; independently
     unverified.
 channel: Grow My Ads (transcript self-identification; official channel not independently verified)
-published_on: null
+published_on: '2023-10-13'
 captured_on: '2026-12-04'
 language: en
 age_note:
-  description: Approximately three years old, as reported by the user at collection time.
+  description: Approximately three years old, as reported by the user at collection time. Exact publication
+    date subsequently supplied as 2023-10-13.
   reported_on: '2026-12-04'
   provenance: User-provided approximate age; exact publication date unverified.
 freshness_review:
@@ -34,11 +35,13 @@ transcript:
   - Referenced free cheat sheet and visual account evidence were not supplied or retrieved.
   - Original untimed transcript retained; a separately supplied timestamped version is available.
 metadata_gaps:
-- Exact publication date, surname, official channel, and transcript generation method unverified.
+- Surname, official channel, and transcript generation method unverified.
 independence_notes: Same self-identified first name and organization as source src-PPDBldQMWc0; do not
   count as an independent expert without further verification.
 revision_notes:
 - Added user-supplied timestamped transcript and 13 chapter anchors; original untimed transcript preserved.
+- '2026-12-05: Recorded user-supplied publication date and provenance; formal knowledge extraction remains
+  deferred.'
 timestamped_transcript:
   path: knowledge-base/sources/google-ads-bidding-strategies-the-only-guide-youll-ever-need-with-free-cheat-sheet/transcript-timestamped.txt
   method: separately supplied timestamped transcript
@@ -50,3 +53,5 @@ timestamped_transcript:
   limitations:
   - Timing and wording not independently verified against playback.
   - Timestamped and untimed versions preserved separately; equivalence not assumed.
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day

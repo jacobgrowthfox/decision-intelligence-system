@@ -8,3 +8,7 @@
 - `extraction-summary.md`: scope, findings, and review limitations.
 
 Scenario, hypothesis, and candidate files reside in their respective knowledge-base directories and retain original-source excerpts and transcript character locators. The title-based folder is a human-readable location; the video-based source ID remains stable.
+
+## Publication date
+
+2025-07-28 — supplied by the user on 2026-12-05. See `metadata.yaml` for provenance.

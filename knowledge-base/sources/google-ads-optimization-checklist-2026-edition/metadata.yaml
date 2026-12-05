@@ -7,7 +7,7 @@ title_provenance: Supplied by user; not independently verified.
 collection_status: collected_only
 speakers: []
 channel: null
-published_on: null
+published_on: '2025-09-04'
 captured_on: '2026-12-04'
 language: en
 transcript:
@@ -22,7 +22,11 @@ transcript:
   - No separate chapter overview supplied.
   - Referenced resources and visual evidence were not supplied or retrieved.
 metadata_gaps:
-- Speaker identity, official channel, publication date, and transcript generation method unverified.
-- 2026 Edition is part of the supplied title, not a verified publication date.
+- Speaker identity, official channel, transcript generation method unverified.
+- Year in title is framing, not independent evidence that platform advice is current.
 independence_notes: Speaker identity and independence from other collected sources have not been established.
-revision_notes: []
+revision_notes:
+- '2026-12-05: Recorded user-supplied publication date and provenance; formal knowledge extraction remains
+  deferred.'
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day

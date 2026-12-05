@@ -10,7 +10,7 @@ speakers:
   expertise_evidence: Self-identifies as Aaron Young from Define Digital Academy at the end of the supplied
     transcript; independently unverified.
 channel: Define Digital Academy (transcript self-identification; official channel not independently verified)
-published_on: null
+published_on: '2026-07-13'
 captured_on: '2026-12-04'
 language: en
 transcript:
@@ -25,8 +25,12 @@ transcript:
   - No separate chapter overview supplied.
   - Referenced checklist, tools, linked videos, and visual account evidence were not supplied or retrieved.
 metadata_gaps:
-- Exact publication date, official channel, and transcript generation method unverified.
-- Updated for 2026 is supplied title wording, not a verified publication date or freshness assessment.
+- Official channel, and transcript generation method unverified.
+- Year in title is framing, not independent evidence that platform advice is current.
 independence_notes: Same self-identified speaker and organization as src-F4RMNthmyLk; these videos do
   not represent independent expert agreement.
-revision_notes: []
+revision_notes:
+- '2026-12-05: Recorded user-supplied publication date and provenance; formal knowledge extraction remains
+  deferred.'
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day

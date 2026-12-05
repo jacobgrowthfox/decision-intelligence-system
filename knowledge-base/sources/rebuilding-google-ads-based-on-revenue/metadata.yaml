@@ -1,0 +1,38 @@
+schema_version: 1
+id: src-spotify-4i811LG46zvN3PP3BQivf1
+source_type: podcast
+episode: null
+title: Rebuilding Google Ads Based on Revenue
+title_provenance: Provisional descriptive label from opening transcript topic; official episode title
+  unknown.
+spotify_url: https://open.spotify.com/episode/4i811LG46zvN3PP3BQivf1
+link_relationship_provenance: User supplied this transcript in response to discussion of this Spotify
+  episode; correspondence not independently verified.
+collection_status: collected_only
+series: Paid Search Podcast (inferred from conversation context and PSP reference; transcript renders
+  introduction as FateSearch podcast)
+speakers:
+- name: Chris (likely Chris Schaeffer; not independently verified)
+  expertise_evidence: Introduces himself as Chris; closing transcript renders name as Chris Chaffer. Attribution
+    to Chris Schaeffer is contextual, not a verified exact transcript spelling.
+published_on: null
+captured_on: '2026-12-05'
+language: en
+transcript:
+  path: knowledge-base/sources/rebuilding-google-ads-based-on-revenue/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: SPEAKER_nn M:SS
+  timestamp_count: 1
+  sha256: 780d05daebcd2a4daf209f6f8ca438757bc305a2f0e8a67e6ee3e4bdf4d9093e
+  limitations:
+  - Original wording and labels preserved unchanged, including apparent recognition errors in names and
+    show title.
+  - Timing and speaker attribution not independently verified against playback.
+  - Official episode metadata and publisher page not available.
+metadata_gaps:
+- Official title, episode number, publication date, runtime, publisher page, exact speaker identity, and
+  transcript generation method unverified.
+independence_notes: Likely same host as src-paid-search-podcast-539 based on context; not independent
+  expert agreement.
+revision_notes: []

@@ -57,6 +57,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [Paid Search Podcast 539: Before You Overhaul Google Ads, Try These Small Changes](sources/episode-539-before-you-overhaul-google-ads-try-these-small-changes/README.md) — collected only; timestamped transcript, publisher and Spotify links; title inferred from publisher URL.
 
+- [Rebuilding Google Ads Based on Revenue](sources/rebuilding-google-ads-based-on-revenue/README.md) — provisional title; collected only, timestamped podcast transcript and Spotify link; official title and episode number unknown.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

@@ -1,0 +1,35 @@
+schema_version: 1
+id: src-ngNw8xJ8Rq8
+video_id: ngNw8xJ8Rq8
+video_url: https://www.youtube.com/watch?v=ngNw8xJ8Rq8
+title: The RIGHT Way to Optimize Google Search Ads Campaigns | Step-by-Step Tutorial
+title_provenance: Supplied by user.
+collection_status: collected_only
+speakers:
+- name: Austin (surname unverified)
+  expertise_evidence: Introduces himself as Austin from Grow My Ads in supplied transcript.
+channel: Grow My Ads (transcript self-identification)
+published_on: '2024-04-29'
+publication_date_provenance: User-supplied YouTube screenshot shows Apr 29, 2024;
+  not independently fetched.
+captured_on: '2026-12-05'
+language: en
+transcript:
+  path: knowledge-base/sources/the-right-way-to-optimize-google-search-ads-campaigns-step-by-step-tutorial/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 1079
+  sha256: e481b8786a359b75debad0676cee05daf9b20d7f8ff76badb7a607f1db37c568
+  limitations:
+  - Original wording and timing preserved; not independently checked against playback.
+freshness_review:
+  status: required_before_knowledge_validation
+  reason: Published in 2024. Current platform settings, bidding behavior, match types,
+    and numeric heuristics require verification. General diagnostic reasoning may
+    remain useful; no current-platform validation performed.
+metadata_gaps:
+- Official channel, surname, and transcript generation method unverified.
+independence_notes: Same self-identified speaker and organization as earlier Grow
+  My Ads sources; not independent expert agreement.
+revision_notes: []

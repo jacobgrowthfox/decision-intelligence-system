@@ -1,0 +1,1079 @@
+[00:00:00] Hey, this is Austin from Grow My Ads,
+[00:00:01] and in today's video, I am giving you a
+[00:00:04] complete step-by-step breakdown on how
+[00:00:07] to optimize search campaigns in Google
+[00:00:09] Ads. Everything from campaign structure
+[00:00:12] to settings to ad group structures to
+[00:00:15] keywords to the negative keywords to the
+[00:00:18] ads ad assets to the bidding strategies
+[00:00:21] all the way through to auction insights.
+[00:00:23] knowing and seeing what your competitors
+[00:00:26] are doing in your space and how to make
+[00:00:28] moves against it. All of that in this
+[00:00:31] video. Make sure to watch the entire
+[00:00:34] video. Lots of golden nuggets throughout
+[00:00:35] it. This is everything that we do here
+[00:00:38] at Grow My Ads to move the needle on
+[00:00:41] search campaigns. So, I hope you get
+[00:00:43] great value from this. I hope you make a
+[00:00:44] lot of money putting some of these
+[00:00:47] recommendations in practice to your
+[00:00:48] account. And I'm excited to share this
+[00:00:50] with you. So, let's dive in.
+[00:00:54] [Music]
+[00:00:56] All right. So, with optimization,
+[00:01:00] we start with fundamentals. Okay. So, a
+[00:01:04] lot of people, you know, they they're
+[00:01:05] like, "How do I optimize my search
+[00:01:06] campaigns?" And they they get into the
+[00:01:08] weeds on all this stuff, and I'm like,
+[00:01:09] "Hold on, you got to take a step back.
+[00:01:11] So, what what are you actually trying to
+[00:01:13] do, right?" Well, optimization at the
+[00:01:16] end of the day, you are always trying to
+[00:01:18] do the following. More good, less bad.
+[00:01:21] That's it. It's super simple. All you're
+[00:01:23] trying to do is analyze data, figure out
+[00:01:26] what what's working and providing money
+[00:01:28] and making money at a ROI that we're
+[00:01:30] trying to go after or a goal that we're
+[00:01:33] trying to go after and what's not and
+[00:01:35] how do I fix the bad and how do I get
+[00:01:40] more of the good? And if you can't fix
+[00:01:42] the bad, how do I just get rid of the
+[00:01:44] bad? Right? That's optimization. That's
+[00:01:46] all you're doing. And then you're also
+[00:01:48] looking at how to continue to forever
+[00:01:50] grow if possible. So this is a forever
+[00:01:54] game that you're playing and that's why
+[00:01:56] you know you're not just autopilotating
+[00:01:58] these campaigns because eventually one
+[00:02:00] day something will disrupt it and then
+[00:02:02] you're back to square one. So the game
+[00:02:05] of optimization never truly ends
+[00:02:08] unfortunately. But how to go about
+[00:02:10] optimizing a search campaign? You need a
+[00:02:13] framework to work from and a lot of
+[00:02:14] people don't seem to have that. A lot of
+[00:02:16] people are just diving in randomly to
+[00:02:17] campaigns and clicking buttons and they
+[00:02:20] have, you know, no idea what they're
+[00:02:21] even doing. And so, I hope in this
+[00:02:23] video, you're going to at least have
+[00:02:26] some clarity on how to actually start
+[00:02:28] looking at your search campaigns
+[00:02:30] holistically and then be able to start
+[00:02:33] optimizing
+[00:02:34] within a framework that I'm going to
+[00:02:36] share with you here. So, search
+[00:02:38] campaigns
+[00:02:40] are composed of the following campaign,
+[00:02:43] right? Then the settings within those
+[00:02:45] campaigns. Inside of your campaign,
+[00:02:48] you're going to have ad groups. Inside
+[00:02:49] of ad groups, you're going to have
+[00:02:50] keywords. And inside of those ad groups,
+[00:02:53] you're also going to have ads, right?
+[00:02:55] It's super super simple when you break
+[00:02:57] it down like this. So to start actually
+[00:03:00] optimizing, what we do is work top down.
+[00:03:02] So let's start with campaign structure.
+[00:03:05] The key to structure
+[00:03:08] is to consolidate as much as possible
+[00:03:10] when it makes sense. So years ago, I've
+[00:03:15] been in this game too long, but I used
+[00:03:16] to love
+[00:03:18] SCAGs, single keyword ad groups. I used
+[00:03:22] to love alpha beta method. That's
+[00:03:24] segmenting campaigns by a top performing
+[00:03:27] exact match keywords, and then you had a
+[00:03:29] beta campaign that you were kind of
+[00:03:31] using to mine keyword data, and then you
+[00:03:33] would move exact matches up to the alpha
+[00:03:36] campaign. Those were the glory days. In
+[00:03:38] fact, my favorite time of optimizing
+[00:03:40] Google Ads campaigns. It's it's you
+[00:03:42] would think AI and smart bidding and
+[00:03:44] machine learning made this easier. It
+[00:03:46] didn't. It's just it's actually it's
+[00:03:48] it's so much harder today than what it
+[00:03:50] was even just 2 3 5 years ago because
+[00:03:54] we've lost so much control. And Google
+[00:03:56] is a forever giant greedy organization
+[00:03:59] that's just always trying to continue to
+[00:04:01] make more money from their ads. And a
+[00:04:04] lot of what they've done, unfortunately,
+[00:04:06] has pulled the that control from you and
+[00:04:08] has made it really hard to steer the
+[00:04:11] ship and and sort of make these big
+[00:04:14] gains that we used to be able to make
+[00:04:15] back with SCAGs and alpha beta method.
+[00:04:18] Now, there's still lots that can be
+[00:04:20] done, which is what we're going to talk
+[00:04:21] about in this video on how to optimize
+[00:04:23] these search campaigns. But what no
+[00:04:25] longer works is, you know, scaggs, the
+[00:04:27] alpha beta, which my was my old favorite
+[00:04:29] and I loved segmenting by match types or
+[00:04:32] devices or any of that. What works today
+[00:04:34] is consolidating as much as possible,
+[00:04:38] getting as much data points within a
+[00:04:40] campaign that make sense and allowing
+[00:04:44] the machine learning to really work from
+[00:04:46] that. Now, what does that look like? So,
+[00:04:49] what when can it make sense to actually
+[00:04:51] segment campaigns, right? Brand versus
+[00:04:54] non-brand always. I've done a bazillion
+[00:04:56] audits and I can't tell you how many
+[00:04:58] today I still see where brand terms are
+[00:05:01] showing in their non-brand campaigns.
+[00:05:03] You don't want that. Brand is going to
+[00:05:05] behave completely different. You want
+[00:05:06] your ad messaging to be completely
+[00:05:08] different to someone who's searching for
+[00:05:09] your brand. So brand campaign, non-brand
+[00:05:13] campaign, never mix these two. These
+[00:05:15] should always be segmented. Location.
+[00:05:19] I've done audits where people just throw
+[00:05:21] in like five different countries into a
+[00:05:23] campaign and and not my favorite
+[00:05:25] strategy. Technically, the smart bidding
+[00:05:28] machine learning should know how to
+[00:05:30] adjust based off that. I don't like it.
+[00:05:32] Locations are especially international.
+[00:05:34] They're going to have different time
+[00:05:36] zones and the audience is just going to
+[00:05:38] be completely different. So, there's
+[00:05:40] scenarios there. All right, we got to
+[00:05:42] segment our campaigns by different
+[00:05:44] locations. Most of the campaigns that we
+[00:05:47] run for our clients, you would see if if
+[00:05:49] they're running international campaigns,
+[00:05:50] those international campaigns are
+[00:05:52] segmented away from what we're doing uh
+[00:05:54] in the US. In some cases, we do mix
+[00:05:58] Canada and the US depending on what the
+[00:06:00] data shows. Um but a lot of times we're
+[00:06:03] doing segmentation there. Categories.
+[00:06:05] All right. If I'm Best Buy and I sell
+[00:06:09] TVs, but I also sell video games, it
+[00:06:11] probably doesn't make sense to mix TV
+[00:06:16] keywords and ad groups in with video
+[00:06:18] game keyword and ad groups. More than
+[00:06:20] likely, CPCs are going to be different.
+[00:06:24] The cost of these products are going to
+[00:06:26] be different. You know, a TV could be in
+[00:06:28] the thousands. A video game is like 70
+[00:06:32] bucks, 50 bucks, whatever it is today.
+[00:06:35] So, totally different products there.
+[00:06:38] We're going to want those categories
+[00:06:39] segmented out. Does it make sense to mix
+[00:06:42] those? And then different goals. In some
+[00:06:44] some scenarios, you're going to have
+[00:06:46] products that might have higher margin.
+[00:06:48] All right. Well, we're going to operate
+[00:06:50] these with different goals in mind. So,
+[00:06:52] we would have a campaign structure
+[00:06:54] splitting that out. So, consolidation is
+[00:06:57] key today. However, you still need to do
+[00:07:00] that in a way that makes sense
+[00:07:04] strategically. So, you still need to
+[00:07:06] segment, but when it makes sense. So,
+[00:07:10] what I'm to give you an example of what
+[00:07:12] would it make sense is if you had TV
+[00:07:16] campaign, but you did that you segmented
+[00:07:18] that by multiple TV campaigns. So maybe
+[00:07:22] you're like, well, we have a 50-in TV
+[00:07:24] campaign, a 65-in TV campaign, 75. That
+[00:07:28] would not make sense. Those you would
+[00:07:30] want to consolidate into one campaign.
+[00:07:33] So, just know, don't I'm not telling you
+[00:07:36] to go consolidate your entire account
+[00:07:37] into one campaign. Absolutely not. What
+[00:07:39] I am saying though is look through your
+[00:07:41] structure and find examples of where it
+[00:07:45] might make sense to consolidate some of
+[00:07:49] your efforts into one campaign. So
+[00:07:52] here's an example of what I mean where
+[00:07:54] you could consolidate. Now I happen to
+[00:07:57] know this account very well. So the
+[00:08:00] reason this deep seat sectional campaign
+[00:08:03] is segmented there is a reason behind
+[00:08:05] it. However, if there wasn't that unique
+[00:08:07] reason behind it, this is a scenario
+[00:08:11] that you could lump deepseat sectional
+[00:08:14] into your main sectionals campaign. The
+[00:08:18] price point is very similar. It's very
+[00:08:20] similar terms and the goal is the same.
+[00:08:24] So, it doesn't really make sense to have
+[00:08:27] it segmented out on its own. it actually
+[00:08:29] more than likely would perform better
+[00:08:32] lumped into the main sectionals
+[00:08:34] campaign. Now, if this were an Ottomans
+[00:08:39] campaign, that's different. Ottomans
+[00:08:41] have different price points, different
+[00:08:43] keywords, etc. So, that's fine to have
+[00:08:46] segmented, but for this main sectionals
+[00:08:49] campaign, this is a sectional. It's just
+[00:08:51] a type of sectional. So, it's got a
+[00:08:53] different theme to it, which I'll talk
+[00:08:55] about when we get into the ad group
+[00:08:56] section. But here, ideally, you would
+[00:08:59] actually just run deep seat sectionals
+[00:09:01] as ad groups inside of your main
+[00:09:04] sectionals campaign, which gives more
+[00:09:06] data consolidated into one campaign.
+[00:09:10] Now, again, I know what's going on in
+[00:09:12] this case, so there's a reason behind
+[00:09:14] it, but in most cases, it would be good
+[00:09:16] to consolidate. Okay, campaign settings.
+[00:09:19] So, this is honestly the first place to
+[00:09:22] check when optimizing campaigns is check
+[00:09:25] the settings first. Is there any major
+[00:09:28] issue within the settings that could
+[00:09:30] actually just be killing the campaign
+[00:09:31] completely? So, always check the
+[00:09:33] settings. I have a full list here of
+[00:09:35] settings to check, but I'm going to hop
+[00:09:37] into a real campaign and go one by one
+[00:09:39] through them. Okay, I'm in an actual
+[00:09:42] campaign. I'm in the settings and I'm
+[00:09:46] just going to check. All right, what are
+[00:09:47] the main settings? Are they correct? So,
+[00:09:49] number one, goals. I've seen in many
+[00:09:53] cases where the goal is completely
+[00:09:56] different than what they actually want
+[00:09:58] to go after. So they accidentally put in
+[00:10:01] other conversion goals that were
+[00:10:04] tracking that they had no idea that
+[00:10:06] results in double tracking or incorrect
+[00:10:09] tracking. So then you can't nothing else
+[00:10:12] matters if you have the incorrect
+[00:10:14] conversion set to your campaign.
+[00:10:17] bidding, keywords, none of it even
+[00:10:19] matters anymore because you're operating
+[00:10:21] that campaign off of inaccurate
+[00:10:25] conversion data. So, in this case, this
+[00:10:27] is an e-commerce business. We're just
+[00:10:29] going after purchases and that's all we
+[00:10:30] want is purchases. So, this looks clean
+[00:10:33] to me. I do see a lot of cases people
+[00:10:35] accidentally go to use campaign specific
+[00:10:37] and they'll create specific campaign
+[00:10:39] goals and that's where they forget that
+[00:10:42] they did that and then they'll build new
+[00:10:44] campaigns with different conversion
+[00:10:46] goals and and then it gets really messy.
+[00:10:48] So, always make sure you know, am I
+[00:10:50] going after the correct conversions? For
+[00:10:52] e-commerce, usually that's purchases and
+[00:10:55] phone calls. For lead generation,
+[00:10:57] usually that's form fills and phone
+[00:10:59] calls. Not saying that's the only
+[00:11:01] conversions that ever exist. Obviously,
+[00:11:02] there's more, but usually those are the
+[00:11:04] main macros. Customer acquisition. I
+[00:11:06] don't normally I don't have this in my
+[00:11:08] sheet cuz I didn't really want to
+[00:11:10] confuse anyone. Here, though, you can
+[00:11:12] click optimize campaign for acquiring
+[00:11:14] new customers. All this does though is
+[00:11:17] sort of inflates. So if you assign a
+[00:11:20] value to this, this would inflate the
+[00:11:23] actual conversion value here. This is
+[00:11:26] not something I normally use on our
+[00:11:27] search campaigns and then only bid for
+[00:11:30] new customers. Again, this isn't usually
+[00:11:32] something I'm running for the most part
+[00:11:34] in my search campaigns. People may ask,
+[00:11:36] well, why not? Because if someone is
+[00:11:39] typing in a non-brand term, so this is
+[00:11:41] for sectionals. If they're typing in
+[00:11:42] sectional sofa and let's say they were
+[00:11:46] an existing customer or let's say they
+[00:11:48] were they visited our our website
+[00:11:50] before. Well, they're on Google
+[00:11:53] searching for my product, but they're
+[00:11:55] not coming and buying from me right now.
+[00:11:57] In that moment, they're searching for
+[00:11:59] sectional sofas again. I want to get
+[00:12:01] back in front of their face. So, yeah, I
+[00:12:04] don't care. I I I just I want to I want
+[00:12:07] to sell them a sectional. Why are they
+[00:12:09] searching for a sectional? So, I don't
+[00:12:12] there's a there is a strategy for this
+[00:12:14] customer acquisition goal. In most of my
+[00:12:15] search campaigns, I'm not running it.
+[00:12:17] So, you can just ignore that setting for
+[00:12:19] now. And most people who run this
+[00:12:21] customer acquisition setting usually run
+[00:12:23] it incorrectly. They start bidding
+[00:12:25] higher. They edit the value to be
+[00:12:27] extremely high and then forget. And then
+[00:12:30] it's like, well, hey, no wonder your
+[00:12:32] back-end revenue numbers don't match
+[00:12:33] your Google Ads numbers. you gave new
+[00:12:36] customer acquisition revenue, you know,
+[00:12:38] $1,000 more in value. So, I don't want
+[00:12:41] to go too in the weeds on it. Just skip
+[00:12:43] it. You can just skip that part for now
+[00:12:46] and not worry about it. But I I can tell
+[00:12:48] you in almost 90% plus of our search
+[00:12:52] campaigns, you will not see us utilizing
+[00:12:54] this setting. Marketing objective. This
+[00:12:57] is just when you're building the
+[00:12:58] campaign. This this means nothing. So,
+[00:13:00] don't even worry about that. And then I
+[00:13:02] have, you know, in in our creating a
+[00:13:04] search campaign video, which will be in
+[00:13:07] the description below. I go through a
+[00:13:09] lot of this too. Networks. This is one
+[00:13:12] you should always make sure display is
+[00:13:14] not on search. You never want display on
+[00:13:17] search. It behaves totally differently.
+[00:13:19] And then search partners. You want to
+[00:13:21] check the performance of search
+[00:13:23] partners. Where would you actually check
+[00:13:25] search partner performance? So I'm at
+[00:13:27] the campaign level inside of the
+[00:13:30] account. and you go to segment and then
+[00:13:31] you just hit network with search
+[00:13:33] partners. So here's an account that's
+[00:13:34] actually running display network and
+[00:13:36] search partners. Look at this. So here's
+[00:13:39] a a search campaign.
+[00:13:42] It has had one conversion
+[00:13:45] for $850 CPA. Google search 33.52
+[00:13:51] conversions at a $154
+[00:13:55] CPA.
+[00:13:56] Okay, I would probably go ahead and
+[00:13:59] chalk this up as search partners does
+[00:14:01] not work very well. So, I would turn
+[00:14:03] search partners off. Now, search
+[00:14:04] partners can work. So, it either works
+[00:14:07] and it's great or it doesn't work and it
+[00:14:09] get rid of it. That's it. You don't have
+[00:14:11] to go any more complex than that. It
+[00:14:13] either works and you're happy with the
+[00:14:15] results or it doesn't and you turn it
+[00:14:17] off. And then in this campaign, they
+[00:14:18] have display network on. Again, I never
+[00:14:21] recommend this. I hate that Google did
+[00:14:22] that. I think it was a money grab by
+[00:14:24] them. All right, location settings. This
+[00:14:26] is where you would be targeting. Only
+[00:14:28] thing here I I always
+[00:14:31] make sure people have set is this target
+[00:14:34] setting. So if hit location options, do
+[00:14:36] not run presence or interest. This will
+[00:14:39] fire. I have seen, you know, traffic
+[00:14:42] from other countries populate even
+[00:14:44] though you're only targeting the United
+[00:14:46] States. So to help control that, just
+[00:14:48] have your target settings set to
+[00:14:50] presence. So these are people in that
+[00:14:52] location.
+[00:14:54] Someone could show interest in Google's
+[00:14:56] eyes but live in, you know, Ireland. You
+[00:15:00] may not serve or ship to Ireland,
+[00:15:03] though. And so, you don't want to rely
+[00:15:04] on what Google thinks someone's interest
+[00:15:07] is. You want to control that a bit. So,
+[00:15:10] this will help make sure you don't get
+[00:15:12] too much out of area traffic. And so, I
+[00:15:16] always always have this presence target
+[00:15:18] setting set up. All right. Then you have
+[00:15:21] budget. So budget could be its own
+[00:15:24] entire video which I don't have one on
+[00:15:26] yet. But what you want to make sure if
+[00:15:30] you are looking at an account and there
+[00:15:32] is a campaign that is limited by budget
+[00:15:34] but is performing the highest
+[00:15:38] then why not allocate more to that
+[00:15:41] campaign? I see it time and time again.
+[00:15:44] So it's like hey you spent only 50% of
+[00:15:48] your budget to this campaign which is
+[00:15:50] limited by budget and it generated more
+[00:15:54] than 80% of your conversions. Why not
+[00:15:59] take some money away from the other
+[00:16:01] campaigns that are lower performing
+[00:16:03] reallocate that budget to the high
+[00:16:05] performing campaign and continue to
+[00:16:08] maximize your results from the high
+[00:16:10] performing campaign or campaigns. In
+[00:16:13] some cases, they might have reasons why.
+[00:16:17] In many cases, they're like, "Oh, we
+[00:16:20] never thought of that." It's just proper
+[00:16:23] budget allocation. I will have a future
+[00:16:25] video potentially on proper budget
+[00:16:27] allocation. But for now, all you have to
+[00:16:29] think is, is this campaign performing
+[00:16:32] well? Is it limited by budget? Why am I
+[00:16:35] not giving it more budget if it's
+[00:16:37] performing well, hitting my goal, and
+[00:16:39] I'm limited? That's all you need to
+[00:16:41] think about is can I give this more
+[00:16:43] fuel? Why am I not giving it more fuel?
+[00:16:46] All right, we've got bidding. Then I
+[00:16:48] have bidding for I have bidding last.
+[00:16:50] I'll tell you why, but we got to get
+[00:16:52] through the other sections first. But I
+[00:16:54] do have a whole thing on bidding. All
+[00:16:55] right, another thing to check ad
+[00:16:57] schedule. Now, in this campaign, we're
+[00:17:00] running 24/7.
+[00:17:02] However, there are times I've audited
+[00:17:05] accounts and their hours of operation
+[00:17:08] are from 9:00 to 5:00 Eastern time
+[00:17:12] and their hours of their campaigns are
+[00:17:16] not 9 to5 and they're going for phone
+[00:17:19] calls. So, I'm like, well, do you have,
+[00:17:20] you know, customer service reps or a
+[00:17:22] call center that's 247? No, we don't.
+[00:17:25] Then why would you run ads for a call
+[00:17:28] conversion when no one's there to pick
+[00:17:30] the phone up? So they obviously they fix
+[00:17:34] that, but ad schedule always make sure
+[00:17:36] it makes sense. For e-commerce, usually
+[00:17:38] 24 hours is fine. Every once in a while
+[00:17:41] you'll find, you know, hey, super late
+[00:17:44] at night doesn't do well or something. I
+[00:17:47] normally at this point let smart bidding
+[00:17:48] just work that. There are rare cases
+[00:17:51] though that I I will go in if I just see
+[00:17:53] complete outliers in the data, I will
+[00:17:56] actually set an ad schedule then for an
+[00:17:57] e-commerce business. For the most part,
+[00:17:59] smart bidding is really good though
+[00:18:01] working with all of those hours. So, I
+[00:18:03] just let it open up 247. I want to make
+[00:18:05] money 247, so I want to run ads 247. If
+[00:18:09] you're a local service- based business
+[00:18:11] though, the ad schedule can be more
+[00:18:14] important to you. Ideally, you can run
+[00:18:16] 24/7, but if you if you don't have form
+[00:18:18] fills, so if no one can actually fill a
+[00:18:20] form out and you're only going after
+[00:18:21] phone calls, then you have to make sure
+[00:18:23] if someone calls, you can actually pick
+[00:18:24] that call up because then there's like a
+[00:18:26] 90% chance you're not going to get the
+[00:18:27] business if you don't actually pick the
+[00:18:29] call up. The other thing, let's say you
+[00:18:31] run form fills and do calls. If you go
+[00:18:35] into your ad assets and you go to your
+[00:18:38] call extension, now in this account, we
+[00:18:40] don't run a call extension, but if you
+[00:18:43] were running phone calls and that was
+[00:18:45] important to you, so the mobile call
+[00:18:47] extension, what a lot of people forget
+[00:18:49] about is if you go to advanced options,
+[00:18:51] you can choose when this shows. So, I've
+[00:18:54] done a lot of audits for local
+[00:18:55] service-based businesses. They're like,
+[00:18:57] "Well, we run ads 24/7 because we get
+[00:18:59] form fills." But I'm like, "Yeah, but
+[00:19:01] you're also running your phone number
+[00:19:04] call extension 24/7. That doesn't make
+[00:19:07] any sense, does it?" So, run this to
+[00:19:11] what your hours of operation are where
+[00:19:14] you could actually pick the phone call
+[00:19:16] up. And no one seems to realize that
+[00:19:18] this is even a setting. So, here you go.
+[00:19:20] Here's a little golden nugget. So, if
+[00:19:22] you're only open 9 to 5:00 p.m. and you
+[00:19:26] can only answer calls 9:00 to 5:00 p.m.,
+[00:19:28] you don't want this call click to call
+[00:19:30] ad extension showing
+[00:19:33] any other time from 9:00 to 5:00. So,
+[00:19:36] always always check that and your ad
+[00:19:40] schedule. Okay. Devices, always just
+[00:19:43] check device performance. If you're
+[00:19:45] running smart bidding, then most smart
+[00:19:48] bidding will take care of the device bit
+[00:19:50] adjustment. So you don't actually have
+[00:19:51] to come in here and bid adjust. You'll
+[00:19:53] notice in this account I have tablets
+[00:19:55] 100% excluded. Historically tablets just
+[00:19:58] did absolutely nothing. Again, some
+[00:20:00] people like, well, smart bidding will
+[00:20:01] figure that out and take care of it. It
+[00:20:03] will still trickle in clicks each month,
+[00:20:06] even if it's just one or two. I don't
+[00:20:08] want to give Google any more money than
+[00:20:09] they deserve. So if I know tablets don't
+[00:20:12] do well for us, I just don't even run
+[00:20:13] it. So in this case, I just have tablets
+[00:20:15] excluded. I'm not saying tablets don't
+[00:20:18] do well for other accounts or
+[00:20:20] industries. In this case, we ran all the
+[00:20:23] data. I just did not make sense to run
+[00:20:25] tablet traffic. So, in this case, we're
+[00:20:26] just running on mobile and desktop.
+[00:20:29] Always make sure to check devices. If
+[00:20:31] there's any crazy outlier there, you can
+[00:20:34] exclude. And if you're running manual
+[00:20:36] CPC bidding or even target CPA, a bid
+[00:20:39] adjustment will actually do something
+[00:20:42] for you. We'll get to the bidding
+[00:20:44] section later. And I have an entire
+[00:20:47] master class video on bidding that talks
+[00:20:49] about everything you need to know with
+[00:20:51] bids and bid bid adjustments. But always
+[00:20:53] always make sure when you're optimizing
+[00:20:55] search campaign, take a look at the
+[00:20:57] device settings. All right, audience
+[00:20:59] section. Now, when I'm doing
+[00:21:01] optimizations of search campaigns or or
+[00:21:03] doing the audits, what I'm normally
+[00:21:05] looking at in the audience section is
+[00:21:08] usually for
+[00:21:10] accounts that have a demographic they
+[00:21:14] probably don't want to serve. And if we
+[00:21:17] potentially can look at the data of that
+[00:21:19] demographic within the audience section
+[00:21:21] and make adjustments from there. Let me
+[00:21:23] give you an example. I did an audit of
+[00:21:25] an account. They sell ultra high-end
+[00:21:30] backyard renovations, like super amazing
+[00:21:36] movie scene looking backyard patios,
+[00:21:39] right? This was in Miami, so these were
+[00:21:43] like high high-end expensive
+[00:21:46] renovations.
+[00:21:48] I had a feeling that 18 to 24 year olds
+[00:21:52] was probably not their demographic. So
+[00:21:54] you can look at demographics. Most cases
+[00:21:57] I am not excluding. I'm letting just
+[00:22:00] kind of the smart bidding figure that
+[00:22:01] out. But here you can kind of see where
+[00:22:04] data is coming from from the age
+[00:22:06] demographics. And if a certain
+[00:22:09] demographic doesn't make sense or the
+[00:22:12] data proves that they are unprofitable,
+[00:22:14] I just go ahead and exclude it. Same
+[00:22:16] with household income. So obviously
+[00:22:19] lower than 50% for someone who is
+[00:22:22] selling $100,000 plus backyard
+[00:22:24] renovations to luxury homeowners.
+[00:22:28] Probably lower 50% isn't going to be
+[00:22:31] their demographic. So in that case, we
+[00:22:33] would just simply exclude lower than
+[00:22:35] 50%. You don't want to go too crazy cuz
+[00:22:37] Google's not perfect. They could have
+[00:22:39] someone who's a millionaire accidentally
+[00:22:42] in the 41 to 50% household income. So
+[00:22:45] you don't want to go crazy with this.
+[00:22:46] But the absolute outliers you do want to
+[00:22:49] look at potentially excluding. All
+[00:22:51] right. The other thing to consider
+[00:22:52] though with excluding demographics is
+[00:22:56] you can only do it in certain
+[00:22:58] industries. So if you're in like
+[00:23:00] finances or housing of any sort like
+[00:23:04] real estate or mortgages, any anything
+[00:23:06] like that, Google will not let you
+[00:23:09] exclude anyone. So you might not have
+[00:23:11] the ability to do it. But if you are in
+[00:23:14] a industry where you know like yeah 18
+[00:23:17] to 24 year olds is not our demographic
+[00:23:20] then just go ahead and exclude that.
+[00:23:21] Again don't go crazy. Don't try to
+[00:23:23] narrow in on just one that's
+[00:23:25] demographic. That's not what I'm telling
+[00:23:26] you to do. Just look for those extreme
+[00:23:29] outliers. Okay. Ad group structure. So
+[00:23:32] like campaigns your goal of ad groups is
+[00:23:35] to consolidate as much as you can and
+[00:23:38] segment only when it makes sense. So the
+[00:23:40] goal of your ad group is to group
+[00:23:42] keywords and ads that match together and
+[00:23:44] will resonate with the searcher. Hence
+[00:23:46] the name ad group. I think a lot of
+[00:23:47] people forget that, right? It's called
+[00:23:49] an ad group. So it's a group of keywords
+[00:23:51] with an ad. A lot of people have gone
+[00:23:54] too crazy with it. The simplest
+[00:23:56] structure is usually an ad group per
+[00:23:59] unique landing page you want to target
+[00:24:01] or using the stag method. I did not
+[00:24:05] create that name which is single themed
+[00:24:07] ad group. Here is an example. Okay. So
+[00:24:10] we have plumber or plumbing campaign.
+[00:24:14] The stag method would be themes now. So
+[00:24:18] we have plumbing general. That's
+[00:24:21] plumbing companies, plumbing services,
+[00:24:23] plumbing near me. Then we have plumbing
+[00:24:25] emergency. So here we have only
+[00:24:27] emergency plumbing keywords. Then we
+[00:24:29] have plumbing affordable affordable
+[00:24:31] plumber cheap plumber. If you were doing
+[00:24:34] the single keyword ad group structure,
+[00:24:36] SCAG structure back in the day, each one
+[00:24:39] of these would be their own ad groups.
+[00:24:42] So instead of just three ad groups, you
+[00:24:44] probably would end up with, you know, 7
+[00:24:47] to 10 ad groups in this scenario. Here
+[00:24:50] we lump them into themes. All right, we
+[00:24:51] have emergency, we have affordable, and
+[00:24:53] then we have general. So this is how you
+[00:24:56] should be thinking about it. Also, ads
+[00:24:58] now for plumbing affordable are going to
+[00:25:00] be more centered around affordability.
+[00:25:04] Ads for emergency obviously going to be,
+[00:25:06] hey, 24/7 service, emergency plumber,
+[00:25:09] and then ads for general are going to be
+[00:25:11] probably trying to mix in most of your
+[00:25:13] features and benefits, but not laser in
+[00:25:16] on just one like affordability or
+[00:25:18] emergency. So, this is how you should be
+[00:25:20] looking at your ad group structure. It
+[00:25:22] should be themed and it should be as
+[00:25:26] consolidated as possible. Now, don't go
+[00:25:29] too crazy with that. So, when to segment
+[00:25:32] or create new ad groups? You can create
+[00:25:34] a better ad or landing page for a set of
+[00:25:37] keywords. You have an ad group or set of
+[00:25:39] keywords that need more attention and
+[00:25:41] need to move to their own campaign.
+[00:25:43] Maybe they're not getting enough
+[00:25:44] impressions or clicks or ad group or
+[00:25:46] keyword performance is significantly
+[00:25:47] different and you need to isolate those
+[00:25:49] poor performers. Let me jump into a real
+[00:25:53] ad group and show you what not to do.
+[00:25:55] Okay, I am inside of an ad group and
+[00:25:59] this is exactly what you do not want to
+[00:26:02] do. So, this is a company that sells all
+[00:26:05] kinds of parts, but they also sell John
+[00:26:07] Deere parts.
+[00:26:09] And they might have listened to a Google
+[00:26:12] rep. I don't know. But they just threw
+[00:26:14] in an insane amount. 137 broad match
+[00:26:18] keywords in here. This is like the
+[00:26:21] ultimate way of basically just like
+[00:26:22] giving Google your credit card and let
+[00:26:25] letting it run bill. They've got John
+[00:26:29] Deere tractors. They have John Deere
+[00:26:30] riding mowers, mower blades, hydraulic
+[00:26:34] oil, oil, tires, decals,
+[00:26:38] weights, toys, all mixed into one ad
+[00:26:41] group. And I can't really show you the
+[00:26:44] ad. It would give too much information
+[00:26:45] away as to who they are. Um, but the
+[00:26:48] ad's super generic. It's just like,
+[00:26:50] "Yeah, we have John Deere parts." Okay,
+[00:26:53] this is not what you want to do. So,
+[00:26:56] this is too much consolidation. Again,
+[00:27:00] the goal is you want to consolidate as
+[00:27:02] much as possible, but segment when you
+[00:27:04] can create better ad copy to the set of
+[00:27:08] keywords. So, it does not make sense to
+[00:27:11] be running John Deere riding mowers with
+[00:27:14] John Deere toys. toys should be a
+[00:27:17] separate ad group or probably even a
+[00:27:19] separate campaign in this case where now
+[00:27:22] you're only going after John Deere toy
+[00:27:23] keywords and your ads are John Deere toy
+[00:27:26] related copy and guess what if you click
+[00:27:29] that ad where do you go you probably go
+[00:27:31] to the John Deere toy product category
+[00:27:34] now John Deere riding mowers now you
+[00:27:37] segment those into an ad group you have
+[00:27:38] most of your mower terms and your ad is
+[00:27:41] going to be mower related copy and
+[00:27:43] you're going to send them to a John
+[00:27:44] Deere riding ing mower landing page or
+[00:27:47] category page, right? This is not what
+[00:27:49] you want to do. This is an absolute
+[00:27:52] waste. Google wants you probably to
+[00:27:54] think this is the world we live in
+[00:27:56] today. Hey, just throw in hundreds of
+[00:27:57] broad match keywords, flick on smart
+[00:27:59] bidding, and we'll do the rest for you.
+[00:28:01] This is an absolute disaster. This makes
+[00:28:04] no money. This is losing significant
+[00:28:07] amount of return for them. And this is
+[00:28:09] an example of what not to do. Now, in my
+[00:28:12] ad group structure that I just
+[00:28:15] explained, going by themes, what would I
+[00:28:17] be doing? Well, I would be looking at
+[00:28:20] these terms and I would be going into
+[00:28:23] then the search terms and I would start
+[00:28:25] looking at what we're currently selling
+[00:28:28] and then what we're getting some volume
+[00:28:29] on, right? So, I would probably start
+[00:28:32] picking this apart. Definitely, I would
+[00:28:34] have a mower parts ad group and then all
+[00:28:36] my mower part terms would be in there.
+[00:28:38] Here's Gator Parts. So this would be a
+[00:28:40] separate ad group in itself. This
+[00:28:43] potentially could be its own campaign
+[00:28:45] just depending on what their budget is
+[00:28:46] and how big they are. But Gator John
+[00:28:48] Deere Gator is separate from a John
+[00:28:50] Deere mower. A Gator is like a utility
+[00:28:53] vehicle. So this this is its own
+[00:28:56] category. Tractor parts would be
+[00:28:58] different from mower parts. Could still
+[00:29:00] live in the same campaign. So just you
+[00:29:02] know like a John Deere sort of parts
+[00:29:03] campaign but we would have a separate ad
+[00:29:07] group from mower and tractor because I
+[00:29:09] again ads would be ad copy would be
+[00:29:12] different and related to tractors and
+[00:29:13] then the landing page you go to would
+[00:29:15] also be different. So here's kind of a
+[00:29:18] breakdown of what not to do and here's
+[00:29:20] sort of how I would start looking at
+[00:29:22] segmenting and and combining my search
+[00:29:26] term keyword sets that would make sense
+[00:29:28] into ad groups. All right keywords. So
+[00:29:31] keyword optimization comes down to the
+[00:29:33] following. Pausing poor performing
+[00:29:35] keywords, adding new keywords from the
+[00:29:37] search query report, adding new negative
+[00:29:40] keywords.
+[00:29:42] By the way, I have a full YouTube video
+[00:29:45] on negative keywords. I will have that
+[00:29:48] in the description below. So if you want
+[00:29:50] to know how to add negative keywords,
+[00:29:52] well, I have a full video on that. Also,
+[00:29:55] I have a video on keyword match types
+[00:29:58] and keywords itself.
+[00:30:00] I will have that in the description
+[00:30:01] below as well. So if you want to go more
+[00:30:03] in depth and that's in this notion doc
+[00:30:05] here. So keyword match types and I'll
+[00:30:07] add the negative keyword video in here
+[00:30:09] as well. So few questions though from
+[00:30:12] that, right? When to pause poor
+[00:30:14] performing keywords. So no hard rule
+[00:30:17] here, but you'll know a loser when you
+[00:30:19] see a loser. So, if a keyword has had
+[00:30:21] hundreds of clicks, it's showing
+[00:30:22] significantly lower conversion rate and
+[00:30:25] is significantly below your goal, then
+[00:30:28] you're probably better off just pausing
+[00:30:30] that out. You're going to you're going
+[00:30:32] to know a loser when you see it. Okay.
+[00:30:34] So, when to add new keywords? Well, if a
+[00:30:36] search term has at least 30 impressions,
+[00:30:38] I'm saying about one impression per day
+[00:30:40] usually to me is like, all right, that's
+[00:30:42] one a day. That might have enough volume
+[00:30:44] for me to want to test. um and it has
+[00:30:46] shown signs of good performance then I
+[00:30:49] like to add and test these keywords and
+[00:30:52] then what match type do you add those
+[00:30:54] keywords in. So this is going to depend
+[00:30:57] on your current structure. So if you're
+[00:31:01] using all broad match keywords
+[00:31:02] successfully then I add new keywords in
+[00:31:06] all broad match but I also like adding
+[00:31:09] top performing keywords in exact match
+[00:31:11] form. This way I can see my impression
+[00:31:13] share metric because you don't if you
+[00:31:16] add it just in broad and then you look
+[00:31:18] at the search query report of like a top
+[00:31:19] top term it won't give you the search
+[00:31:21] impression metrics. So I like getting
+[00:31:23] individual
+[00:31:25] metrics on my top top performing exact
+[00:31:28] match keywords. So I do even if I am
+[00:31:30] running a full broad match campaign
+[00:31:32] structure I will add the exact match in
+[00:31:35] there as well so I can get those
+[00:31:36] metrics. Now, if exact match doesn't
+[00:31:40] perform well, then I'll just pause it
+[00:31:42] out over time. But I do like to test the
+[00:31:44] exact match version of that while still
+[00:31:47] running broad match. Let me give you an
+[00:31:49] example. All right, so I'm inside of an
+[00:31:52] actual ad group. This is for a company
+[00:31:54] that does like company formation
+[00:31:57] services in the UK. Uh, I can't give you
+[00:32:00] more information than that, but you'll
+[00:32:02] notice I'm running broad and exact match
+[00:32:05] and I'm getting then the exact data.
+[00:32:09] What's my search impression share? Now,
+[00:32:11] this some of this will be blurred out,
+[00:32:13] but the reason I'm not just relying
+[00:32:16] fully on broad match is because I like
+[00:32:18] to know on these top terms with the
+[00:32:21] highest volume. What what is my search
+[00:32:24] impression share for someone that's sort
+[00:32:25] of exactly typing in company company
+[00:32:27] formation or UK company formation? Now,
+[00:32:30] we know there's it's not exact exact
+[00:32:32] because the close variant, but I like
+[00:32:35] getting that data and my performance on
+[00:32:37] these terms are pretty good. Now I'm
+[00:32:40] getting the volume from broad, right?
+[00:32:42] Register a company broad's bringing in
+[00:32:44] an insane amount of volume for me. But I
+[00:32:47] don't just if I just paused everything
+[00:32:48] and just left this keyword go, I would
+[00:32:51] lose volume for sure. And so what I do
+[00:32:55] what in and in this case, all of these
+[00:32:57] keywords resonate with the ad copy that
+[00:33:00] we're running. And in here, I've tested
+[00:33:03] the broad and exact match of every
+[00:33:05] single one of these keywords. Over time,
+[00:33:08] I'll find some don't do well and I'll
+[00:33:10] pause them
+[00:33:12] and then just let the broad match
+[00:33:13] version run. Or if the broad match
+[00:33:15] version doesn't do well, I'll just let
+[00:33:16] the exact match run. But in here, I do
+[00:33:18] have a mixture. And I just wanted to
+[00:33:20] give you a real life example of that cuz
+[00:33:21] there's a lot of people who claim broad
+[00:33:23] 100%. Although that I do see successful
+[00:33:27] cases of that, I am still an advocate of
+[00:33:30] adding in some exact match just to get
+[00:33:33] some of that data insight to those exact
+[00:33:35] match high volume terms that I want to
+[00:33:37] be on. Okay. If you're not running full
+[00:33:40] broad match, then it is fine to just add
+[00:33:44] phrase or or exact or both of the new
+[00:33:48] terms that you're seeing in the search
+[00:33:49] query report of adding new keywords. So
+[00:33:52] most of our clients or most of our
+[00:33:54] accounts, the whole broad thing is big
+[00:33:56] spenders. Smaller spenders, I'm still
+[00:33:59] utilizing for the most part a lot of
+[00:34:01] phrase and exact where we can. We'll
+[00:34:03] test broad if the campaigns dial it in.
+[00:34:06] But if broad doesn't work, it just
+[00:34:07] doesn't work. So we have to go back.
+[00:34:09] We're using phrase and exact. So in
+[00:34:10] those cases, if I'm finding search terms
+[00:34:12] in the search query report that I want
+[00:34:14] to add new keywords and test, I'm adding
+[00:34:16] those then as phrase and exact in those
+[00:34:18] accounts. Okay. So what to do with
+[00:34:20] keywords you add? Well, pretty simple.
+[00:34:22] You either add them to the existing ad
+[00:34:24] group or you create a new ad group for
+[00:34:28] these keywords if you can create more
+[00:34:31] relevant ad copy. So in the case of the
+[00:34:35] UK business registration, if I found a
+[00:34:38] term in the search query report that I
+[00:34:41] wanted to add as a keyword, but it was
+[00:34:43] not just how to form a company or I want
+[00:34:46] to form a company in the UK, but it was
+[00:34:48] I want to buy a business name. So how to
+[00:34:52] buy a business name or buy business name
+[00:34:54] UK. that term would not make sense to
+[00:34:58] put in the ad group where I'm just
+[00:35:00] advertising on generic company formation
+[00:35:03] terms and ad copy. I would create a new
+[00:35:06] ad group for business name registration
+[00:35:10] or buying a business name in the UK and
+[00:35:12] then now my ad copy would be all about
+[00:35:16] buying a business name in the UK and I
+[00:35:19] would send them to that landing page as
+[00:35:21] well. So, you just have to when you go
+[00:35:23] to add, you're like, "Does this make
+[00:35:24] sense in the existing ad group or does
+[00:35:26] this make sense to actually build out a
+[00:35:28] new ad group because I can create more
+[00:35:31] relevant ad copy and more relevant
+[00:35:33] landing page I can send them to? Also,
+[00:35:36] don't add keywords to just add keywords.
+[00:35:38] This really drives me insane when I do
+[00:35:40] audits and I see people dump a thousand
+[00:35:41] keywords in the ad group. It's just so
+[00:35:43] stupid. It just creates an absolute
+[00:35:45] mess. It's unnec unnecessary in the day
+[00:35:48] of the age of machine learning. So,
+[00:35:50] don't just go in there and add every
+[00:35:51] keyword possible. That kind of worked
+[00:35:54] five, six, seven years ago. Uh, add
+[00:35:57] every keyword, no demand, put a lot of
+[00:35:58] small bids on them, and just kind of get
+[00:36:01] some traffic trickling in little by
+[00:36:03] little on those keywords. You don't need
+[00:36:05] that to do that anymore. It's it's just
+[00:36:06] it makes no sense. It's absolute
+[00:36:09] clutter. Doesn't need to happen. So,
+[00:36:11] don't just go in and add keywords, add
+[00:36:12] keywords. again follow the framework of
+[00:36:14] looking at impressions looking at am I
+[00:36:17] getting some good performance from it
+[00:36:19] and so that's why I want to get
+[00:36:20] additional traffic from it and and
+[00:36:23] additional insight into how those
+[00:36:25] keywords are be behaving so don't just
+[00:36:27] go in there and and go trigger happy on
+[00:36:29] adding keywords okay ads and ad assets
+[00:36:33] for the sake of time because I know this
+[00:36:35] video is already pretty long I have
+[00:36:37] already done a lot of video content on
+[00:36:41] ads So, I've included those videos in
+[00:36:44] the description below. If you're looking
+[00:36:46] at this notion doc, then they will be in
+[00:36:49] the notion doc, too. Just know when it
+[00:36:52] comes to ads, just remember, test
+[00:36:53] impactful, meaningful tests. Run ad test
+[00:36:56] and controlled experiments. Utilize all
+[00:36:59] ad assets that make sense. And always,
+[00:37:01] always review for ad and ad asset
+[00:37:04] disapprovals often. So, go check out if
+[00:37:07] you want information on like testing and
+[00:37:10] optimizing ads and ad assets. I've got a
+[00:37:13] whole video on testing and optimizing
+[00:37:15] responsive search ads. I have an entire
+[00:37:17] video on how to create responsive search
+[00:37:19] ads. We also in our library of video
+[00:37:21] content on YouTube. How to create
+[00:37:24] irresistible ad copy, how to create ads
+[00:37:27] using chat GPT. So, we have a ton of ad
+[00:37:30] copy videos. Go ahead, go check all that
+[00:37:33] out. that will help you in the
+[00:37:35] optimization stage of your ads. All
+[00:37:37] right, bidding.
+[00:37:40] I told you I'd save this one for for the
+[00:37:42] end. Here's why. A lot of people
+[00:37:46] think bidding is what makes or breaks
+[00:37:49] their campaign success. And I absolutely
+[00:37:52] disagree with that. So, it's very
+[00:37:54] important. But the reason I include this
+[00:37:57] towards the end because this is
+[00:37:58] technically a campaign setting. And as
+[00:38:00] you remember, we started with campaign
+[00:38:02] settings at the beginning. The reason I
+[00:38:05] put this in at the end is
+[00:38:08] bidding will not save an account with
+[00:38:10] poor campaign structure, incorrect
+[00:38:12] campaign settings, and bad keywords and
+[00:38:15] ad groups. So remember that ad group
+[00:38:18] with hundreds of John Deere terms, John
+[00:38:21] Deere toys, John Deere mowers, John
+[00:38:22] Deere tractors, bidding will not save
+[00:38:25] that. That is an absolute disaster of an
+[00:38:28] ad group that's been created. It doesn't
+[00:38:30] matter what bid strategy you test or how
+[00:38:33] crazy you go in with bid bid strategies.
+[00:38:35] It will not save that campaign because
+[00:38:38] that campaign is built for failure. And
+[00:38:41] that is why I put bidding towards the
+[00:38:43] end. Bidding is there to just steer the
+[00:38:47] math of the campaign to your goal.
+[00:38:49] Whether that's a rorowaz goal, a cost
+[00:38:51] per acquisition goal, a profit goal,
+[00:38:54] doesn't matter. Bidding just takes the
+[00:38:57] foundation you've built from campaign
+[00:39:00] settings to ad group structure to the
+[00:39:02] keywords that you're bidding on to the
+[00:39:04] ads that you're actually writing and
+[00:39:06] showing for those keywords. Bidding
+[00:39:08] takes all of that and it steers the math
+[00:39:11] to be able to make it profitable
+[00:39:15] dependent on what your goal is. So I
+[00:39:18] could talk all day about bidding and I
+[00:39:21] already have. So, I have an entire
+[00:39:23] bidding master class totally free on our
+[00:39:26] YouTube channel. Again, in the notion
+[00:39:28] doc, I've included it. It's pretty
+[00:39:30] large. It contains, by the way, its own
+[00:39:33] notion doc. So, everything you would
+[00:39:35] need to know about Google ads bidding
+[00:39:37] strategies is here. I would recommend
+[00:39:39] going and watching that. Again, this
+[00:39:41] will also be in the description below of
+[00:39:42] this YouTube video. But if you take one
+[00:39:45] thing away from this video, bidding just
+[00:39:48] steers the campaign. steers the math,
+[00:39:52] right?
+[00:39:53] Don't rely on bidding to save you.
+[00:39:56] Everything else we've talked about in
+[00:39:57] this video, that's really what will make
+[00:40:00] or break the success of your campaign.
+[00:40:03] Not saying I've I've ran into times
+[00:40:05] where bidding can take a really decent
+[00:40:07] structure and it wasn't working and we
+[00:40:10] just dialed in the bidding and got it
+[00:40:11] profitable. I'm not saying that doesn't
+[00:40:12] exist. It does. However, a lot of people
+[00:40:14] I talked to, they just think bidding is
+[00:40:16] what makes or breaks their campaign.
+[00:40:18] That's absolutely untrue. It's
+[00:40:20] everything else that goes into the
+[00:40:22] campaigns that will make the success of
+[00:40:25] your account. Okay. Auction insight
+[00:40:27] report. This gives you data on
+[00:40:28] competitors who are competing with you
+[00:40:30] in the same ad auction. So, this is an
+[00:40:32] optimization as well that a lot of
+[00:40:34] people just like forget to talk about.
+[00:40:36] You should be reviewing your auction
+[00:40:37] insight report frequently. We have some
+[00:40:40] accounts we're looking at this like
+[00:40:42] every week because we have to cuz we're
+[00:40:44] like neck neck in competition with some
+[00:40:46] of our competitors. And guess what? I
+[00:40:49] have an entire YouTube video on auction
+[00:40:52] insight reports, how to read the
+[00:40:54] reports, why it's important. All you
+[00:40:56] need to know from the search campaign
+[00:40:58] optimization side of things is you
+[00:40:59] should be reviewing your competition on
+[00:41:02] the keywords that you're bidding on.
+[00:41:05] What are they doing compared to what
+[00:41:07] you're doing? Do you see any rapid
+[00:41:10] movements in search impression share or
+[00:41:13] overlap rate with any of those
+[00:41:15] competitors? If you do, you should be on
+[00:41:17] top of that because you're going to feel
+[00:41:18] that in your account in the in that
+[00:41:21] YouTube video on the auction insight
+[00:41:22] report. Again, that will be in the
+[00:41:24] description below and in the notion doc,
+[00:41:27] I give you a real case study of a client
+[00:41:29] that we have where we're com like neckto
+[00:41:32] neck with a competitor and it absolutely
+[00:41:35] what they do impacts the results of the
+[00:41:38] campaign. I show you the real case study
+[00:41:40] of that. Obviously, I don't give you
+[00:41:41] their information, but you see when they
+[00:41:43] ramp up, our conversions drop. When they
+[00:41:46] drop down, our conversions go up. It's
+[00:41:48] it's like the perfect case study for
+[00:41:51] looking at a competitor analysis using
+[00:41:53] the auction insight report. That video
+[00:41:56] again in the description below. Go check
+[00:41:57] that out if you want to know how to
+[00:41:58] fully look at auction insight report.
+[00:42:01] Okay. Then to wrap this thing up, Google
+[00:42:03] recommendations. Yes or no? No, for the
+[00:42:06] most part. So, I recommend reviewing any
+[00:42:08] recommendations, but do not auto apply
+[00:42:11] any of these recommendations without
+[00:42:12] first reviewing. I also recommend
+[00:42:15] turning off all auto apply
+[00:42:18] recommendations. Lo and behold, I have
+[00:42:20] more YouTube videos for you guys. So, I
+[00:42:22] have videos on auto apply
+[00:42:23] recommendations. I also have videos on
+[00:42:25] Google Ads optimization score, which is
+[00:42:28] a metric based off of the Google
+[00:42:31] recommendations that they give you in
+[00:42:32] the account. Go check both of these
+[00:42:34] videos out again in the description
+[00:42:36] below if you want to know more about
+[00:42:38] that. But I yield to reviewing manually,
+[00:42:41] never auto applying, and I turn off most
+[00:42:44] the auto apply recommendations. There
+[00:42:46] you go. You are now an expert on search
+[00:42:50] campaign optimization. I know that was a
+[00:42:52] long video, so if you made it all the
+[00:42:54] way through, congratulations. Hopefully,
+[00:42:56] you are now a certified master of search
+[00:42:59] campaigns. If you have any questions,
+[00:43:02] put them in the comments below. I will
+[00:43:04] do my best to answer if I can or if I
+[00:43:07] see it. And I hope you got great value
+[00:43:09] from this. I'll see you on the next
+[00:43:10] video.
+[00:43:11] [Music]

@@ -61,6 +61,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [How To Optimise Your Google Ads Search Campaigns in 2026](sources/how-to-optimise-your-google-ads-search-campaigns-in-2026/README.md) — collected only; timestamped transcript and seven auto-generated chapter markers.
 
+- [The RIGHT Way to Optimize Google Search Ads Campaigns](sources/the-right-way-to-optimize-google-search-ads-campaigns-step-by-step-tutorial/README.md) — collected only; published April 29, 2024 per screenshot; freshness review required.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

@@ -63,6 +63,8 @@ This scaffold requires only a text editor and Git. YAML templates document a sha
 
 - [The RIGHT Way to Optimize Google Search Ads Campaigns](sources/the-right-way-to-optimize-google-search-ads-campaigns-step-by-step-tutorial/README.md) — collected only; published April 29, 2024 per screenshot; freshness review required.
 
+- [The BEST Google Ads Account Structure ... for your business](sources/the-best-google-ads-account-structure-for-your-business/README.md) — collected only; published October 20, 2025 per user; timestamped transcript and six auto-generated chapter markers.
+
 ## Current collection phase
 
 Collect source bundles first. Defer new scenario, principle, and candidate-action extraction and cross-source analysis until the user is ready for the deep-dive. Existing first-source extractions remain unreviewed drafts; they are not validated rules.

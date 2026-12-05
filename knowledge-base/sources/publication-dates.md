@@ -19,3 +19,4 @@ Dates are user-provided or transcribed from user-supplied screenshots, not indep
 | [The RIGHT Way to Optimize Google Search Ads Campaigns — Step-by-Step Tutorial](https://www.youtube.com/watch?v=ngNw8xJ8Rq8) | 2024-04-29 |
 | [UPDATED Google Ads Conversion Tracking (2026) with Google Tag Manager](https://www.youtube.com/watch?v=YNvOZVP3xcE) | 2026-01-27 |
 | [Why Google Isn't Spending Your Google Ads Budget (and How to Fix)](https://www.youtube.com/watch?v=57dmkmi9vmE) | 2025-09-22 |
+| [The BEST Google Ads Account Structure ... for your business](https://www.youtube.com/watch?v=hYEujorNIsk) | 2025-10-20 |

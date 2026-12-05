@@ -1,0 +1,29 @@
+schema_version: 1
+id: src-hYEujorNIsk
+video_id: hYEujorNIsk
+video_url: https://www.youtube.com/watch?v=hYEujorNIsk
+title: The BEST Google Ads Account Structure ... for your business
+title_provenance: Supplied by user; not independently verified.
+collection_status: collected_only
+speakers: []
+channel: null
+published_on: '2025-10-20'
+publication_date_provenance: User supplied on 2026-12-05; not independently fetched.
+publication_date_precision: day
+captured_on: '2026-12-05'
+language: en
+transcript:
+  path: knowledge-base/sources/the-best-google-ads-account-structure-for-your-business/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: '[HH:MM:SS]'
+  timestamp_count: 559
+  sha256: 80754ea38c1d11c12b2a99aaacb74bfed641cab9b2b7fdd790166f7b340d5bea
+  limitations:
+  - Original wording and timing preserved; not independently verified against playback.
+  - Visual account examples, linked resources, and platform claims have not been independently checked.
+metadata_gaps:
+- Speaker identity, official channel, and transcript generation method unverified.
+independence_notes: Video ID and transcript differ from previously collected sources. Speaker identity
+  and independence from other sources have not been established.
+revision_notes: []

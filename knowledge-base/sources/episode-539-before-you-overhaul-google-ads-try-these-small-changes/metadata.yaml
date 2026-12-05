@@ -1,0 +1,36 @@
+schema_version: 1
+id: src-paid-search-podcast-539
+source_type: podcast
+episode: 539
+title: Before You Overhaul Google Ads, Try These Small Changes
+title_provenance: Inferred from user-supplied publisher URL slug; exact display title and episode number
+  not independently verified.
+publisher_url: https://www.chrisschaeffer.com/episodes/episode-539-before-you-overhaul-google-ads-try-these-small-changes
+spotify_url: https://open.spotify.com/episode/4QGwH2KfB2SbjVPYOqaSmE
+link_relationship_provenance: User supplied publisher page as transcript location for the previously supplied
+  Spotify episode; equivalence not independently verified.
+collection_status: collected_only
+series: Paid Search Podcast
+speakers:
+- name: Chris Schaeffer
+  expertise_evidence: Self-identifies in opening transcript passage; reports 25 years working in Google
+    Ads, not independently verified.
+published_on: null
+captured_on: '2026-12-05'
+language: en
+transcript:
+  path: knowledge-base/sources/episode-539-before-you-overhaul-google-ads-try-these-small-changes/transcript-timestamped.txt
+  method: supplied timestamped transcript
+  timestamps_available: true
+  timestamp_format: Speaker M:SS / unknown M:SS
+  timestamp_count: 11
+  sha256: abb48b227e26b946904c73bc7b731454766b9b7e619e035be3e8d6fb9f7e3f16
+  limitations:
+  - Original wording and speaker labels preserved unchanged.
+  - Timing not independently verified against playback; unknown labels require attribution review.
+  - Publisher page and Spotify metadata were inaccessible; linked resource claims not independently checked.
+metadata_gaps:
+- Exact display title, episode number, publication date, runtime, and transcript generation method unverified.
+independence_notes: Different self-identified host from collected videos; affiliations and source independence
+  not independently investigated.
+revision_notes: []

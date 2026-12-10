@@ -14,3 +14,5 @@ These ten research candidates are ready for a manual scenario walkthrough. See t
 - [Restore intended brand and non-brand routing](cand-restore-brand-routing.yaml)
 
 The [pilot dependency graph](dependencies.yaml) records conditional relationships for manual review.
+
+[Spend & optimization](../spend-optimization/) extends the graph with cross-category relationships for conversion verification, search exclusions, and relaunch budget decisions.

@@ -1,0 +1,61 @@
+schema_version: 1
+id: cand-establish-verified-acquisition-cost
+status: proposed
+production_eligible: false
+title: "Establish a reliable cost per qualified enquiry"
+category: "Spend & optimization"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: establish-verified-acquisition-cost-proposal
+    statement: "Reuse conversion verification where needed. Calculate spend per verified qualified outcome using aligned attribution and reporting windows. Use only reconciled, comparable periods as the historical baseline. If none qualify, establish a new baseline during the relaunch."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-spotify-4i811LG46zvN3PP3BQivf1"
+        video_url: "https://open.spotify.com/episode/4i811LG46zvN3PP3BQivf1"
+        transcript_path: "knowledge-base/sources/rebuilding-google-ads-based-on-revenue/transcript-timestamped.txt"
+        excerpt: "offline conversion tracking refers to the phone call"
+        transcript_locator: "line 3"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        relationship: "supports"
+        timing_unavailable_reason: "The passage has a line locator but no exact timestamp."
+      - source_id: "src-_ohVgj5mIyA"
+        video_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA"
+        transcript_path: "knowledge-base/sources/the-only-google-ads-metrics-that-matter-copy-my-setup/transcript-timestamped.txt"
+        excerpt: "afford to pay in terms of cost per conversion and be break even"
+        transcript_locator: "lines 177–178"
+        start_seconds: 306
+        end_seconds: 309
+        timestamp_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA&t=306s"
+        relationship: "supports"
+required_inputs:
+  - "Entity and analysis dates, spend and currency, conversion action definitions and counts, qualification criteria, attributable outcome counts and lag."
+preconditions:
+  - "A spend decision needs a baseline and the current cost per outcome is unknown or its comparability is in doubt."
+exclusions:
+  - "Exclude unreconciled periods and outcomes with mismatched attribution. If outcome count is zero or unknown, report CPA as unavailable."
+proposed_effect: "To look into. A verified baseline gives the business a basis for evaluating spend."
+risks:
+  - "Combining platform spend with unattributed enquiry totals can produce a misleading baseline."
+safeguards:
+  - "Exclude unreconciled periods and outcomes with mismatched attribution. If outcome count is zero or unknown, report CPA as unavailable."
+validation_plan:
+  - "Recompute the cost from matching spend and attributable qualified outcome counts and record the coverage and assumptions."
+unresolved_questions:
+  - "Confirm case-specific evidence availability and decision quality in the manual walkthrough."
+candidate_dependencies:
+  - action_id: cand-verify-conversion-signal
+    when: "Verify the signal before accepting a historical baseline when conversion definitions, attribution, or qualification are unverified."
+app_answer:
+  insight: "Show spend, recorded outcomes and the strongest reason to question comparability. Name the periods that can be reconciled and those still unknown."
+  action: "Reuse conversion verification where needed. Calculate spend per verified qualified outcome using aligned attribution and reporting windows. Use only reconciled, comparable periods as the historical baseline. If none qualify, establish a new baseline during the relaunch."
+  impact: "To look into. A verified baseline gives the business a basis for evaluating spend."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

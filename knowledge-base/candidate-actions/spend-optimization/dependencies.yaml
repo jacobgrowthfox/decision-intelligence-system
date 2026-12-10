@@ -1,0 +1,33 @@
+schema_version: 1
+status: proposed
+category: Spend & optimization
+extends: ../campaign-account-setup/dependencies.yaml
+# A predecessor may already be satisfied by evidence. Evaluate the scope of each edge.
+edges:
+  - prerequisite_action: cand-verify-conversion-signal
+    dependent_action: cand-establish-verified-acquisition-cost
+    type: required_when
+    when: The cost baseline relies on unverified conversion definitions, attribution, or qualification.
+    satisfied_by: The signal and attributable qualified outcomes are verified for the same scope and reporting window.
+  - prerequisite_action: cand-establish-verified-acquisition-cost
+    dependent_action: cand-diagnose-acquisition-cost-increase
+    type: required_when
+    when: An apparent increase spans periods with unverified or inconsistent outcome data.
+    satisfied_by: Both periods have comparable and verified cost and qualified outcome data after lag.
+  - prerequisite_action: cand-quantify-confirmed-query-waste
+    dependent_action: cand-tighten-wasteful-search-coverage
+    type: sequence_when
+    when: The spend review surfaces a query cluster whose business relevance or spend exposure still needs confirmation.
+    satisfied_by: The proposed exclusions target confirmed unwanted searches and their scope and observed spend are documented.
+  - prerequisite_action: cand-set-relaunch-spend-guardrails
+    dependent_action: cand-test-budget-increase
+    type: required_when
+    when: A relaunch budget increase is under consideration and the approved spending limit or acceptable acquisition cost is unknown.
+    satisfied_by: The budget owner confirmed the spending limit and acquisition cost ceiling. The inherited conversion verification and any applicable waste condition still apply.
+parallel_checks:
+  - action: cand-quantify-confirmed-query-waste
+    independent_of: cand-verify-conversion-signal
+    when: Query intent and observed spend can be confirmed without using reported conversions.
+  - action: cand-set-relaunch-spend-guardrails
+    independent_of: cand-verify-conversion-signal
+    when: The business is agreeing limits and review criteria. Performance-based increases remain subject to the budget-test prerequisites.

@@ -1,0 +1,60 @@
+schema_version: 1
+id: cand-set-relaunch-spend-guardrails
+status: proposed
+production_eligible: false
+title: "Set a relaunch budget and decide when to review it"
+category: "Spend & optimization"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: set-relaunch-spend-guardrails-proposal
+    statement: "Agree an affordable test budget, an acceptable cost per qualified outcome, and a review point that allows for reporting lag and sufficient observations. If tracking is unverified, validate it before using lead costs to justify more spend. Once results meet the ceiling and there is approved headroom, use the existing budget-test action for any increase."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-_ohVgj5mIyA"
+        video_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA"
+        transcript_path: "knowledge-base/sources/the-only-google-ads-metrics-that-matter-copy-my-setup/transcript-timestamped.txt"
+        excerpt: "afford to pay in terms of cost per conversion and be break even"
+        transcript_locator: "lines 177–178"
+        start_seconds: 306
+        end_seconds: 309
+        timestamp_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA&t=306s"
+        relationship: "supports"
+      - source_id: "src-paid-search-podcast-539"
+        video_url: "https://www.chrisschaeffer.com/episodes/episode-539-before-you-overhaul-google-ads-try-these-small-changes"
+        transcript_path: "knowledge-base/sources/episode-539-before-you-overhaul-google-ads-try-these-small-changes/transcript-timestamped.txt"
+        excerpt: "try adding some negative keywords"
+        transcript_locator: "line 27"
+        start_seconds: null
+        end_seconds: null
+        timestamp_url: null
+        relationship: "supports"
+        timing_unavailable_reason: "The passage has a line locator but no exact timestamp."
+required_inputs:
+  - "Approved spending limit, qualified outcome definition, acceptable acquisition cost, reporting lag, test scope and planned review point."
+preconditions:
+  - "A relaunch or initial controlled test is planned and budget or review criteria need to be agreed."
+exclusions:
+  - "Avoid setting a target from unreconciled historical CPA. Leave any unapproved monetary inputs as open business decisions."
+proposed_effect: "To look into. The test sets a clear spending limit and defines what evidence would justify a follow-up decision."
+risks:
+  - "Too little evidence at the review point can produce a premature increase. A test cap must reflect approved spend."
+safeguards:
+  - "Avoid setting a target from unreconciled historical CPA. Leave any unapproved monetary inputs as open business decisions."
+validation_plan:
+  - "Confirm agreed limits and review criteria. At review, compare verified costs with the ceiling and escalate any change through the existing budget-test action."
+unresolved_questions:
+  - "Confirm case-specific evidence availability and decision quality in the manual walkthrough."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "Name the proposed spend decision and which business limits or outcome signals still need to be established."
+  action: "Agree an affordable test budget, an acceptable cost per qualified outcome, and a review point that allows for reporting lag and sufficient observations. If tracking is unverified, validate it before using lead costs to justify more spend. Once results meet the ceiling and there is approved headroom, use the existing budget-test action for any increase."
+  impact: "To look into. The test sets a clear spending limit and defines what evidence would justify a follow-up decision."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes: []

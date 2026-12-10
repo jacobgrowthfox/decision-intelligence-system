@@ -2,13 +2,13 @@ schema_version: 1
 id: cand-diagnose-acquisition-cost-increase
 status: proposed
 production_eligible: false
-title: "Find what drove up the cost of qualified enquiries"
+title: "Find what drove up the cost of acquiring enquiries"
 category: "Spend & optimization"
 scenario_ids: []
 principle_ids: []
 claims:
   - id: diagnose-acquisition-cost-increase-proposal
-    statement: "If comparable verified costs rose, separate the contribution of higher click costs from lower qualified yield per click. Check whether traffic mix or changes in measurement or delivery explain the pattern before recommending a reduction or targeted test."
+    statement: "Compare click cost and spend pacing for aligned periods. Where recorded events are comparable, use events per click to explain the change in cost per recorded event. If spend and click costs stepped up, check what changed in budget or bidding and identify the keyword or segment that absorbed material spend with weaker recorded outcomes. Prioritize a controlled review of the largest supported spend decision. If evidence is too thin, hold at an approved reference level and gather data. Investigate event gaps separately and verify qualified outcomes before drawing qualified-cost conclusions or changing spend on that basis."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-RCRPj2JmqCY"
@@ -31,31 +31,33 @@ claims:
         relationship: "supports"
         timing_unavailable_reason: "The passage has a line locator but no exact timestamp."
 required_inputs:
-  - "Comparable spend, clicks and verified qualified outcomes by entity and date, lag, relevant segmentation, and known measurement or delivery changes."
+  - "Spend, clicks, spend-day coverage, and comparable event counts by entity and date. Use dated budget and bid settings, traffic mix, and ad-position evidence where available. Require verified outcome data and lag for qualified acquisition-cost conclusions."
 preconditions:
-  - "There are comparable windows with sufficient clicks and verified outcomes to assess a material change."
+  - "There are comparable traffic and spend observations before and after the apparent change. Each outcome comparison additionally requires comparable event definitions and sufficient observations."
 exclusions:
-  - "When outcome definitions, attribution, lag or coverage differ materially, establish a comparable baseline first. A directional breakdown does not prove causation."
-proposed_effect: "To look into. The diagnosis identifies where further review could improve efficiency."
+  - "Use verified and comparable outcomes for qualified-cost claims. Keep click-cost diagnosis available when outcome data is unverified. A change in placement or spend that coincides with higher CPC does not establish a cause."
+proposed_effect: "To look into. Pinpointing the spend or bidding change can help avoid repeating an expensive setup and informs where to start a controlled relaunch test."
 risks:
   - "Sparse results and changing delivery mix can mimic a deterioration."
 safeguards:
-  - "When outcome definitions, attribution, lag or coverage differ materially, establish a comparable baseline first. A directional breakdown does not prove causation."
+  - "Use verified and comparable outcomes for qualified-cost claims. Keep click-cost diagnosis available when outcome data is unverified. A change in placement or spend that coincides with higher CPC does not establish a cause."
 validation_plan:
-  - "Reproduce both windows and confirm that the next step targets an evidenced driver. Review the same qualified outcome measure after a test."
+  - "Reproduce aligned windows and check dated settings or business records where available. Review click costs and verified qualified outcomes after a controlled test."
 unresolved_questions:
   - "Confirm case-specific evidence availability and decision quality in the manual walkthrough."
 candidate_dependencies:
   - action_id: cand-establish-verified-acquisition-cost
-    when: "Establish a comparable baseline when an apparent cost increase spans periods with unverified or inconsistent outcome data."
+    when: "Establish comparable verified outcomes before judging qualified acquisition cost or taking performance-based spend action when outcome data is uncertain."
 app_answer:
-  insight: "Compare cost per qualified outcome, cost per click, and qualified outcomes per click over comparable periods. State how much data supports the comparison."
-  action: "If comparable verified costs rose, separate the contribution of higher click costs from lower qualified yield per click. Check whether traffic mix or changes in measurement or delivery explain the pattern before recommending a reduction or targeted test."
-  impact: "To look into. The diagnosis identifies where further review could improve efficiency."
+  insight: "Name which component changed and when. Show spend per active day and the largest affected segment where available. Explain whether the apparent change warrants intervention given sample size, event gaps, and comparability. Identify unknown historical settings."
+  action: "Compare click cost and spend pacing for aligned periods. Where recorded events are comparable, use events per click to explain the change in cost per recorded event. If spend and click costs stepped up, check what changed in budget or bidding and identify the keyword or segment that absorbed material spend with weaker recorded outcomes. Prioritize a controlled review of the largest supported spend decision. If evidence is too thin, hold at an approved reference level and gather data. Investigate event gaps separately and verify qualified outcomes before drawing qualified-cost conclusions or changing spend on that basis."
+  impact: "To look into. Pinpointing the spend or bidding change can help avoid repeating an expensive setup and informs where to start a controlled relaunch test."
 production_change_reference: null
 review:
   reviewer: null
   reviewed_on: null
   decision: pending
   rationale: null
-revision_notes: []
+revision_notes:
+  - "Spend pilot S03 separated diagnosis of observed click costs from claims about qualified acquisition cost."
+  - "Round two R02 and R05 added an explicit hold branch and prioritization by evidenced spend exposure."

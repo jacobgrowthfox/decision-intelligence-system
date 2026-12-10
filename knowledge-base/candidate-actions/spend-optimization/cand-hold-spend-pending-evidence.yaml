@@ -1,0 +1,51 @@
+schema_version: 1
+id: cand-hold-spend-pending-evidence
+status: proposed
+production_eligible: false
+title: "Hold spend until there is enough comparable evidence"
+category: "Spend & optimization"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: hold-spend-pending-evidence-proposal
+    statement: "Keep the approved campaign budget when an apparent efficiency change is too uncertain to justify moving spend. For a relaunch without a live budget, propose a comparable historical spend rate as a starting reference subject to approval. Pool comparable periods and agree on a review point after reporting lag with enough verified outcomes to assess a material change."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-_ohVgj5mIyA"
+        video_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA"
+        transcript_path: "knowledge-base/sources/the-only-google-ads-metrics-that-matter-copy-my-setup/transcript-timestamped.txt"
+        excerpt: "afford to pay in terms of cost per conversion and be break even"
+        transcript_locator: "lines 177–178"
+        start_seconds: 306
+        end_seconds: 309
+        timestamp_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA&t=306s"
+        relationship: "supports"
+required_inputs:
+  - "Comparable spend and delivery windows, clicks, event counts and definitions, known gaps, current approved budget or historical spend reference, qualified outcome data and lag where available."
+preconditions:
+  - "A performance-based spend change is being considered, but limited or inconsistent evidence cannot support it."
+exclusions:
+  - "Respect mandatory limits and existing safety or stop rules. Do not treat a historical spend rate as a configured budget or prescribe a universal minimum sample."
+proposed_effect: "Holding avoids cutting useful volume or committing more spend based on an inconclusive change."
+risks:
+  - "Waiting can delay a response to a real deterioration. Set a review point and check known tracking or delivery interruptions separately."
+safeguards:
+  - "Respect mandatory limits and existing safety or stop rules. Do not treat a historical spend rate as a configured budget or prescribe a universal minimum sample."
+validation_plan:
+  - "Confirm the reference rate, review window, and decision criteria. Revisit the hold when comparable verified outcomes and a material change support a decision."
+unresolved_questions:
+  - "Confirm this decision branch in independent scenario scoring."
+candidate_dependencies:
+  []
+app_answer:
+  insight: "Show how recorded outcomes, spend per active day, and CPC changed. Explain when the available evidence is consistent with ordinary variation or a change in spend, and distinguish recorded events from verified outcomes."
+  action: "Keep the approved campaign budget when an apparent efficiency change is too uncertain to justify moving spend. For a relaunch without a live budget, propose a comparable historical spend rate as a starting reference subject to approval. Pool comparable periods and agree on a review point after reporting lag with enough verified outcomes to assess a material change."
+  impact: "Holding avoids cutting useful volume or committing more spend based on an inconclusive change."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes:
+  - "Proposed from round two R02 and R05. The source supports benchmarking acquisition costs. The hold and review branch is an extractor proposal."

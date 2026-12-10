@@ -1,0 +1,54 @@
+schema_version: 1
+id: cand-review-incremental-budget-impact
+status: proposed
+production_eligible: false
+title: "Review what a budget increase bought before keeping it"
+category: "Spend & optimization"
+scenario_ids: []
+principle_ids: []
+claims:
+  - id: review-incremental-budget-impact-proposal
+    statement: "Review a completed budget test against its agreed limits. If the cohort is still within verification lag, freeze further increases and resolve pending outcomes before judging it. Compare additional actual spend with the added verified outcomes expected above a comparable baseline. Retain the increase only if the evidence supports additional volume at an acceptable incremental cost and there is capacity. If there is no incremental gain or cost exceeds the ceiling, roll back under the agreed stop rule. If the comparison is inconclusive, stop expansion and use the agreed fallback."
+    attribution: extractor_proposal
+    evidence:
+      - source_id: "src-_ohVgj5mIyA"
+        video_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA"
+        transcript_path: "knowledge-base/sources/the-only-google-ads-metrics-that-matter-copy-my-setup/transcript-timestamped.txt"
+        excerpt: "afford to pay in terms of cost per conversion and be break even"
+        transcript_locator: "lines 177–178"
+        start_seconds: 306
+        end_seconds: 309
+        timestamp_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA&t=306s"
+        relationship: "supports"
+required_inputs:
+  - "Implemented budget change and test dates, actual spend, same-exposure baseline or comparator, consistently attributed verified outcomes, pending statuses and lag, incremental cost ceiling, capacity and stop rules."
+preconditions:
+  - "A budget increase has been implemented and is due for review. A mature cohort and comparable baseline are required to make an efficiency decision."
+exclusions:
+  - "Do not divide additional spend by zero or negative uplift. Do not use the test period's average CPA as evidence of incremental performance. Treat uncontrolled before-and-after estimates as provisional and enforce hard limits regardless of lag."
+proposed_effect: "A mature incremental comparison helps retain only spend that buys enough additional qualified outcomes at an acceptable cost."
+risks:
+  - "Market changes, uneven delivery, or incomplete verification can make a historical baseline a poor estimate of what the old budget would have produced."
+safeguards:
+  - "Do not divide additional spend by zero or negative uplift. Do not use the test period's average CPA as evidence of incremental performance. Treat uncontrolled before-and-after estimates as provisional and enforce hard limits regardless of lag."
+validation_plan:
+  - "Recompute incremental spend and verified outcomes for comparable periods after lag. Check retain, rollback, and inconclusive branches against the agreed ceiling and capacity."
+unresolved_questions:
+  - "Confirm this decision branch in independent scenario scoring."
+candidate_dependencies:
+  - action_id: cand-test-budget-increase
+    when: "Review after an approved increase was implemented and the test interval reached its review point."
+  - action_id: cand-establish-verified-acquisition-cost
+    when: "Resolve verification or baseline coverage gaps before judging incremental efficiency."
+app_answer:
+  insight: "Show actual spend and verified outcomes at the higher budget against a comparable baseline for the same exposure. Identify pending verifications and distinguish average cost from the cost of the additional outcomes."
+  action: "Review a completed budget test against its agreed limits. If the cohort is still within verification lag, freeze further increases and resolve pending outcomes before judging it. Compare additional actual spend with the added verified outcomes expected above a comparable baseline. Retain the increase only if the evidence supports additional volume at an acceptable incremental cost and there is capacity. If there is no incremental gain or cost exceeds the ceiling, roll back under the agreed stop rule. If the comparison is inconclusive, stop expansion and use the agreed fallback."
+  impact: "A mature incremental comparison helps retain only spend that buys enough additional qualified outcomes at an acceptable cost."
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes:
+  - "Proposed from round two R10. The source supports benchmarking against acceptable acquisition costs. The marginal review and rollback criteria are extractor proposals."

@@ -12,8 +12,8 @@ edges:
   - prerequisite_action: cand-establish-verified-acquisition-cost
     dependent_action: cand-diagnose-acquisition-cost-increase
     type: required_when
-    when: An apparent increase spans periods with unverified or inconsistent outcome data.
-    satisfied_by: Both periods have comparable and verified cost and qualified outcome data after lag.
+    when: The decision judges qualified acquisition cost or changes spend based on it, and outcome data is unverified or inconsistent.
+    satisfied_by: Both periods have comparable and verified cost and qualified outcome data after lag. This requirement applies to the qualified-cost conclusion and performance-based change.
   - prerequisite_action: cand-quantify-confirmed-query-waste
     dependent_action: cand-tighten-wasteful-search-coverage
     type: sequence_when
@@ -22,8 +22,18 @@ edges:
   - prerequisite_action: cand-set-relaunch-spend-guardrails
     dependent_action: cand-test-budget-increase
     type: required_when
-    when: A relaunch budget increase is under consideration and the approved spending limit or acceptable acquisition cost is unknown.
-    satisfied_by: The budget owner confirmed the spending limit and acquisition cost ceiling. The inherited conversion verification and any applicable waste condition still apply.
+    when: A relaunch increase lacks approved limits or review criteria, or an unexplained booking-event gap warrants monitoring that has not been verified.
+    satisfied_by: The owner confirmed budget, acquisition-cost ceiling and review criteria, and monitoring is in place when warranted. The inherited conversion verification and applicable waste conditions still apply.
+  - prerequisite_action: cand-test-budget-increase
+    dependent_action: cand-review-incremental-budget-impact
+    type: sequence_when
+    when: An approved increase has been implemented and reaches its review point.
+    satisfied_by: The increase was implemented and the review interval has elapsed. A recommendation alone does not start the test.
+  - prerequisite_action: cand-establish-verified-acquisition-cost
+    dependent_action: cand-review-incremental-budget-impact
+    type: required_when
+    when: The reviewer is deciding whether to retain or roll back based on incremental efficiency and the comparator or outcome verification is unresolved.
+    satisfied_by: Actual spend and verified outcomes are comparable across the test and baseline for the same exposure, with attribution and lag accounted for. Pending verification can still trigger a hold at the approved level.
 parallel_checks:
   - action: cand-quantify-confirmed-query-waste
     independent_of: cand-verify-conversion-signal
@@ -31,3 +41,9 @@ parallel_checks:
   - action: cand-set-relaunch-spend-guardrails
     independent_of: cand-verify-conversion-signal
     when: The business is agreeing limits and review criteria. Performance-based increases remain subject to the budget-test prerequisites.
+  - action: cand-diagnose-acquisition-cost-increase
+    independent_of: cand-establish-verified-acquisition-cost
+    when: The diagnostic compares observed click costs, spend pacing, placement or dated settings. Conclusions about qualified acquisition cost still require verified outcomes.
+  - action: cand-hold-spend-pending-evidence
+    independent_of: cand-establish-verified-acquisition-cost
+    when: An inconclusive performance change warrants holding within approved limits while outcome verification proceeds. Existing hard caps and stop rules still apply.

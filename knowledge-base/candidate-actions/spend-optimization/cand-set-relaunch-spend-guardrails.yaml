@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: set-relaunch-spend-guardrails-proposal
-    statement: "Agree an affordable test budget, an acceptable cost per qualified outcome, and a review point that allows for reporting lag and sufficient observations. If tracking is unverified, validate it before using lead costs to justify more spend. Once results meet the ceiling and there is approved headroom, use the existing budget-test action for any increase."
+    statement: "Agree an affordable test budget, a qualified acquisition-cost ceiling and a review point. Use a comparable historical spend rate as a proposed starting reference when available, subject to approval. If sustained clicks coincided with an unexplained outcome gap, test tracking and put in place a check or alert for unusual zero-event runs before committing more spend. After lag and sufficient verified results, use the existing budget-test action if spend is constrained and approved headroom is available."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-_ohVgj5mIyA"
@@ -31,30 +31,31 @@ claims:
         relationship: "supports"
         timing_unavailable_reason: "The passage has a line locator but no exact timestamp."
 required_inputs:
-  - "Approved spending limit, qualified outcome definition, acceptable acquisition cost, reporting lag, test scope and planned review point."
+  - "Approved spending limit, comparable historical spend rate when available, qualified outcome definition, acceptable acquisition cost, reporting lag, test scope, review point and monitoring when a historical outcome gap warrants it."
 preconditions:
   - "A relaunch or initial controlled test is planned and budget or review criteria need to be agreed."
 exclusions:
-  - "Avoid setting a target from unreconciled historical CPA. Leave any unapproved monetary inputs as open business decisions."
-proposed_effect: "To look into. The test sets a clear spending limit and defines what evidence would justify a follow-up decision."
+  - "Do not size the budget or set a target from CPA that mixes event types. A historical spend rate is a planning reference. Confirm approval and track real outcomes before increasing spend based on performance."
+proposed_effect: "To look into. A capped restart limits spend based on unreliable costs and monitoring can surface a booking or tracking interruption early."
 risks:
   - "Too little evidence at the review point can produce a premature increase. A test cap must reflect approved spend."
 safeguards:
-  - "Avoid setting a target from unreconciled historical CPA. Leave any unapproved monetary inputs as open business decisions."
+  - "Do not size the budget or set a target from CPA that mixes event types. A historical spend rate is a planning reference. Confirm approval and track real outcomes before increasing spend based on performance."
 validation_plan:
-  - "Confirm agreed limits and review criteria. At review, compare verified costs with the ceiling and escalate any change through the existing budget-test action."
+  - "Confirm agreed limits and review criteria. Where an unexplained event gap warrants monitoring, verify that the booking event fires correctly and test the alert or monitoring check with sufficient clicks and allowance for reporting lag. At review, compare verified costs with the ceiling."
 unresolved_questions:
   - "Confirm case-specific evidence availability and decision quality in the manual walkthrough."
 candidate_dependencies:
   []
 app_answer:
   insight: "Name the proposed spend decision and which business limits or outcome signals still need to be established."
-  action: "Agree an affordable test budget, an acceptable cost per qualified outcome, and a review point that allows for reporting lag and sufficient observations. If tracking is unverified, validate it before using lead costs to justify more spend. Once results meet the ceiling and there is approved headroom, use the existing budget-test action for any increase."
-  impact: "To look into. The test sets a clear spending limit and defines what evidence would justify a follow-up decision."
+  action: "Agree an affordable test budget, a qualified acquisition-cost ceiling and a review point. Use a comparable historical spend rate as a proposed starting reference when available, subject to approval. If sustained clicks coincided with an unexplained outcome gap, test tracking and put in place a check or alert for unusual zero-event runs before committing more spend. After lag and sufficient verified results, use the existing budget-test action if spend is constrained and approved headroom is available."
+  impact: "To look into. A capped restart limits spend based on unreliable costs and monitoring can surface a booking or tracking interruption early."
 production_change_reference: null
 review:
   reviewer: null
   reviewed_on: null
   decision: pending
   rationale: null
-revision_notes: []
+revision_notes:
+  - "Spend pilot S02\u2013S04 added a concrete spend reference, a conditional tracking check, and relaunch monitoring."

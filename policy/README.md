@@ -17,7 +17,8 @@ versioned and tested instead.
 - `thresholds.yaml`: house defaults. Every money figure is relative to the client's own ceiling, floor or spend, so one file serves every business.
 - `presets.yaml`: adjustments for kinds of business (lead gen, ecommerce, low volume, lifecycle stage). These are picked automatically from the client profile, never by client name.
 - `clients/<id>/profile.yaml`: business facts only (outcome definition, economics, verification, lag, computed volume). No rules.
-- `checks.py`: the calculations. Uses only the standard library plus PyYAML.
+- `checks.py`: the calculations. Standard library only; uses PyYAML if it is installed, otherwise the built-in `miniyaml.py` reader.
+- `miniyaml.py`: a small YAML reader for environments without PyYAML.
 - `run.py`: runs checks for one decision and prints the lines Paid Fox must quote.
 - `tests/`: unit tests. Run them with `python -m unittest discover policy/tests`.
 

@@ -4,7 +4,7 @@ Deterministic calculations that Paid Fox must run (or be given) before it writes
 recommendation. No judgement lives here: only arithmetic and the thresholds in
 thresholds.yaml / presets.yaml / clients/<id>/profile.yaml.
 
-Standard library only, plus PyYAML for loading the policy files.
+Standard library only. PyYAML is used if installed; otherwise the built-in miniyaml reader.
 Run the tests with:  python -m unittest discover policy/tests
 """
 
@@ -21,11 +21,19 @@ POLICY_DIR = Path(__file__).resolve().parent
 # Loading and resolving policy
 # --------------------------------------------------------------------------------------
 
-def _load_yaml(path: Path) -> dict:
-    import yaml  # imported lazily so the maths can be used without PyYAML
+def load_yaml_text(text: str):
+    """Parse YAML with PyYAML if installed, otherwise with the built-in miniyaml reader."""
+    try:
+        import yaml
+    except ModuleNotFoundError:
+        import miniyaml
+        return miniyaml.loads(text)
+    return yaml.safe_load(text)
 
+
+def _load_yaml(path: Path) -> dict:
     with open(path, encoding="utf-8") as fh:
-        return yaml.safe_load(fh) or {}
+        return load_yaml_text(fh.read()) or {}
 
 
 def _deep_merge(base: dict, extra: dict) -> dict:

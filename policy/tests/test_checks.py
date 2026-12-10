@@ -162,6 +162,39 @@ class Checkpoint(unittest.TestCase):
         self.assertNotIn("None", r["say"])
 
 
+class MiniYaml(unittest.TestCase):
+    def test_reads_policy_files_without_pyyaml(self):
+        import miniyaml
+        root = Path(__file__).resolve().parents[1]
+        t = miniyaml.loads((root / "thresholds.yaml").read_text())
+        self.assertEqual(t["stop_rule"]["zero_outcome_spend_multiple"], 3)
+        self.assertEqual(t["evidence_labels"]["leans_below"], 0.20)
+        p = miniyaml.loads((root / "presets.yaml").read_text())
+        self.assertIn("low_volume", p["presets"])
+
+    def test_reads_case_shapes(self):
+        import miniyaml
+        case = miniyaml.loads("""
+client: hue-therapy   # comment
+economics: {cpa_ceiling: 450}
+checks:
+  - type: default_spend
+    periods:
+      - {name: P1, days: 42, spend: 3360, outcomes: 230, value: 13776}
+  - {type: rate_check, base_events: 42, base_trials: 356, obs_events: 9.5, obs_trials: 48}
+  - type: segment_check
+    segment:
+      clicks: 56
+      outcomes: 2
+    n_segments: 10
+""")
+        self.assertEqual(case["economics"]["cpa_ceiling"], 450)
+        self.assertEqual(case["checks"][0]["periods"][0]["value"], 13776)
+        self.assertEqual(case["checks"][1]["obs_events"], 9.5)
+        self.assertEqual(case["checks"][2]["segment"]["clicks"], 56)
+        self.assertEqual(case["checks"][2]["n_segments"], 10)
+
+
 class Resolution(unittest.TestCase):
     def test_presets_selected_from_facts(self):
         res = checks.resolve_policy("hue-therapy")

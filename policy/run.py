@@ -131,13 +131,11 @@ def run_case(case: dict) -> list[dict]:
 
 
 def main(argv: list[str]) -> int:
-    import yaml
-
     if len(argv) != 2:
         print(__doc__)
         return 2
     with open(argv[1], encoding="utf-8") as fh:
-        case = yaml.safe_load(fh)
+        case = checks.load_yaml_text(fh.read())
     print("## Policy checks (quote these; do not recompute differently)\n")
     for r in run_case(case):
         print(f"- **{r['check']}**: {r['say']}")

@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: diagnose-acquisition-cost-increase-proposal
-    statement: "Compare click cost and spend pacing for aligned periods. Where recorded events are comparable, use events per click to explain the change in cost per recorded event. If spend and click costs stepped up, check what changed in budget or bidding and identify the keyword or segment that absorbed material spend with weaker recorded outcomes. Prioritize a controlled review of the largest supported spend decision. If evidence is too thin, hold at an approved reference level and gather data. Investigate event gaps separately and verify qualified outcomes before drawing qualified-cost conclusions or changing spend on that basis."
+    statement: "Compare click cost and spend pacing for aligned periods. Where recorded events are comparable, use events per click to explain the change in cost per recorded event. If spend and click costs stepped up, check what changed in budget or bidding and identify the keyword or segment that absorbed material spend with weaker recorded outcomes. Prioritize a controlled review of the largest supported spend decision. Use the policy cost_decomposition check to split the change into click price and outcomes per click, with a label for each. If the outcomes-per-click part is only 'leans' or 'consistent with normal variation', say so, name the direction, and diagnose the click-price part first. Investigate event gaps separately and verify qualified outcomes before drawing qualified-cost conclusions or changing spend on that basis."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-RCRPj2JmqCY"
@@ -33,7 +33,7 @@ claims:
 required_inputs:
   - "Spend, clicks, spend-day coverage, and comparable event counts by entity and date. Use dated budget and bid settings, traffic mix, and ad-position evidence where available. Require verified outcome data and lag for qualified acquisition-cost conclusions."
 preconditions:
-  - "There are comparable traffic and spend observations before and after the apparent change. Each outcome comparison additionally requires comparable event definitions and sufficient observations."
+  - "There are comparable traffic and spend observations before and after the apparent change. Each outcome comparison additionally requires comparable event definitions; the rate_check label states how strong it is."
 exclusions:
   - "Use verified and comparable outcomes for qualified-cost claims. Keep click-cost diagnosis available when outcome data is unverified. A change in placement or spend that coincides with higher CPC does not establish a cause."
 proposed_effect: "To look into. Pinpointing the spend or bidding change can help avoid repeating an expensive setup and informs where to start a controlled relaunch test."
@@ -48,9 +48,10 @@ unresolved_questions:
 candidate_dependencies:
   - action_id: cand-establish-verified-acquisition-cost
     when: "Establish comparable verified outcomes before judging qualified acquisition cost or taking performance-based spend action when outcome data is uncertain."
+policy_refs: [cost_decomposition, rate_check, review_point]
 app_answer:
-  insight: "Name which component changed and when. Show spend per active day and the largest affected segment where available. Explain whether the apparent change warrants intervention given sample size, event gaps, and comparability. Identify unknown historical settings."
-  action: "Compare click cost and spend pacing for aligned periods. Where recorded events are comparable, use events per click to explain the change in cost per recorded event. If spend and click costs stepped up, check what changed in budget or bidding and identify the keyword or segment that absorbed material spend with weaker recorded outcomes. Prioritize a controlled review of the largest supported spend decision. If evidence is too thin, hold at an approved reference level and gather data. Investigate event gaps separately and verify qualified outcomes before drawing qualified-cost conclusions or changing spend on that basis."
+  insight: "Name which component changed and when, quoting the cost_decomposition line: click-price factor, outcomes-per-click factor and its label. Show spend per active day and the largest affected segment where available. Identify event gaps and unknown historical settings."
+  action: "Compare click cost and spend pacing for aligned periods. Where recorded events are comparable, use events per click to explain the change in cost per recorded event. If spend and click costs stepped up, check what changed in budget or bidding and identify the keyword or segment that absorbed material spend with weaker recorded outcomes. Prioritize a controlled review of the largest supported spend decision. Use the policy cost_decomposition check to split the change into click price and outcomes per click, with a label for each. If the outcomes-per-click part is only 'leans' or 'consistent with normal variation', say so, name the direction, and diagnose the click-price part first. Investigate event gaps separately and verify qualified outcomes before drawing qualified-cost conclusions or changing spend on that basis."
   impact: "To look into. Pinpointing the spend or bidding change can help avoid repeating an expensive setup and informs where to start a controlled relaunch test."
 production_change_reference: null
 review:
@@ -59,5 +60,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Spend pilot S03 separated diagnosis of observed click costs from claims about qualified acquisition cost."
-  - "Round two R02 and R05 added an explicit hold branch and prioritization by evidenced spend exposure."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: set-relaunch-spend-guardrails-proposal
-    statement: "Agree an affordable test budget, a qualified acquisition-cost ceiling and a review point. Use a comparable historical spend rate as a proposed starting reference when available, subject to approval. If sustained clicks coincided with an unexplained outcome gap, test tracking and put in place a check or alert for unusual zero-event runs before committing more spend. After lag and sufficient verified results, use the existing budget-test action if spend is constrained and approved headroom is available."
+    statement: "Agree an affordable test budget, a qualified acquisition-cost ceiling and a review point. When no budget is supplied, propose the policy default_spend level (best sustained period that met the target) subject to approval, with its next step size. Set the stop rule from the policy zero_outcome_stop check (spend and day, counting only spend past the outcome lag). If sustained clicks coincided with an unexplained outcome gap, test tracking and put in place a check or alert for unusual zero-event runs before committing more spend. At the review_point sample and after lag, use the existing budget-test action if spend is constrained and approved headroom is available."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-_ohVgj5mIyA"
@@ -47,9 +47,10 @@ unresolved_questions:
   - "Confirm case-specific evidence availability and decision quality in the manual walkthrough."
 candidate_dependencies:
   []
+policy_refs: [default_spend, zero_outcome_stop, review_point, budget_step]
 app_answer:
   insight: "Name the proposed spend decision and which business limits or outcome signals still need to be established."
-  action: "Agree an affordable test budget, a qualified acquisition-cost ceiling and a review point. Use a comparable historical spend rate as a proposed starting reference when available, subject to approval. If sustained clicks coincided with an unexplained outcome gap, test tracking and put in place a check or alert for unusual zero-event runs before committing more spend. After lag and sufficient verified results, use the existing budget-test action if spend is constrained and approved headroom is available."
+  action: "Agree an affordable test budget, a qualified acquisition-cost ceiling and a review point. When no budget is supplied, propose the policy default_spend level (best sustained period that met the target) subject to approval, with its next step size. Set the stop rule from the policy zero_outcome_stop check (spend and day, counting only spend past the outcome lag). If sustained clicks coincided with an unexplained outcome gap, test tracking and put in place a check or alert for unusual zero-event runs before committing more spend. At the review_point sample and after lag, use the existing budget-test action if spend is constrained and approved headroom is available."
   impact: "To look into. A capped restart limits spend based on unreliable costs and monitoring can surface a booking or tracking interruption early."
 production_change_reference: null
 review:
@@ -58,4 +59,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Spend pilot S02\u2013S04 added a concrete spend reference, a conditional tracking check, and relaunch monitoring."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

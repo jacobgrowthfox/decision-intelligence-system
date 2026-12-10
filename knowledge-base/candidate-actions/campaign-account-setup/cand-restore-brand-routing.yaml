@@ -61,4 +61,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Hue Therapy S01 added a diagnostic branch for a potential brand coverage gap and separate conditions for destination eligibility and confirmed exclusion conflicts."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

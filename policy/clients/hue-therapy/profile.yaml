@@ -1,0 +1,25 @@
+# Client profile: Hue Therapy.
+# Only business facts and computed volume live here. No rules.
+# `null` = not yet supplied by the client; checks that need it say so.
+
+client_id: hue-therapy
+currency: DKK
+time_zone: Europe/Copenhagen
+business_model: lead_gen
+lifecycle_stage: establish_baseline
+
+outcome:
+  primary: verified_qualified_enquiry
+  proxy: start_booking
+  verification_available: false     # no CRM or booking-system import yet
+  lag_days: null                    # set when verification exists
+
+economics:
+  cpa_ceiling: null                 # DKK per verified qualified enquiry; ask the client
+  monthly_cap: null
+  capacity_per_month: null
+
+computed:                           # refreshed from the account, not asked
+  outcomes_per_month: 20            # Start Bookings, 12 Oct 2024 - 30 Apr 2025, approx.
+
+overrides: {}

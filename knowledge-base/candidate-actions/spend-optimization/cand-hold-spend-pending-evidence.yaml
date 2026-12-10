@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: hold-spend-pending-evidence-proposal
-    statement: "Keep the approved campaign budget when an apparent efficiency change is too uncertain to justify moving spend. For a relaunch without a live budget, propose a comparable historical spend rate as a starting reference subject to approval. Pool comparable periods and agree on a review point after reporting lag with enough verified outcomes to assess a material change."
+    statement: "Keep the approved campaign budget when the policy rate_check labels the change 'leans' or 'consistent with normal variation'. Say which way it leans. For a relaunch without a live budget, propose the policy default_spend level subject to approval. Every hold names its exit from the policy review_point check: the sample (clicks or outcomes), the expected date at current pace, and the action if the change becomes clear or fades."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-_ohVgj5mIyA"
@@ -25,22 +25,23 @@ required_inputs:
 preconditions:
   - "A performance-based spend change is being considered, but limited or inconsistent evidence cannot support it."
 exclusions:
-  - "Respect mandatory limits and existing safety or stop rules. Do not treat a historical spend rate as a configured budget or prescribe a universal minimum sample."
+  - "Respect mandatory limits and the policy stop_rule. Do not treat a historical spend rate as a configured budget. Use the policy review_point as the minimum sample; do not invent another. Do not hold when the label is 'clearly better' or 'clearly worse'."
 proposed_effect: "Holding avoids cutting useful volume or committing more spend based on an inconclusive change."
 risks:
   - "Waiting can delay a response to a real deterioration. Set a review point and check known tracking or delivery interruptions separately."
 safeguards:
-  - "Respect mandatory limits and existing safety or stop rules. Do not treat a historical spend rate as a configured budget or prescribe a universal minimum sample."
+  - "Respect mandatory limits and the policy stop_rule. Do not treat a historical spend rate as a configured budget. Use the policy review_point as the minimum sample; do not invent another. Do not hold when the label is 'clearly better' or 'clearly worse'."
 validation_plan:
   - "Confirm the reference rate, review window, and decision criteria. Revisit the hold when comparable verified outcomes and a material change support a decision."
 unresolved_questions:
   - "Confirm this decision branch in independent scenario scoring."
 candidate_dependencies:
   []
+policy_refs: [rate_check, review_point, default_spend, stop_rule]
 app_answer:
-  insight: "Show how recorded outcomes, spend per active day, and CPC changed. Explain when the available evidence is consistent with ordinary variation or a change in spend, and distinguish recorded events from verified outcomes."
-  action: "Keep the approved campaign budget when an apparent efficiency change is too uncertain to justify moving spend. For a relaunch without a live budget, propose a comparable historical spend rate as a starting reference subject to approval. Pool comparable periods and agree on a review point after reporting lag with enough verified outcomes to assess a material change."
-  impact: "Holding avoids cutting useful volume or committing more spend based on an inconclusive change."
+  insight: "Show how recorded outcomes, spend per active day, and CPC changed. Quote the rate_check line (expected vs observed, p, label) and state the direction it leans. Distinguish recorded events from verified outcomes."
+  action: "Hold at the approved level (or the default_spend proposal). Review at the review_point sample and date. If the change becomes clear in the good direction and verified cost meets the ceiling, move to the budget-test action. If it fades or turns worse, keep or reduce per the incremental check."
+  impact: "Holding avoids cutting useful volume or committing more spend on a change that is not yet clear. State the volume expected at the held level and the review date."
 production_change_reference: null
 review:
   reviewer: null
@@ -48,4 +49,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Proposed from round two R02 and R05. The source supports benchmarking acquisition costs. The hold and review branch is an extractor proposal."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

@@ -8,8 +8,9 @@ Apply to each completed record. Templates are not valid extracted records until 
 - [ ] Excerpts match the original transcript and support the claim in context. Interpretation is labeled separately from explicit expert statements.
 - [ ] When available, start/end seconds are nonnegative, end is at least start, and the timestamp URL points to the same video and start time.
 - [ ] When timing is unavailable, both time fields and timestamp URL are null, with a reason and a stable transcript locator.
-- [ ] Context, measurement windows, attribution limits, assumptions, and unknowns are retained. Thresholds and measured outcomes are not invented.
+- [ ] Context, measurement windows, attribution limits, assumptions, and unknowns are retained. Expert thresholds and measured outcomes are not invented. Decision thresholds are not written into records: they are referenced by key from GrowthFox house policy (`policy/`), which is versioned and tested separately.
 - [ ] Recurring principles have at least two independent sources, an independence rationale, linked scenarios, and documented conflicting evidence or a note that none was found in the reviewed material.
+- [ ] Candidate actions with branches name the `policy_refs` that decide them. Words like "enough", "material" or "inconclusive" point to a policy check.
 - [ ] Candidate actions specify required inputs, preconditions, exclusions, risks, safeguards, and a concrete validation plan. Unsupported details remain unresolved questions.
 - [ ] `production_eligible` remains false. No runtime import or automatic promotion is introduced. Any implementation is a separate approved and tested production change.
 - [ ] Review decisions distinguish evidence fidelity from demonstrated campaign effectiveness; revision notes preserve substantive changes.

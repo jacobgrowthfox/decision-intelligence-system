@@ -9,33 +9,27 @@ edges:
     type: required_when
     when: The budget decision relies on recent qualified outcome economics and the signal is unverified.
     satisfied_by: Recent outcomes are reconciled after reporting lag and can support the budget decision.
-    pilot_cases: [S04, S05]
   - prerequisite_action: cand-verify-conversion-signal
     dependent_action: cand-adjust-binding-bid-constraint
     type: required_when
     when: A bidding change relies on CPA or ROAS from a suspect or unverified conversion signal.
     satisfied_by: Campaign goals and recent qualified outcome economics are verified.
-    pilot_cases: [S04, S06]
   - prerequisite_action: cand-tighten-wasteful-search-coverage
     dependent_action: cand-test-budget-increase
     type: sequence_when
     when: Confirmed material query waste could explain budget pressure.
     satisfied_by: The waste is addressed and budget pressure is reassessed.
-    pilot_cases: [S02, S05]
   - prerequisite_action: cand-diagnose-limited-delivery
     dependent_action: cand-restore-brand-routing
     type: required_when
     when: Paid brand coverage is wanted and the intended destination has uncertain eligibility.
     satisfied_by: The intended destination is confirmed eligible for representative brand searches.
-    pilot_cases: [S01]
   - prerequisite_action: cand-correct-unintended-negative
     dependent_action: cand-restore-brand-routing
     type: required_when
     when: A confirmed unintended negative blocks the intended paid brand destination.
     satisfied_by: The conflicting negative is corrected at the relevant scope and eligibility is verified.
-    pilot_cases: [S01]
 parallel_checks:
   - action: cand-diagnose-limited-delivery
     independent_of: cand-verify-conversion-signal
     when: The diagnostic is about schedule, status, or gaps in recorded delivery.
-    pilot_cases: [S08, S09]

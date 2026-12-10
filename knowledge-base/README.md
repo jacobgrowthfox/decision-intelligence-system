@@ -10,6 +10,8 @@ A research workspace for extracting Google Ads specialists’ decision-making lo
 - `candidate-actions/`: proposals for GrowthFox’s YAML action library; never loaded automatically by the engine.
 - `schemas/`: YAML extraction templates and the validation checklist.
 
+Decision thresholds and calculations are GrowthFox house policy, kept outside this directory in [`policy/`](../policy/README.md). Scoring material lives in `evals/` and is not part of the library.
+
 ## Workflow
 
 1. **Register a source.** Create `sources/<video-title-slug>/` (append the video ID if needed to avoid collisions); keep `src-<youtube-video-id>` as the stable metadata ID. Copy `schemas/source.template.yaml` to `metadata.yaml`; preserve the original transcript as `transcript.vtt`, `transcript.srt`, or `transcript.txt`. Record the original video URL, speaker, channel, publication date, capture date, transcript method, and expertise evidence. Retain original timing and wording; store corrections separately. Record missing metadata as `null` with an explanation rather than inventing it.

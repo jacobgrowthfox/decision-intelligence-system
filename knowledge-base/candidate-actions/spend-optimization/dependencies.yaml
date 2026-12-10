@@ -9,6 +9,7 @@ edges:
     type: required_when
     when: The cost baseline relies on unverified conversion definitions, attribution, or qualification.
     satisfied_by: The signal and attributable qualified outcomes are verified for the same scope and reporting window.
+    proxy_branch: If verification is not possible yet, proceed on the labelled proxy outcome per policy/presets.yaml lead_gen.proxy_path, within the approved cap, with a verification date. Performance-based increases still wait.
   - prerequisite_action: cand-establish-verified-acquisition-cost
     dependent_action: cand-diagnose-acquisition-cost-increase
     type: required_when

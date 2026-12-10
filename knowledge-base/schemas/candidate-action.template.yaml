@@ -17,6 +17,15 @@ risks: []
 safeguards: []
 validation_plan: [] # Offline cases, contradictory cases, success criteria, human review.
 unresolved_questions: []
+policy_refs: [] # House-policy checks this action relies on (see policy/README.md).
+app_answer:
+  insight: "<observation; quote policy check lines and labels>"
+  action: "<entity and step; for a hold, the exit metric, value, date and both outcomes>"
+  impact: "<what the step achieves; estimates labelled>"
+  direction: "<better | worse | flat | unclear, from the check label>"
+  spend_level: "<figure, proposal, or no change>"
+  volume_effect: "<change in outcomes, even when cutting>"
+  decision_changes_if: "<the fact or number that would flip it>"
 production_change_reference: null # Optional separate reviewed implementation link.
 review:
   reviewer: null

@@ -1,0 +1,22 @@
+# Client profile: fictional example webshop (for tests and illustration only).
+
+client_id: example-webshop
+currency: EUR
+time_zone: Europe/Copenhagen
+business_model: ecommerce
+lifecycle_stage: scale
+
+outcome:
+  primary: order
+  proxy: null
+  verification_available: true      # orders reconcile with the shop system
+  lag_days: 3
+
+economics:
+  roas_floor: 2.5                   # break-even on contribution margin
+  monthly_cap: null
+
+computed:
+  outcomes_per_month: 200
+
+overrides: {}

@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: test-budget-increase-proposal
-    statement: "If measurement or acceptable acquisition cost is unverified, hold the budget and resolve the missing evidence. If qualified economics support expansion, confirm budget headroom and test one increase within the approved cap after addressing material unresolved waste."
+    statement: "If measurement or acceptable acquisition cost is unverified, hold the budget and resolve the missing evidence. If qualified economics support expansion, confirm budget headroom and test one increase of at most the policy budget_step (20% by default) within the approved cap after addressing material unresolved waste. Keep it only if the policy incremental check says so."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-57dmkmi9vmE"
@@ -70,7 +70,7 @@ candidate_dependencies:
     when: "Address confirmed material irrelevant spend before an increase when it could resolve the budget pressure."
 app_answer:
   insight: "State loss to budget alongside available rank loss, actual spend versus the dated budget and cost per verified outcome. Mark unknown budget history, conversion lag or lead quality where they change the decision."
-  action: "If measurement or acceptable acquisition cost is unverified, hold the budget and resolve the missing evidence. If qualified economics support expansion, confirm budget headroom and test one increase within the approved cap after addressing material unresolved waste."
+  action: "If measurement or acceptable acquisition cost is unverified, hold the budget and resolve the missing evidence. If qualified economics support expansion, confirm budget headroom and test one increase of at most the policy budget_step (20% by default) within the approved cap after addressing material unresolved waste. Keep it only if the policy incremental check says so."
   impact: "To look into when holding budget to verify economics. Room to grow when an increase is justified. Use an incremental estimate only when adequately supported."
 production_change_reference: null
 review:
@@ -79,4 +79,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Hue Therapy S05 aligned the impact label with the selected branch and added context for interpreting budget pressure."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

@@ -1,0 +1,60 @@
+# GrowthFox house policy: default thresholds.
+#
+# These are GrowthFox's own decision rules, not expert claims. They need no transcript
+# citation; they need an owner, a version and tests (policy/tests). Where a default was
+# informed by a source, the source is noted under `informed_by` for reference only.
+#
+# Every money threshold is RELATIVE to the client's own economics (a multiple of the
+# client's ceiling, a percentage of current spend), so one file serves every business.
+# Presets (presets.yaml) and client profiles (clients/<id>/profile.yaml) override keys
+# here, in that order.
+
+version: 0.1.0
+owner: GrowthFox
+status: pilot
+
+# How strong is the evidence for a difference?
+# p = one-sided probability of seeing a result at least this far from the baseline
+# if nothing had really changed (Poisson / binomial, computed in checks.py).
+evidence_labels:
+  clear_below: 0.05     # p < 0.05            -> "clear"
+  leans_below: 0.20     # 0.05 <= p < 0.20    -> "leans better" / "leans worse"
+                        # p >= 0.20           -> "consistent with normal variation"
+
+# When can a campaign be stopped for producing nothing?
+stop_rule:
+  zero_outcome_spend_multiple: 3   # stop at 3 x ceiling spent with 0 outcomes
+                                   # (if true cost = ceiling, P(0) = e^-3, about 5%)
+  matured_spend_only: true         # count only spend whose outcome lag has passed
+  proxy_zero_also_triggers_tracking_check: true
+
+# How fast can spend move?
+budget_step:
+  max_step_pct: 20
+  min_days_between_steps: 7
+  keep_step_only_if: marginal_meets_target   # see incremental.*
+  informed_by:
+    - "src-_ohVgj5mIyA / other collected sources: '20% rule', increase every 5-7 days"
+
+# Comparing two spend levels (planning or after a test).
+incremental:
+  always_compute: true                 # whenever two spend levels are compared
+  judge_on: marginal                   # never the blended average
+  uplift_must_be_distinguishable: true # uplift label must be at least "leans better"
+                                       # before marginal cost is treated as real
+
+# What spend level to propose when none is supplied.
+default_spend:
+  min_period_days: 28
+  selection: best_efficiency_meeting_target   # among sustained periods
+  then: step_up_by_budget_step
+  label: proposal_subject_to_approval
+
+# When to review a hold or a test.
+review_point:
+  # review when the sample would make the currently observed difference "clear"
+  target_p: 0.05
+  must_state: [metric, value, expected_date, action_if_met, action_if_not_met]
+
+# Volume (outcomes per period) below which the low_volume preset applies.
+low_volume_outcomes_per_month: 30

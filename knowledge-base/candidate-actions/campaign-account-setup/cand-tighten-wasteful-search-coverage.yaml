@@ -67,4 +67,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Hue Therapy S02 exposed the need to specify match type, scope and coverage checks for recurring unwanted query variants."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

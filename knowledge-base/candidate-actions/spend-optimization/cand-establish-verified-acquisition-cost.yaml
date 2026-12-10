@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: establish-verified-acquisition-cost-proposal
-    statement: "Reuse conversion verification where needed. Calculate spend per verified qualified outcome using aligned attribution and reporting windows. Use only reconciled, comparable periods as the historical baseline. If none qualify, establish a new baseline during the relaunch."
+    statement: "Reuse conversion verification where needed. Calculate spend per verified qualified outcome using aligned attribution and reporting windows. Use only reconciled, comparable periods as the historical baseline. If none qualify, establish a new baseline during the relaunch. If verification is not yet possible, use the client's proxy outcome per the policy proxy path: label it as a proxy, decide within the approved cap, and set a date to put verification in place. Missing verification never blocks a hold, a stop or a cut."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-spotify-4i811LG46zvN3PP3BQivf1"
@@ -48,9 +48,10 @@ unresolved_questions:
 candidate_dependencies:
   - action_id: cand-verify-conversion-signal
     when: "Verify the signal before accepting a historical baseline when conversion definitions, attribution, or qualification are unverified."
+policy_refs: [proxy_path]
 app_answer:
   insight: "Show spend, recorded outcomes and the strongest reason to question comparability. Name the periods that can be reconciled and those still unknown."
-  action: "Reuse conversion verification where needed. Calculate spend per verified qualified outcome using aligned attribution and reporting windows. Use only reconciled, comparable periods as the historical baseline. If none qualify, establish a new baseline during the relaunch."
+  action: "Reuse conversion verification where needed. Calculate spend per verified qualified outcome using aligned attribution and reporting windows. Use only reconciled, comparable periods as the historical baseline. If none qualify, establish a new baseline during the relaunch. If verification is not yet possible, use the client's proxy outcome per the policy proxy path: label it as a proxy, decide within the approved cap, and set a date to put verification in place. Missing verification never blocks a hold, a stop or a cut."
   impact: "To look into. A verified baseline gives the business a basis for evaluating spend."
 production_change_reference: null
 review:

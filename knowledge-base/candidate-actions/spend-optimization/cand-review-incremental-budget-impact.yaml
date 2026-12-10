@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: review-incremental-budget-impact-proposal
-    statement: "Review a completed budget test against its agreed limits. If the cohort is still within verification lag, freeze further increases and resolve pending outcomes before judging it. Compare additional actual spend with the added verified outcomes expected above a comparable baseline. Retain the increase only if the evidence supports additional volume at an acceptable incremental cost and there is capacity. If there is no incremental gain or cost exceeds the ceiling, roll back under the agreed stop rule. If the comparison is inconclusive, stop expansion and use the agreed fallback."
+    statement: "Review a completed budget test against its agreed limits. If the cohort is still within verification lag, freeze further increases and resolve pending outcomes before judging it. Compare additional actual spend with the added verified outcomes expected above a comparable baseline. Retain the increase only if the evidence supports additional volume at an acceptable incremental cost and there is capacity. If there is no incremental gain or cost exceeds the ceiling, roll back under the agreed stop rule. Use the policy incremental check: the uplift must be at least 'leans better' and the marginal cost must meet the ceiling (or marginal ROAS the floor) to keep the higher level; otherwise return to the lower level and state how many outcomes that is expected to give up, possibly none."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-_ohVgj5mIyA"
@@ -21,9 +21,9 @@ claims:
         timestamp_url: "https://www.youtube.com/watch?v=_ohVgj5mIyA&t=306s"
         relationship: "supports"
 required_inputs:
-  - "Implemented budget change and test dates, actual spend, same-exposure baseline or comparator, consistently attributed verified outcomes, pending statuses and lag, incremental cost ceiling, capacity and stop rules."
+  - "Implemented budget change and test dates, actual spend, same-exposure baseline or comparator, consistently attributed verified outcomes, pending statuses and lag, incremental cost ceiling or ROAS floor, capacity and stop rules. Applies to any comparison of two spend levels, including planning a level from historical periods."
 preconditions:
-  - "A budget increase has been implemented and is due for review. A mature cohort and comparable baseline are required to make an efficiency decision."
+  - "Two spend levels are being compared: a budget increase due for review, or a choice between historical spend levels when planning. A mature cohort and comparable baseline are required to make an efficiency decision."
 exclusions:
   - "Do not divide additional spend by zero or negative uplift. Do not use the test period's average CPA as evidence of incremental performance. Treat uncontrolled before-and-after estimates as provisional and enforce hard limits regardless of lag."
 proposed_effect: "A mature incremental comparison helps retain only spend that buys enough additional qualified outcomes at an acceptable cost."
@@ -40,10 +40,11 @@ candidate_dependencies:
     when: "Review after an approved increase was implemented and the test interval reached its review point."
   - action_id: cand-establish-verified-acquisition-cost
     when: "Resolve verification or baseline coverage gaps before judging incremental efficiency."
+policy_refs: [incremental, budget_step]
 app_answer:
   insight: "Show actual spend and verified outcomes at the higher budget against a comparable baseline for the same exposure. Identify pending verifications and distinguish average cost from the cost of the additional outcomes."
-  action: "Review a completed budget test against its agreed limits. If the cohort is still within verification lag, freeze further increases and resolve pending outcomes before judging it. Compare additional actual spend with the added verified outcomes expected above a comparable baseline. Retain the increase only if the evidence supports additional volume at an acceptable incremental cost and there is capacity. If there is no incremental gain or cost exceeds the ceiling, roll back under the agreed stop rule. If the comparison is inconclusive, stop expansion and use the agreed fallback."
-  impact: "A mature incremental comparison helps retain only spend that buys enough additional qualified outcomes at an acceptable cost."
+  action: "Review a completed budget test against its agreed limits. If the cohort is still within verification lag, freeze further increases and resolve pending outcomes before judging it. Compare additional actual spend with the added verified outcomes expected above a comparable baseline. Retain the increase only if the evidence supports additional volume at an acceptable incremental cost and there is capacity. If there is no incremental gain or cost exceeds the ceiling, roll back under the agreed stop rule. Use the policy incremental check: the uplift must be at least 'leans better' and the marginal cost must meet the ceiling (or marginal ROAS the floor) to keep the higher level; otherwise return to the lower level and state how many outcomes that is expected to give up, possibly none."
+  impact: "State the spend saved or added and the volume effect (outcomes gained or given up per period). A mature incremental comparison keeps only spend that buys enough additional qualified outcomes at an acceptable cost."
 production_change_reference: null
 review:
   reviewer: null
@@ -51,4 +52,4 @@ review:
   decision: pending
   rationale: null
 revision_notes:
-  - "Proposed from round two R10. The source supports benchmarking against acceptable acquisition costs. The marginal review and rollback criteria are extractor proposals."
+  - "Revised during scenario scoring; history in evals/revision-history.md."

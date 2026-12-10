@@ -1,0 +1,48 @@
+# Presets: adjustments for kinds of business, applied between the house defaults
+# and the client profile. A preset is selected automatically from the client profile
+# (see `applies_when`), never by naming a client. Add a preset only when a pattern
+# repeats across clients; one unusual client gets a profile override instead.
+
+version: 0.1.0
+
+presets:
+  lead_gen:
+    applies_when: "profile.business_model == 'lead_gen'"
+    outcome_metric: cost_per_outcome      # judged against profile.economics.cpa_ceiling
+    requires: [outcome.primary, outcome.lag_days, economics.cpa_ceiling]
+    proxy_path:
+      # When verification is not available, decide on the proxy with a label,
+      # within the approved cap, and set a verification date. Never block forever.
+      allowed: true
+      label: "based on {proxy}, not verified {primary}"
+      performance_based_increase: false   # increases wait for verified outcomes
+
+  ecommerce:
+    applies_when: "profile.business_model == 'ecommerce'"
+    outcome_metric: roas                  # judged against profile.economics.roas_floor
+    requires: [economics.roas_floor]
+    incremental:
+      measure: marginal_roas              # extra revenue / extra spend
+
+  low_volume:
+    applies_when: "outcomes_per_month < thresholds.low_volume_outcomes_per_month"
+    overrides:
+      budget_step:
+        min_days_between_steps: 14
+    notes:
+      - "Report direction labels rather than verdicts until the review-point sample is reached."
+      - "Automated bidding guidance in the collected sources commonly cites about 30 conversions a month; treat Smart Bidding changes with care below that."
+
+  establish_baseline:
+    applies_when: "profile.lifecycle_stage == 'establish_baseline'"
+    overrides:
+      default_spend:
+        selection: best_efficiency_meeting_target
+    rules:
+      - "Hold spend at the approved level until the review point; every hold states its exit."
+      - "Performance-based increases require verified outcomes (or the preset's proxy rule)."
+
+  scale:
+    applies_when: "profile.lifecycle_stage == 'scale'"
+    rules:
+      - "Budget steps allowed per budget_step when the last step's marginal result met the target."

@@ -71,6 +71,12 @@ class ZeroOutcomeStop(unittest.TestCase):
 
 
 class Incremental(unittest.TestCase):
+    def test_within_target_but_unclear_keeps_testing(self):
+        base = {"spend": 3000, "outcomes": 10, "days": 30}
+        test = {"spend": 3900, "outcomes": 13, "days": 30}   # 300 per extra, unclear uplift
+        r = checks.incremental(base, test, LABELS, "cpa", 400)
+        self.assertTrue(r["decision"].startswith("inconclusive within target"))
+
     def test_average_under_ceiling_but_marginal_over(self):
         base = {"spend": 3000, "outcomes": 20, "days": 30}   # 150 each
         test = {"spend": 4500, "outcomes": 22, "days": 30}   # 205 average
@@ -117,6 +123,43 @@ class SampleAndDefaults(unittest.TestCase):
         self.assertAlmostEqual(r["proposal_daily"], 50)
         self.assertAlmostEqual(r["next_step_daily"], 60)
         self.assertFalse(r["steps"][0]["meets_target"])  # marginal 2.0 < 2.5
+
+
+class FractionalAndSegments(unittest.TestCase):
+    def test_fractional_counts_are_conservative(self):
+        up = checks.rate_check(10, 100, 7.5, 40, LABELS)     # expected 4, tested as 7
+        self.assertAlmostEqual(up["p"], checks.poisson_sf(4.0, 7))
+        down = checks.rate_check(10, 100, 1.5, 40, LABELS)   # tested as 2
+        self.assertAlmostEqual(down["p"], checks.poisson_cdf(4.0, 2))
+
+    def test_segment_against_rest_and_adjusted_for_n(self):
+        seg = {"clicks": 50, "outcomes": 1, "cost": 1500, "impressions": 400, "days": 100}
+        camp = {"clicks": 1000, "outcomes": 150, "cost": 30000}
+        one = checks.segment_check(seg, camp, 1, LABELS)
+        many = checks.segment_check(seg, camp, 20, LABELS)
+        self.assertGreater(many["p_adjusted"], one["p_adjusted"])
+        self.assertTrue(any("small lever" in f for f in one["flags"]))
+        self.assertTrue(any("tiny reach" in f for f in one["flags"]))
+
+    def test_volume_change_proportional(self):
+        r = checks.volume_change(150, 100, 30, 56, lost_is_budget=0.4)
+        self.assertAlmostEqual(r["outcomes_per_28_days"], 15)
+        self.assertAlmostEqual(r["new_outcomes_per_28_days"], 10)
+        self.assertIn("budget-limited", r["say"])
+
+
+class Checkpoint(unittest.TestCase):
+    def test_checkpoint_caps_long_samples(self):
+        r = checks.review_point(0.12, 0.10, 100, 5, 0.05, checkpoint_days=28, days_elapsed=10)
+        self.assertLessEqual(r["checkpoint_day"], 28)
+
+    def test_checkpoint_reached_now(self):
+        r = checks.review_point(0.12, 0.10, 150, 5, 0.05, checkpoint_days=28, days_elapsed=28)
+        self.assertIn("reached now", r["say"])
+
+    def test_unknown_pace(self):
+        r = checks.review_point(0.12, 0.18, 20, None, 0.05)
+        self.assertNotIn("None", r["say"])
 
 
 class Resolution(unittest.TestCase):

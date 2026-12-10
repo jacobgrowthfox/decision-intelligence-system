@@ -3,7 +3,7 @@
 # (see `applies_when`), never by naming a client. Add a preset only when a pattern
 # repeats across clients; one unusual client gets a profile override instead.
 
-version: 0.1.0
+version: 0.2.0
 
 presets:
   lead_gen:

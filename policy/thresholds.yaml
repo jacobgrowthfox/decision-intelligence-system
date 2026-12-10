@@ -9,7 +9,7 @@
 # Presets (presets.yaml) and client profiles (clients/<id>/profile.yaml) override keys
 # here, in that order.
 
-version: 0.1.0
+version: 0.2.0
 owner: GrowthFox
 status: pilot
 
@@ -40,8 +40,24 @@ budget_step:
 incremental:
   always_compute: true                 # whenever two spend levels are compared
   judge_on: marginal                   # never the blended average
-  uplift_must_be_distinguishable: true # uplift label must be at least "leans better"
-                                       # before marginal cost is treated as real
+  decisions:                           # three outcomes
+    over_target: return_to_lower       # marginal cost above ceiling / ROAS below floor
+    within_target_clear_uplift: keep_higher
+    within_target_unclear_uplift: keep_testing_higher   # don't revert: small accounts
+                                                        # rarely show a clear uplift
+    no_uplift: return_to_lower
+
+# Comparing one segment (keyword, audience, device) with the rest.
+segment:
+  compare_against: rest_of_campaign    # never another small segment
+  adjust_for_n_segments: true          # best/worst of N is biased; label uses adjusted p
+  small_lever_share_of_spend: 0.10
+  tiny_reach_impressions_per_day: 10   # below this, volume is search-limited
+
+# Estimating what a spend change does to volume.
+volume_change:
+  method: proportional_at_current_rate
+  budget_limited_above_lost_is: 0.10
 
 # What spend level to propose when none is supplied.
 default_spend:
@@ -52,8 +68,11 @@ default_spend:
 
 # When to review a hold or a test.
 review_point:
-  # review when the sample would make the currently observed difference "clear"
+  # The statistical sample is reported, but the review happens at the operating
+  # checkpoint: whichever comes first of that sample or `operating_checkpoint_days`.
+  # Not clear by the checkpoint -> treat as no material change, decide on economics.
   target_p: 0.05
+  operating_checkpoint_days: 28
   must_state: [metric, value, expected_date, action_if_met, action_if_not_met]
 
 # Volume (outcomes per period) below which the low_volume preset applies.

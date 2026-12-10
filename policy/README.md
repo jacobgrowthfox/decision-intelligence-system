@@ -34,8 +34,10 @@ Precedence: house default → presets (in order) → client `overrides`.
 | `rate_check` | Any "did X get better or worse" on counts (bookings per click, orders per day) | Use the label wording exactly: *clearly better/worse*, *leans better/worse*, or *consistent with normal variation*. "Leans" means say the direction; don't just say "too early". |
 | `cost_decomposition` | Cost per outcome changed | Name which part moved (click price or outcomes per click) and how certain each is. |
 | `zero_outcome_stop` | Someone wants to stop for lack of results | Give the stop point (spend and day), counting only spend past the outcome lag. Don't stop before it unless tracking is broken. |
-| `incremental` | **Any** comparison of two spend levels, planned or past | Judge on the marginal figure, never the blended average. Follow the decision line. State the volume effect. |
-| `review_point` | Recommending a hold or waiting for data | Turn "wait" into "review at N clicks / around day D". |
+| `incremental` | **Any** comparison of two spend levels, planned or past | Judge on the marginal figure, never the blended average. There are three outcomes: over the target → return to the lower level; within it with a real uplift → keep; within it but not yet clear → keep testing the higher level and review (don't revert). State the volume effect. |
+| `segment_check` | One keyword, audience, device or other segment looks better or worse | Compare it with the rest of the campaign, never with another small segment. Use the adjusted label (it allows for picking the best or worst of N), and give the size of the lever. A "tiny reach" flag means more budget won't scale it. |
+| `volume_change` | Any proposed cut or increase, including one the business has mandated | Give the estimated change in outcomes per 28 days, labelled as an estimate. |
+| `review_point` | Recommending a hold or waiting for data | Review at the operating checkpoint (at most 28 days by default), not at a distant statistical sample. If the change isn't clear by then, treat it as no material change and decide on the economics. |
 | `default_spend` | No budget was supplied | Propose the figure as a proposal subject to approval, with the next step size. |
 
 ## Answer contract

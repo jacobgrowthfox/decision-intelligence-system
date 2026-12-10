@@ -3,7 +3,8 @@
 Usage:
     python policy/run.py path/to/case.yaml
 
-A case file names the client (a folder under policy/clients/) and lists checks:
+A case file names the client (a folder under policy/clients/), or gives an inline
+`profile:` with the same fields as a profile.yaml for a business with no folder, and lists checks:
 
     client: hue-therapy
     economics:            # optional: case-specific values that override the profile
@@ -34,7 +35,18 @@ A case file names the client (a folder under policy/clients/) and lists checks:
         base_rate: 0.12
         obs_rate: 0.18
         trials_so_far: 50
-        trials_per_day: 5
+        trials_per_day: 5         # optional; omit if unknown
+        days_elapsed: 10          # optional
+      - type: segment_check       # one keyword/audience/device vs the rest of the campaign
+        segment:  {clicks: 40, outcomes: 1, cost: 1200, impressions: 300, days: 90}
+        campaign: {clicks: 900, outcomes: 120, cost: 30000}
+        n_segments: 12            # how many segments it was picked from
+      - type: volume_change       # what a spend change does to outcome volume
+        current_daily: 150
+        new_daily: 120
+        outcomes: 20              # outcomes over `days` at the current level
+        days: 56
+        lost_is_budget: 0.3       # optional: impression share lost to budget
       - type: default_spend
         periods:
           - {name: P1, days: 30, spend: 3000, outcomes: 30}
@@ -53,7 +65,10 @@ import checks  # noqa: E402
 
 
 def run_case(case: dict) -> list[dict]:
-    resolved = checks.resolve_policy(case["client"])
+    if "profile" in case:
+        resolved = checks.resolve_policy(profile=case["profile"])
+    else:
+        resolved = checks.resolve_policy(case["client"])
     policy, profile = resolved["policy"], resolved["profile"]
     econ = {**(profile.get("economics") or {}), **(case.get("economics") or {})}
     # A case may state facts that differ from the profile (e.g. verification now exists).
@@ -91,7 +106,19 @@ def run_case(case: dict) -> list[dict]:
             out.append(checks.incremental(c["base"], c["test"], labels, target_type, target))
         elif t == "review_point":
             out.append(checks.review_point(c["base_rate"], c["obs_rate"], c["trials_so_far"],
-                                           c["trials_per_day"], policy["review_point"]["target_p"]))
+                                           c.get("trials_per_day"), policy["review_point"]["target_p"],
+                                           policy["review_point"]["operating_checkpoint_days"],
+                                           c.get("days_elapsed")))
+        elif t == "segment_check":
+            seg = policy["segment"]
+            out.append(checks.segment_check(c["segment"], c["campaign"], c["n_segments"], labels,
+                                            seg["small_lever_share_of_spend"],
+                                            seg["tiny_reach_impressions_per_day"],
+                                            c.get("higher_is_better", True)))
+        elif t == "volume_change":
+            out.append(checks.volume_change(c["current_daily"], c["new_daily"], c["outcomes"],
+                                            c["days"], c.get("lost_is_budget"),
+                                            policy["volume_change"]["budget_limited_above_lost_is"]))
         elif t == "default_spend":
             if target is None:
                 raise SystemExit("default_spend needs a target (profile or case economics)")

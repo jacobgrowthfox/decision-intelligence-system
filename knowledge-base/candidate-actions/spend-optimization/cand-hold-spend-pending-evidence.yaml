@@ -8,7 +8,7 @@ scenario_ids: []
 principle_ids: []
 claims:
   - id: hold-spend-pending-evidence-proposal
-    statement: "Keep the approved campaign budget when the policy rate_check labels the change 'leans' or 'consistent with normal variation'. Say which way it leans. For a relaunch without a live budget, propose the policy default_spend level subject to approval. Every hold names its exit from the policy review_point check: the sample (clicks or outcomes), the expected date at current pace, and the action if the change becomes clear or fades."
+    statement: "Keep the approved campaign budget when the policy rate_check labels the change 'leans' or 'consistent with normal variation'. Say which way it leans. For a relaunch without a live budget, propose the policy default_spend level subject to approval. Every hold names its exit from the policy review_point check: the operating checkpoint (at most 28 days by default), and the action if the change becomes clear or fades. If it is not clear by the checkpoint, treat it as no material change and decide on the economics."
     attribution: extractor_proposal
     evidence:
       - source_id: "src-_ohVgj5mIyA"

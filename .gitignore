@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Test and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# dbt (warehouse/)
+warehouse/target/
+warehouse/dbt_packages/
+warehouse/logs/
+
+# Secrets and local config: never commit credentials
+.env
+.env.*
+!.env.example
+google-ads.yaml
+*credentials*.json
+*service-account*.json
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store

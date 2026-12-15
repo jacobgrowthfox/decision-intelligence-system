@@ -1,0 +1,21 @@
+[project]
+name = "decision-intelligence-system"
+version = "0.0.0"
+description = "Analyzes Google Ads account data and produces specialist-grade optimization recommendations."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["ingestion", "engine", "playbook", "agent", "delivery", "feedback", "evals"]
+# knowledge-base/ is research only and must never be imported or collected.
+norecursedirs = ["knowledge-base", ".git", ".venv", "venv", "warehouse/target"]
+addopts = "-ra --strict-markers"
+
+[tool.setuptools]
+# No importable packages yet; revisit when the first slice adds code.
+packages = []

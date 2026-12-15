@@ -4,7 +4,10 @@ version = "0.0.0"
 description = "Analyzes Google Ads account data and produces specialist-grade optimization recommendations."
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "PyYAML>=6",
+    "jsonschema>=4.18",
+]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
@@ -15,7 +18,10 @@ testpaths = ["ingestion", "engine", "playbook", "agent", "delivery", "feedback",
 # knowledge-base/ is research only and must never be imported or collected.
 norecursedirs = ["knowledge-base", ".git", ".venv", "venv", "warehouse/target"]
 addopts = "-ra --strict-markers"
+pythonpath = ["."]
 
 [tool.setuptools]
-# No importable packages yet; revisit when the first slice adds code.
-packages = []
+packages = ["playbook"]
+
+[tool.setuptools.package-data]
+playbook = ["schema/*.json"]

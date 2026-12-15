@@ -1,0 +1,616 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://growthfox.io/decision-intelligence/playbook/action.schema.json",
+  "title": "Playbook action",
+  "description": "One executable playbook action with a typed trigger. Files under playbook/actions/ are produced only by the promotion gate. Actions hold no threshold numbers: parameter values come from versioned stores through each parameter's resolution layers. Structural rules live here; cross-field rules (expression names, layer order, limit/tolerance separation, provenance counts) are checked by playbook/validate.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "version",
+    "status",
+    "title",
+    "category",
+    "channel",
+    "output",
+    "trigger",
+    "exclusions",
+    "safeguards",
+    "provenance",
+    "eval_cases"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "id": {
+      "description": "Stable action ID. Never reused.",
+      "type": "string",
+      "pattern": "^act-[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "version": {
+      "description": "Semantic version of this action definition.",
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "active",
+        "retired"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "category": {
+      "enum": [
+        "setup",
+        "spend",
+        "creative",
+        "audiences"
+      ]
+    },
+    "channel": {
+      "description": "Ad platform and the campaign types (Google Ads) or campaign objectives (Meta) the action applies to. One platform per action.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "platform",
+        "campaign_types"
+      ],
+      "properties": {
+        "platform": {
+          "enum": [
+            "google_ads",
+            "meta_ads"
+          ]
+        },
+        "campaign_types": {
+          "description": "Use [\"any\"] alone for every type.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string"
+          },
+          "if": {
+            "contains": {
+              "const": "any"
+            }
+          },
+          "then": {
+            "maxItems": 1
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "platform": {
+                "const": "google_ads"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "campaign_types": {
+                "items": {
+                  "enum": [
+                    "any",
+                    "search",
+                    "shopping",
+                    "performance_max",
+                    "display",
+                    "video",
+                    "demand_gen",
+                    "app"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "platform": {
+                "const": "meta_ads"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "campaign_types": {
+                "items": {
+                  "enum": [
+                    "any",
+                    "awareness",
+                    "traffic",
+                    "engagement",
+                    "leads",
+                    "app_promotion",
+                    "sales"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "output": {
+      "description": "What a firing produces. Every output is a proposal for human approval.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "summary"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "review_task",
+            "proposed_change"
+          ]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "trigger": {
+      "$ref": "#/$defs/trigger"
+    },
+    "exclusions": {
+      "description": "Runtime checks evaluated before the trigger. Each suppresses the action or makes it emit unknown.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/exclusion"
+      }
+    },
+    "safeguards": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "$ref": "#/$defs/safeguard"
+      },
+      "allOf": [
+        {
+          "contains": {
+            "properties": {
+              "kind": {
+                "const": "human_approval"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          }
+        },
+        {
+          "contains": {
+            "properties": {
+              "kind": {
+                "const": "no_automatic_mutation"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          }
+        }
+      ]
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "eval_cases": {
+      "description": "Repository-relative paths under evals/cases/. Existence is checked by the promotion gate, not here.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "normal",
+        "missing_or_stale",
+        "contradictory"
+      ],
+      "properties": {
+        "normal": {
+          "$ref": "#/$defs/case_paths"
+        },
+        "missing_or_stale": {
+          "$ref": "#/$defs/case_paths"
+        },
+        "contradictory": {
+          "$ref": "#/$defs/case_paths"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "identifier": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "expression": {
+      "description": "Restricted expression over declared inputs and parameters: arithmetic, comparisons, and/or/not, numeric literals. Checked by playbook/validate.py.",
+      "type": "string",
+      "minLength": 1
+    },
+    "trigger": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "detector",
+        "inputs",
+        "conditions",
+        "parameters",
+        "scope",
+        "data_freshness_hours",
+        "on_missing_inputs",
+        "on_stale_data"
+      ],
+      "properties": {
+        "detector": {
+          "$ref": "#/$defs/identifier"
+        },
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/input"
+          }
+        },
+        "conditions": {
+          "description": "Each condition that holds produces its own finding.",
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/condition"
+          }
+        },
+        "parameters": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/identifier"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/parameter"
+          }
+        },
+        "scope": {
+          "enum": [
+            "account",
+            "campaign",
+            "ad_group",
+            "asset_group",
+            "keyword",
+            "search_term",
+            "product"
+          ]
+        },
+        "window_days": {
+          "description": "Evaluation window in days. Omit when the inputs define the window (e.g. month to date).",
+          "type": "integer",
+          "minimum": 1
+        },
+        "data_freshness_hours": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "on_missing_inputs": {
+          "const": "emit_unknown"
+        },
+        "on_stale_data": {
+          "const": "emit_unknown"
+        }
+      }
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "type",
+        "source"
+      ],
+      "properties": {
+        "name": {
+          "$ref": "#/$defs/identifier"
+        },
+        "type": {
+          "enum": [
+            "number",
+            "integer",
+            "boolean"
+          ]
+        },
+        "unit": {
+          "type": "string"
+        },
+        "source": {
+          "description": "warehouse: measured data; client_profile: business context the client supplied; calendar: dates in the account timezone; engine: deterministic values derived by engine/ (schedules, forecasts).",
+          "enum": [
+            "warehouse",
+            "client_profile",
+            "calendar",
+            "engine"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "role": {
+          "description": "approved_limit: a spending ceiling the client approved. It must be checked by its own condition and never combined with an alert_sensitivity parameter.",
+          "enum": [
+            "approved_limit"
+          ]
+        }
+      }
+    },
+    "parameter": {
+      "description": "A tunable value resolved at runtime through its layers, in order: house_policy, account_calibrated, client_profile. The last layer that supplies a value wins; if none does, the trigger emits unknown. The layer used is shown with the finding.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "role",
+        "unit",
+        "resolution"
+      ],
+      "properties": {
+        "role": {
+          "enum": [
+            "alert_sensitivity"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "type": "string"
+        },
+        "resolution": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/resolution_layer"
+          }
+        }
+      }
+    },
+    "exclusion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "condition",
+        "effect"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "condition": {
+          "$ref": "#/$defs/expression"
+        },
+        "effect": {
+          "enum": [
+            "suppress",
+            "emit_unknown"
+          ]
+        }
+      }
+    },
+    "safeguard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "description"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "human_approval",
+            "no_automatic_mutation",
+            "show_provenance",
+            "show_parameter_basis",
+            "cooldown",
+            "impact_cap"
+          ]
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "provenance": {
+      "description": "Copied from the candidate by the promotion gate so the app can show it without reading knowledge-base/.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_id",
+        "candidate_path",
+        "source_ids",
+        "independent_source_count",
+        "evidence"
+      ],
+      "properties": {
+        "candidate_id": {
+          "type": "string",
+          "pattern": "^cand-[A-Za-z0-9_-]+$"
+        },
+        "candidate_path": {
+          "type": "string",
+          "pattern": "^knowledge-base/candidate-actions/[A-Za-z0-9_./-]+\\.yaml$"
+        },
+        "source_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^src-[A-Za-z0-9_-]+$"
+          }
+        },
+        "independent_source_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "source_id",
+        "video_url",
+        "excerpt",
+        "locator",
+        "timestamp_url"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "pattern": "^src-[A-Za-z0-9_-]+$"
+        },
+        "video_url": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timestamp_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://"
+        }
+      }
+    },
+    "case_paths": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^evals/cases/[A-Za-z0-9_./-]+$"
+      }
+    },
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "description",
+        "expression"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "expression": {
+          "$ref": "#/$defs/expression"
+        }
+      }
+    },
+    "resolution_layer": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "layer",
+            "ref"
+          ],
+          "description": "Versioned GrowthFox operational policy; labelled as policy, not expert consensus.",
+          "properties": {
+            "layer": {
+              "const": "house_policy"
+            },
+            "ref": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "layer",
+            "method",
+            "min_history_days"
+          ],
+          "description": "Derived from the account's own history once enough data exists. min_history_days null means not yet defined, so this layer never applies.",
+          "properties": {
+            "layer": {
+              "const": "account_calibrated"
+            },
+            "method": {
+              "enum": [
+                "historical_variability"
+              ]
+            },
+            "min_history_days": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "layer",
+            "ref"
+          ],
+          "description": "A client-specific override in the client profile.",
+          "properties": {
+            "layer": {
+              "const": "client_profile"
+            },
+            "ref": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9_]*(\\.[a-z][a-z0-9_]*)*$"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

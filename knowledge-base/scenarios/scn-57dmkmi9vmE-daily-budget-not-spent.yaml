@@ -1,0 +1,233 @@
+schema_version: 1
+id: scn-57dmkmi9vmE-daily-budget-not-spent
+status: draft
+source_ids:
+- src-57dmkmi9vmE
+context:
+  campaign_type: Shopping campaign with a target ROAS strategy (main example) and a brand Search campaign
+    (second example).
+  objective: Spend more of a campaign's daily budget to gain volume; speaker advice, not independently
+    validated.
+  constraints:
+  - Whether the business can afford a less restrictive bid target is a business decision outside the account
+    data.
+  measurement_window: Examples use the last 14 days; the speaker recommends judging smart bidding over
+    about 30 days.
+claims:
+- id: observed-underspend
+  kind: observation
+  statement: A campaign with a $500 daily budget spent about $100 to $200 a day and did not reach its
+    budget in the last 14 days.
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: this campaign has a budget of 500, but if we look at the daily spend, it's only spending
+      like $100 to $200 per day.
+    start_seconds: 54
+    end_seconds: 62
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=54s
+    transcript_locator: lines 25-27 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: let's go like 14 days. Yeah, it's never reached $500,
+    start_seconds: 62
+    end_seconds: 67
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=62s
+    transcript_locator: lines 28-29 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: target-creates-ceiling
+  kind: reasoning
+  statement: 'Under target ROAS or target CPA bidding, the target acts as a ceiling: Google enters only
+    auctions where it expects to meet the target, so it may not spend the full budget.'
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: the main reason is usually because of your bid. So, this happens a lot when you're using
+      target rorowaz bid strategies or target CPA bid strategy.
+    start_seconds: 78
+    end_seconds: 94
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=78s
+    transcript_locator: lines 35-39 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: when you set a target rorowaz or target CPA goal on the campaign, you are creating a ceiling
+      for Google to operate within.
+    start_seconds: 127
+    end_seconds: 138
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=127s
+    transcript_locator: lines 52-55 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: diagnostic-metrics
+  kind: action
+  statement: Diagnose underspend with search impression share lost to rank and lost to budget.
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: search lost due to rank, search lost due to budget, which these are the two that we want
+      to look at in this case.
+    start_seconds: 205
+    end_seconds: 213
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=205s
+    transcript_locator: lines 82-85 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: rank-limited-example
+  kind: observation
+  statement: In the target ROAS example, impression share lost to budget was 0% and lost to rank 75%;
+    the speaker attributes the underspend to the bid target.
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: it's obviously not due to budget. Look, search loss due to budget is 0%. Search loss due
+      to rank is 75.
+    start_seconds: 249
+    end_seconds: 264
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=249s
+    transcript_locator: lines 99-102 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: the reason this campaign can't spend $500 is due to the fact that it's just literally capped
+      by the bid that is set on it,
+    start_seconds: 305
+    end_seconds: 317
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=305s
+    transcript_locator: lines 117-120 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: demand-limited-without-target
+  kind: reasoning
+  statement: Without a target (for example Maximize Clicks, or Maximize Conversions with no goal), a campaign
+    usually spends its budget; if it does not, it is likely already getting most of the available impressions.
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: let's say you're on max clicks for instance or you're on max conversions with no goal set.
+      Usually you can spend budget, right? Because you're not really setting a ceiling in those cases.
+      And in those cases, if it's not spending budget, it's more than likely due to the fact you're actually
+      getting most of the available impressions.
+    start_seconds: 604
+    end_seconds: 628
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=604s
+    transcript_locator: lines 246-255 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: demand-limited-example
+  kind: observation
+  statement: A brand Search campaign with 97% impression share, 0% lost to budget and 3% lost to rank
+    was not spending its budget because little more traffic was available.
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: We have a 97% impression share. 0% is lost due to budget. 3%'s lost to rank,
+    start_seconds: 639
+    end_seconds: 651
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=639s
+    transcript_locator: lines 262-264 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: in this case it is a brand campaign. So you'll usually find really really high impression
+      share metrics like this one on a brand campaign.
+    start_seconds: 687
+    end_seconds: 699
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=687s
+    transcript_locator: lines 280-284 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: strategic-choice
+  kind: alternative
+  statement: 'When the target limits spend, the choice is strategic: bid less restrictively to enter more
+    auctions, if the business can afford it, or accept current volume.'
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: now you need to re-evaluate am I willing to be more aggressive on bidding because now I have
+      to in order to spend more in order to enter more auctions.
+    start_seconds: 733
+    end_seconds: 746
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=733s
+    transcript_locator: lines 298-302 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: this is now a strategic decision you have to make. Are you willing or can you financially
+      afford to bid more aggressively to enter more auctions or do you have to live with kind of what
+      you're getting now
+    start_seconds: 756
+    end_seconds: 769
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=756s
+    transcript_locator: lines 307-312 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+- id: judging-window
+  kind: reasoning
+  statement: Judge smart bidding performance over about 30 days and avoid daily adjustments, because daily
+    results vary around the target.
+  attribution: expert_explicit
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: this is why usually a 30-day time frame is a period of time you should be analyzing data
+    start_seconds: 425
+    end_seconds: 433
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=425s
+    transcript_locator: lines 164-167 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: You do not want to make daily adjustments.
+    start_seconds: 515
+    end_seconds: 519
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=515s
+    transcript_locator: lines 203-204 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+assumptions:
+- Impression share metrics are available for the campaign type; the examples are Shopping and Search.
+unknowns:
+- No threshold is given for how far below budget counts as underspending, or for what lost-impression-share
+  level is negligible.
+- Whether the same diagnosis holds for Performance Max or other campaign types without these metrics.
+- No measured outcome of loosening the target is reported.
+exceptions:
+- Do not generalize the account illustrations' figures into universal thresholds.
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes:
+- '2026-12-15: Initial draft extraction from src-57dmkmi9vmE at the user''s request, to support a draft
+  underspend playbook action.'

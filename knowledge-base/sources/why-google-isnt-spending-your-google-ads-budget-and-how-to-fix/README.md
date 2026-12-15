@@ -5,7 +5,7 @@
 - `transcript-timestamped.txt`: original supplied timed transcript, preserved byte-for-byte.
 - `metadata.yaml`: attribution, provenance, checksum, timestamp details, and metadata gaps.
 
-Status: collected only. No scenarios, principles, or candidate actions extracted. No separate chapter markers supplied or inferred. Timestamps have not been independently verified against playback. The speaker identifies himself with Grow My Ads, also represented in earlier sources; these should not be counted as independent expert agreement.
+Status: one draft scenario (`scn-57dmkmi9vmE-daily-budget-not-spent`) and one proposed candidate (`cand-57dmkmi9vmE-daily-budget-not-spent`) extracted on 2026-12-15; both unreviewed. No principles extracted. No separate chapter markers supplied or inferred. Timestamps have not been independently verified against playback. The speaker identifies himself with Grow My Ads, also represented in earlier sources; these should not be counted as independent expert agreement.
 
 ## Publication date
 

@@ -1,0 +1,103 @@
+schema_version: 1
+id: cand-57dmkmi9vmE-daily-budget-not-spent
+status: proposed
+production_eligible: false
+scenario_ids:
+- scn-57dmkmi9vmE-daily-budget-not-spent
+principle_ids: []
+claims:
+- id: proposal
+  statement: Create a human review task when a campaign persistently spends below its daily budget. Show
+    impression share lost to rank and lost to budget and whether a target CPA or target ROAS is set, so
+    a human can decide whether the target is capping volume or demand is exhausted, and whether to accept
+    current volume or bid less restrictively.
+  attribution: extractor_proposal
+  evidence:
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: the main reason is usually because of your bid. So, this happens a lot when you're using
+      target rorowaz bid strategies or target CPA bid strategy.
+    start_seconds: 78
+    end_seconds: 94
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=78s
+    transcript_locator: lines 35-39 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: search lost due to rank, search lost due to budget, which these are the two that we want
+      to look at in this case.
+    start_seconds: 205
+    end_seconds: 213
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=205s
+    transcript_locator: lines 82-85 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: let's say you're on max clicks for instance or you're on max conversions with no goal set.
+      Usually you can spend budget, right? Because you're not really setting a ceiling in those cases.
+      And in those cases, if it's not spending budget, it's more than likely due to the fact you're actually
+      getting most of the available impressions.
+    start_seconds: 604
+    end_seconds: 628
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=604s
+    transcript_locator: lines 246-255 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+  - source_id: src-57dmkmi9vmE
+    video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+    transcript_path: knowledge-base/sources/why-google-isnt-spending-your-google-ads-budget-and-how-to-fix/transcript-timestamped.txt
+    excerpt: this is now a strategic decision you have to make. Are you willing or can you financially
+      afford to bid more aggressively to enter more auctions or do you have to live with kind of what
+      you're getting now
+    start_seconds: 756
+    end_seconds: 769
+    timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=756s
+    transcript_locator: lines 307-312 (cue start times are the supplied transcript's; not verified against
+      playback)
+    relationship: supports
+required_inputs:
+- Account ID, account timezone, campaign ID, data timestamp.
+- Daily spend and daily budget over the evaluation window; bid strategy type and whether a target is set.
+- Search impression share, impression share lost to rank, impression share lost to budget for the same
+  window.
+preconditions:
+- 'Campaign type reports impression share metrics (examples: Search, Shopping).'
+- The bid strategy and budget were stable over the evaluation window.
+exclusions:
+- 'Missing impression share metrics: flag unknown rather than diagnose.'
+- 'Recent bid strategy, target or budget change inside the window: wait rather than diagnose.'
+- No automatic budget, bid or target changes.
+proposed_effect: Surface a diagnostic review task that separates target-limited from demand-limited underspend;
+  no measured performance improvement claimed.
+risks:
+- Loosening a target to spend more can lower ROAS or raise CPA beyond what the business can afford.
+- Short windows mislead because smart bidding results vary day to day.
+- Same organization as src-PPDBldQMWc0; not independent corroboration.
+safeguards:
+- Human decides whether to change the target; the system proposes nothing automatically.
+- Judge over a window of about 30 days, not daily results.
+- Define account-specific thresholds before implementation; none is inferred from the video.
+validation_plan:
+- Replay a target-limited case (high loss to rank, no loss to budget) and confirm the task names the target
+  as the likely limit.
+- Replay a demand-limited case (high impression share, negligible losses) and confirm no bid change is
+  suggested.
+- Replay a campaign that spends its budget and confirm no task is raised.
+- Verify missing impression share or a recent strategy change produces an explicit unknown.
+unresolved_questions:
+- Underspend threshold and negligible-loss level per account.
+- Handling for campaign types without impression share metrics.
+production_change_reference: null
+review:
+  reviewer: null
+  reviewed_on: null
+  decision: pending
+  rationale: null
+revision_notes:
+- '2026-12-15: Initial draft extraction from src-57dmkmi9vmE at the user''s request, to support a draft
+  underspend playbook action.'

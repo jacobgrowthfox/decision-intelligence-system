@@ -34,8 +34,9 @@ Fill in as the tooling lands.
 - Tests: `pytest` (engine, playbook, agent)
 - Warehouse: `dbt build --select <model>` from `warehouse/`
 - Evals: `python evals/run.py`
-- Validate playbook: `python playbook/promote.py --check`
+- Validate playbook files: `python -m playbook.validate <file> ...`
+- Promotion gate check (not yet written): `python playbook/promote.py --check`
 
 ## Current status
 
-`knowledge-base/` holds the research records. The layer folders (`ingestion/`, `warehouse/`, `engine/`, `playbook/`, `agent/`, `delivery/`, `feedback/`, `evals/`, `infra/`) are scaffolded with READMEs only; no code or tests yet. Next milestone: Slice 1 (budget pacing) end to end.
+`knowledge-base/` holds the research records. The layer folders (`ingestion/`, `warehouse/`, `engine/`, `playbook/`, `agent/`, `delivery/`, `feedback/`, `evals/`, `infra/`) are scaffolded with READMEs. `playbook/` has the action JSON Schema, a validator and tests; nothing is promoted yet. Other folders have no code. Next milestone: Slice 1 (budget pacing) end to end.

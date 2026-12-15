@@ -38,4 +38,4 @@ Fill in as the tooling lands.
 
 ## Current status
 
-Only `knowledge-base/` exists. Next milestone: Slice 1 (budget pacing) end to end.
+`knowledge-base/` holds the research records. The layer folders (`ingestion/`, `warehouse/`, `engine/`, `playbook/`, `agent/`, `delivery/`, `feedback/`, `evals/`, `infra/`) are scaffolded with READMEs only; no code or tests yet. Next milestone: Slice 1 (budget pacing) end to end.

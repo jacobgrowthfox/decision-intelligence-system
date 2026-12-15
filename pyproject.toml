@@ -15,3 +15,7 @@ testpaths = ["ingestion", "engine", "playbook", "agent", "delivery", "feedback",
 # knowledge-base/ is research only and must never be imported or collected.
 norecursedirs = ["knowledge-base", ".git", ".venv", "venv", "warehouse/target"]
 addopts = "-ra --strict-markers"
+
+[tool.setuptools]
+# No importable packages yet; revisit when the first slice adds code.
+packages = []

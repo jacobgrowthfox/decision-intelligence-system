@@ -1,0 +1,169 @@
+# Worked example for playbook/schema/action.schema.json.
+# NOT a promoted action: it lives under schema/examples/, has status draft, and its
+# eval cases do not exist yet. Only the promotion gate writes to playbook/actions/.
+# Derived by hand from
+# knowledge-base/candidate-actions/cand-57dmkmi9vmE-daily-budget-not-spent.yaml.
+# Evidence covers a campaign not spending its Google Ads daily budget; it does not cover
+# a month running behind the client's agreed budget, so this action does not claim that.
+schema_version: 1
+id: act-daily-budget-underspend
+version: 0.1.0
+status: draft
+title: Campaign is not spending its daily budget
+description: >-
+  Flags a campaign that persistently spends below its daily budget over the evaluation
+  window and shows whether a target CPA or target ROAS is the likely limit (impression
+  share lost mostly to rank) or whether demand is exhausted (little impression share lost
+  to rank or budget). Choosing to loosen a target is a business decision for the user.
+category: spend
+channel:
+  platform: google_ads
+  campaign_types: [search, shopping]
+output:
+  kind: review_task
+  summary: Review why the campaign is not spending its daily budget and whether to accept current volume or loosen the bid target.
+trigger:
+  detector: daily_budget_underspend
+  inputs:
+    - name: avg_daily_spend
+      type: number
+      unit: account_currency
+      source: warehouse
+      description: Average daily spend over the evaluation window.
+    - name: daily_budget
+      type: number
+      unit: account_currency
+      source: warehouse
+      description: The campaign's Google Ads daily budget over the window.
+    - name: has_bid_target
+      type: boolean
+      source: warehouse
+      description: True when the campaign bids to a target CPA or target ROAS.
+    - name: lost_is_rank
+      type: number
+      unit: fraction_of_eligible_impressions
+      source: warehouse
+      description: Search impression share lost to rank over the window.
+    - name: lost_is_budget
+      type: number
+      unit: fraction_of_eligible_impressions
+      source: warehouse
+      description: Search impression share lost to budget over the window.
+    - name: settings_changed_in_window
+      type: boolean
+      source: warehouse
+      description: True when the bid strategy, target or budget changed inside the window (from change_event).
+  conditions:
+    - id: underspending
+      description: Average daily spend is below the daily budget by more than the underspend tolerance.
+      expression: avg_daily_spend < daily_budget * (1 - underspend_tolerance)
+    - id: target_limited
+      description: Underspending while a bid target is set and more impression share is lost to rank than to budget; the target is the likely limit.
+      expression: >-
+        avg_daily_spend < daily_budget * (1 - underspend_tolerance)
+        and has_bid_target and lost_is_rank > lost_is_budget
+    - id: demand_limited
+      description: Underspending with negligible impression share lost to rank or budget; most available traffic is already reached.
+      expression: >-
+        avg_daily_spend < daily_budget * (1 - underspend_tolerance)
+        and lost_is_rank <= negligible_lost_share and lost_is_budget <= negligible_lost_share
+  parameters:
+    underspend_tolerance:
+      role: alert_sensitivity
+      unit: fraction_of_daily_budget
+      description: How far below the daily budget average spend may run before a review task is raised.
+      resolution:
+        - layer: house_policy
+          ref: daily_budget_underspend.underspend_tolerance
+        - layer: account_calibrated
+          method: historical_variability
+          min_history_days: null
+        - layer: client_profile
+          ref: overrides.daily_budget_underspend.underspend_tolerance
+    negligible_lost_share:
+      role: alert_sensitivity
+      unit: fraction_of_eligible_impressions
+      description: Lost impression share at or below which a loss counts as negligible.
+      resolution:
+        - layer: house_policy
+          ref: daily_budget_underspend.negligible_lost_share
+        - layer: client_profile
+          ref: overrides.daily_budget_underspend.negligible_lost_share
+  scope: campaign
+  window_days: 30   # the source recommends judging smart bidding over about 30 days
+  data_freshness_hours: 24
+  on_missing_inputs: emit_unknown
+  on_stale_data: emit_unknown
+exclusions:
+  - id: settings_changed
+    description: The bid strategy, target or budget changed inside the window, so the window does not reflect current settings.
+    condition: settings_changed_in_window
+    effect: emit_unknown
+  - id: non_positive_budget
+    description: A zero or negative daily budget is a data problem, not an underspend finding.
+    condition: daily_budget <= 0
+    effect: emit_unknown
+safeguards:
+  - kind: human_approval
+    description: The end user decides whether to accept current volume or change the target; nothing happens without approval.
+  - kind: no_automatic_mutation
+    description: No budget, bid or target changes are applied by the system.
+  - kind: show_provenance
+    description: The app shows the expert excerpts and the number of independent sources behind this action.
+  - kind: show_parameter_basis
+    description: The finding states which layer supplied each tolerance and labels house policy as operational policy.
+  - kind: cooldown
+    description: Judge over the 30-day window, not daily results; do not suggest daily adjustments.
+provenance:
+  candidate_id: cand-57dmkmi9vmE-daily-budget-not-spent
+  candidate_path: knowledge-base/candidate-actions/cand-57dmkmi9vmE-daily-budget-not-spent.yaml
+  source_ids: [src-57dmkmi9vmE]
+  independent_source_count: 1
+  evidence:
+    - source_id: src-57dmkmi9vmE
+      video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+      excerpt: the main reason is usually because of your bid. So, this happens a lot when you're using target
+        rorowaz bid strategies or target CPA bid strategy.
+      locator: transcript-timestamped.txt lines 35-39; cue 78-94 s
+      timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=78s
+    - source_id: src-57dmkmi9vmE
+      video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+      excerpt: search lost due to rank, search lost due to budget, which these are the two that we want to
+        look at in this case.
+      locator: transcript-timestamped.txt lines 82-85; cue 205-213 s
+      timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=205s
+    - source_id: src-57dmkmi9vmE
+      video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+      excerpt: let's say you're on max clicks for instance or you're on max conversions with no goal set.
+        Usually you can spend budget, right? Because you're not really setting a ceiling in those cases. And
+        in those cases, if it's not spending budget, it's more than likely due to the fact you're actually
+        getting most of the available impressions.
+      locator: transcript-timestamped.txt lines 246-255; cue 604-628 s
+      timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=604s
+    - source_id: src-57dmkmi9vmE
+      video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+      excerpt: this is now a strategic decision you have to make. Are you willing or can you financially afford
+        to bid more aggressively to enter more auctions or do you have to live with kind of what you're getting
+        now
+      locator: transcript-timestamped.txt lines 307-312; cue 756-769 s
+      timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=756s
+    - source_id: src-57dmkmi9vmE
+      video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+      excerpt: this is why usually a 30-day time frame is a period of time you should be analyzing data
+      locator: transcript-timestamped.txt lines 164-167; cue 425-433 s
+      timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=425s
+    - source_id: src-57dmkmi9vmE
+      video_url: https://www.youtube.com/watch?v=57dmkmi9vmE
+      excerpt: You do not want to make daily adjustments.
+      locator: transcript-timestamped.txt lines 203-204; cue 515-519 s
+      timestamp_url: https://www.youtube.com/watch?v=57dmkmi9vmE&t=515s
+eval_cases:
+  normal:
+    - evals/cases/daily-budget-underspend/target-limited.yaml
+    - evals/cases/daily-budget-underspend/demand-limited.yaml
+    - evals/cases/daily-budget-underspend/spends-budget.yaml
+  missing_or_stale:
+    - evals/cases/daily-budget-underspend/missing-impression-share.yaml
+    - evals/cases/daily-budget-underspend/tolerance-unresolved.yaml
+  contradictory:
+    - evals/cases/daily-budget-underspend/settings-changed-in-window.yaml

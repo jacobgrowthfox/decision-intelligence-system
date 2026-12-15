@@ -7,17 +7,19 @@ schema_version: 1
 id: act-budget-pacing
 version: 0.1.0
 status: draft
-title: Month-to-date spend is ahead of budget pace
+title: Spend is running ahead of plan or forecast to exceed the approved ceiling
 description: >-
-  Compares month-to-date spend with the client's monthly budget and month progress, and
-  raises a review task when spend is running ahead of pace, before the month overspends.
+  Compares month-to-date spend with the intended spending schedule, and forecast month-end
+  spend with the client's approved ceiling. The alert tolerance only decides when spend
+  ahead of plan is worth a review; it never permits spending past the approved ceiling,
+  which is checked separately with no tolerance.
 category: spend
 channel:
   platform: google_ads
   campaign_types: [any]
 output:
   kind: review_task
-  summary: Review why month-to-date spend is ahead of the monthly budget pace before the month overspends.
+  summary: Review spend that is ahead of the intended schedule or forecast to exceed the approved monthly ceiling.
 trigger:
   detector: budget_pacing
   inputs:
@@ -26,31 +28,51 @@ trigger:
       unit: account_currency
       source: warehouse
       description: Spend from the first of the month to the as-of date, in the account timezone.
-    - name: monthly_budget
+    - name: planned_spend_to_date
+      type: number
+      unit: account_currency
+      source: engine
+      description: >-
+        Spend the intended schedule expects by the as-of date, built from the client's agreed
+        monthly budget and planned promotions, weekday pattern and seasonality. Falls back to a
+        linear schedule only when no pattern is known, and the finding says so.
+    - name: forecast_period_spend
+      type: number
+      unit: account_currency
+      source: engine
+      description: Forecast spend for the whole month at the current pace against the intended schedule.
+    - name: approved_spend_ceiling
       type: number
       unit: account_currency
       source: client_profile
-      description: The client's agreed monthly budget (business context, not the Google Ads daily budget).
+      role: approved_limit
+      description: The maximum monthly spend the client approved. Explicit, and separate from any alert tolerance.
     - name: has_fixed_budget
       type: boolean
       source: client_profile
       description: False when the client works to performance goals with no fixed budget.
-    - name: days_elapsed
-      type: integer
-      unit: days
-      source: calendar
-      description: Completed days of the month in the account timezone.
-    - name: days_in_month
-      type: integer
-      unit: days
-      source: calendar
-  condition: mtd_spend / monthly_budget > (days_elapsed / days_in_month) + tolerance
+  conditions:
+    - id: ahead_of_schedule
+      description: Month-to-date spend is ahead of the intended schedule by more than the alert tolerance.
+      expression: mtd_spend > planned_spend_to_date * (1 + alert_tolerance)
+    - id: forecast_exceeds_ceiling
+      description: Forecast month-end spend exceeds the approved ceiling. No tolerance applies.
+      expression: forecast_period_spend > approved_spend_ceiling
   parameters:
-    tolerance:
-      source: account_calibrated
-      default: null   # no evidence-backed value; the detector emits unknown until calibrated
-      unit: fraction_of_budget
-      description: How far ahead of linear pace spend may run before a review task is raised.
+    alert_tolerance:
+      role: alert_sensitivity
+      unit: fraction_of_planned_spend
+      description: >-
+        How far ahead of the intended schedule spend may run before a review task is raised.
+        Alert sensitivity only; it is not permission to spend.
+      resolution:
+        - layer: house_policy            # versioned operational policy, not expert consensus
+          ref: budget_pacing.alert_tolerance
+        - layer: account_calibrated      # refines the house value from the account's own variability
+          method: historical_variability
+          min_history_days: null         # not yet defined, so this layer does not apply yet
+        - layer: client_profile          # an explicit client override wins
+          ref: overrides.budget_pacing.alert_tolerance
   scope: account
   data_freshness_hours: 24
   on_missing_inputs: emit_unknown
@@ -60,9 +82,9 @@ exclusions:
     description: The client has performance goals and no fixed monthly budget, so pacing does not apply.
     condition: not has_fixed_budget
     effect: suppress
-  - id: non_positive_budget
-    description: A zero or negative budget is a data problem, not a pacing finding.
-    condition: monthly_budget <= 0
+  - id: non_positive_ceiling
+    description: A zero or negative ceiling is a data problem, not a pacing finding.
+    condition: approved_spend_ceiling <= 0
     effect: emit_unknown
 safeguards:
   - kind: human_approval
@@ -71,6 +93,10 @@ safeguards:
     description: No budget, bid, targeting, tag or asset changes are applied by the system.
   - kind: show_provenance
     description: The app shows the expert excerpt and the number of independent sources behind this action.
+  - kind: show_parameter_basis
+    description: >-
+      The finding states which layer supplied the alert tolerance (house policy, calibrated from
+      account data, or client override) and labels house policy as operational policy, not expert consensus.
 provenance:
   candidate_id: cand-PPDBldQMWc0-budget-pacing
   candidate_path: knowledge-base/candidate-actions/cand-PPDBldQMWc0-budget-pacing.yaml
@@ -91,6 +117,8 @@ eval_cases:
   normal:
     - evals/cases/budget-pacing/overpacing.yaml
     - evals/cases/budget-pacing/on-pace.yaml
+    - evals/cases/budget-pacing/forecast-over-ceiling.yaml
+    - evals/cases/budget-pacing/promotion-front-loaded.yaml
   missing_or_stale:
     - evals/cases/budget-pacing/stale-spend.yaml
     - evals/cases/budget-pacing/tolerance-uncalibrated.yaml

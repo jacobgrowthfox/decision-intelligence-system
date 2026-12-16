@@ -1,0 +1,354 @@
+# GrowthFox house policy: the first layer of parameter resolution (ADR 0002, ADR 0004).
+#
+# These values are GrowthFox OPERATIONAL POLICY, chosen by the owner. They are NOT expert
+# claims and NOT expert consensus: the research supplies which checks to run, not their
+# thresholds. Never cite a value here as evidence.
+#
+# A playbook action refers to a value by its dotted path under `values`, for example
+# `house_policy` ref `budget_pacing.alert_tolerance`. A `value` of null means the owner has
+# not set it: the ref resolves to None and the action emits `unknown`.
+#
+# Changing any value, or adding or removing a key, means a new `version` (ADR 0004).
+# Percentages are stored as fractions (15% -> 0.15).
+#
+# `informed_by` names where a value came from (an MVP constant or the policy pilot). It is
+# provenance only: the owner chose to keep or change it.
+
+version: 0.1.0
+owner: GrowthFox
+status: active
+note: >-
+  Operational policy chosen by the GrowthFox owner, not expert claims. Values are labelled
+  "GrowthFox policy" wherever they are shown.
+
+values:
+
+  # ---- Used by draft playbook actions (playbook/schema/examples/) ----
+
+  budget_pacing:
+    alert_tolerance:
+      value: 0.15
+      unit: fraction_of_planned_spend
+      description: >-
+        How far month-to-date spend may run ahead of the planned spend-to-date before a
+        review task is raised. Alert sensitivity only: it never permits spending past the
+        approved ceiling, which is checked separately with no tolerance (ADR 0002).
+      decided_on: 2026-12-16
+      decided_by: owner
+      account_calibration:
+        allowed: false
+        min_history_days: null
+
+  daily_budget_underspend:
+    underspend_tolerance:
+      value: 0.30
+      unit: fraction_of_daily_budget
+      description: >-
+        How far below its daily budget a campaign's average daily spend over the evaluation
+        window may fall before it counts as underspending.
+      decided_on: 2026-12-16
+      decided_by: owner
+      account_calibration:
+        allowed: false
+        min_history_days: null
+    negligible_lost_share:
+      value: 0.10
+      unit: fraction_of_eligible_impressions
+      description: >-
+        Search impression share lost to rank, or to budget, at or below which the loss counts
+        as negligible when deciding whether an underspending campaign is limited by demand.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by:
+        - "growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.budgetLimited.minLostShare = 0.1"
+        - "decision-intelligence-system policy-pilot policy/thresholds.yaml volume_change.budget_limited_above_lost_is = 0.10"
+      account_calibration:
+        allowed: false
+        min_history_days: null
+
+  # ---- MVP thresholds moving to house policy (docs/mvp-integration.md). ----
+  # No playbook action uses these yet. They are recorded so the future actions resolve them
+  # here instead of hard-coding them.
+
+  spend_watch:
+    zero_conversion_spend_multiple:
+      value: 3
+      unit: multiple_of_cost_per_outcome_ceiling
+      description: >-
+        Spend with zero conversions at or above which a campaign is flagged, as a multiple of
+        the client's cost-per-outcome ceiling. Replaces the MVP's absolute per-client amounts
+        (spendWatchMin), so one value serves every business. Needs a ceiling in the client
+        profile; without one the check emits unknown.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by:
+        - "decision-intelligence-system policy-pilot policy/thresholds.yaml stop_rule.zero_outcome_spend_multiple = 3"
+        - "growth-fox-mvp-artefact app/data/clients.js spendWatchMin (per-client absolute amounts, not carried over)"
+
+  spend_scan:
+    recent_window_days:
+      value: 7
+      unit: days
+      description: Recent window each spend check judges.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.w7 = 7"]
+    base_window_days:
+      value: 28
+      unit: days
+      description: Baseline window immediately before the recent window.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.base = 28"]
+    merge_gap_days:
+      value: 2
+      unit: days
+      description: Firing days at most this far apart merge into one episode.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.mergeGap = 2"]
+    no_conversions_max_conversions:
+      value: 0
+      unit: count
+      description: Conversions in the recent window at or below which spend counts as producing none.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.noConv.maxConv = 0"]
+    cpa_rising_min_base_conversions:
+      value: 30
+      unit: count
+      description: Minimum conversions in the base window before a CPA rise is judged.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.cpaRising.minBaseConv = 30"]
+    cpa_rising_min_increase:
+      value: 0.25
+      unit: fraction_above_base
+      description: Recent CPA at least this far above base CPA counts as rising (25%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.cpaRising.factor = 1.25"]
+    conversions_falling_min_base_conversions:
+      value: 10
+      unit: count
+      description: Minimum conversions in the base window before a fall is judged.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.convFalling.minBaseConv = 10"]
+    conversions_falling_min_decrease:
+      value: 0.50
+      unit: fraction_below_base
+      description: Conversions per day at least this far below base count as falling (50%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.convFalling.ratio = 0.5"]
+    budget_shift_min_base_spend_per_day:
+      value: 50
+      unit: account_currency
+      description: >-
+        Minimum base spend per day before a spend shift is judged. An absolute amount in the
+        account currency, kept as in the MVP.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.budgetShift.minBaseSpendPerDay = 50"]
+    budget_shift_min_increase:
+      value: 0.50
+      unit: fraction_above_base
+      description: Spend per day at least this far above base counts as a shift up (50%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.budgetShift.up = 1.5"]
+    budget_shift_min_decrease:
+      value: 0.50
+      unit: fraction_below_base
+      description: Spend per day at least this far below base counts as a shift down (50%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.budgetShift.down = 0.5"]
+    invalid_spike_min_invalid_clicks:
+      value: 5
+      unit: count
+      description: Minimum invalid clicks in the recent window before a spike is judged.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.invalidSpike.minInv = 5"]
+    invalid_spike_min_share_increase:
+      value: 1.0
+      unit: fraction_above_base
+      description: Invalid-click share at least this far above base counts as a spike (100%, i.e. doubled).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SPEND_SCAN.invalidSpike.factor = 2"]
+
+  segment_scan:
+    window_days:
+      value: 28
+      unit: days
+      description: Window over which a segment is compared with its campaign.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.days = 28"]
+    merge_gap_days:
+      value: 2
+      unit: days
+      description: Firing days at most this far apart merge into one episode.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.mergeGap = 2"]
+    min_campaign_conversions:
+      value: 10
+      unit: count
+      description: Minimum campaign conversions in the window before segments are judged.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.minCampConv = 10"]
+    min_segment_spend:
+      value: 300
+      unit: account_currency
+      description: >-
+        Minimum segment spend in the window (the larger of this and min_segment_spend_share
+        applies). An absolute amount in the account currency, kept as in the MVP.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.minSpend = 300"]
+    min_segment_spend_share:
+      value: 0.10
+      unit: fraction_of_campaign_spend
+      description: Minimum segment share of the campaign's spend in the window (10%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.minSpendShare = 0.1"]
+    cpa_min_increase:
+      value: 1.0
+      unit: fraction_above_base
+      description: Segment CPA at least this far above the campaign CPA counts as an outlier (100%, i.e. double).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.factor = 2"]
+    zero_conversion_spend_multiple:
+      value: 2
+      unit: multiple_of_campaign_cpa
+      description: With zero segment conversions, segment spend at or above this multiple of the campaign CPA counts as an outlier.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SEGMENT_SCAN.factor = 2"]
+
+  setup_scan:
+    merge_gap_days:
+      value: 2
+      unit: days
+      description: Firing days at most this far apart merge into one episode.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.mergeGap = 2"]
+    budget_limited_window_days:
+      value: 7
+      unit: days
+      description: Window for the search budget-limited check.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.budgetLimited.days = 7"]
+    budget_limited_min_spend:
+      value: 500
+      unit: account_currency
+      description: >-
+        Minimum spend in the window before a campaign is judged budget-limited. An absolute
+        amount in the account currency, kept as in the MVP.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.budgetLimited.minSpend = 500"]
+    budget_limited_min_lost_share:
+      value: 0.10
+      unit: fraction_of_eligible_impressions
+      description: Share of eligible impressions lost to budget at or above which a search campaign counts as budget-limited (10%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.budgetLimited.minLostShare = 0.1"]
+    fatigue_window_days:
+      value: 7
+      unit: days
+      description: Recent window for the creative fatigue check.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.fatigue.days = 7"]
+    fatigue_base_days:
+      value: 21
+      unit: days
+      description: Baseline window before the recent window for the creative fatigue check.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.fatigue.base = 21"]
+    fatigue_min_impressions:
+      value: 100
+      unit: count
+      description: Minimum ad impressions in the recent window.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.fatigue.minImp = 100"]
+    fatigue_min_impressions_base:
+      value: 300
+      unit: count
+      description: Minimum ad impressions in the baseline window.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.fatigue.minImpBase = 300"]
+    fatigue_min_ctr_decrease:
+      value: 0.30
+      unit: fraction_below_base
+      description: Ad CTR in the recent window at least this far below its baseline CTR counts as fatigue (30%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.fatigue.ratio = 0.7"]
+    target_window_days:
+      value: 28
+      unit: days
+      description: >-
+        Window in which a target CPA is compared with the campaign's own best week. No
+        universal factor applies, by design.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/scans.js SETUP_SCAN.target.days = 28"]
+
+  setup_pilot:
+    signal_min_days:
+      value: 3
+      unit: days
+      description: Days with more conversions than clicks at or above which the conversion signal is suspect.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/setup-actions.js SETUP_PILOT.signal.minDays = 3"]
+    delivery_max_impression_share:
+      value: 0.50
+      unit: fraction_of_eligible_impressions
+      description: Search impression share below which delivery counts as limited (50%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/setup-actions.js SETUP_PILOT.delivery.maxIs = 0.5"]
+    delivery_min_gap_days:
+      value: 7
+      unit: days
+      description: Runs of at least this many days without data inside the period are listed as delivery gaps.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/setup-actions.js SETUP_PILOT.delivery.minGapDays = 7"]
+    weekday_min_isolated_days:
+      value: 2
+      unit: count
+      description: Isolated days without data on the same weekday at or above which a weekday gap is reported.
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/setup-actions.js SETUP_PILOT.weekday.minIsolated = 2"]
+    budget_min_lost_share:
+      value: 0.10
+      unit: fraction_of_eligible_impressions
+      description: Share of eligible impressions lost to budget at or above which a budget-increase test is considered (10%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/setup-actions.js SETUP_PILOT.budget.minLostShare = 0.1"]
+    rank_min_lost_share:
+      value: 0.30
+      unit: fraction_of_eligible_impressions
+      description: Share of eligible impressions lost to rank at or above which a bid review is considered (30%).
+      decided_on: 2026-12-16
+      decided_by: owner
+      informed_by: ["growth-fox-mvp-artefact app/engine/setup-actions.js SETUP_PILOT.rank.minLostShare = 0.3"]

@@ -36,6 +36,7 @@ Fill in as the tooling lands.
 - Warehouse: `dbt build --select <model>` from `warehouse/`
 - Evals: `python evals/run.py`
 - Validate playbook files: `python -m playbook.validate <file> ...`
+- Validate house policy: `python -m playbook.policy` (`playbook/policy/house_policy.yaml`, ADR 0004)
 - Validate recommendations: `python -m delivery.validate <file.json> ... [--action <action.yaml>]`
 - Promotion gate check (not yet written): `python playbook/promote.py --check`
 

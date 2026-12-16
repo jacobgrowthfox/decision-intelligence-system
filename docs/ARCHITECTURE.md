@@ -67,7 +67,7 @@ flowchart TD
 | Outcome memory | Every recommendation, whether applied, measured result vs baseline | `feedback/` | to build |
 | LLM agent | Tool-using agent that selects, connects and explains findings in a structured schema | `agent/` | to build |
 | Guardrails | Every number traces to a tool result, every entity ID exists, impact sizing and risk caps, exclusions enforced | `agent/guardrails/` | to build |
-| Delivery | Ranked recommendations via UI or API. Human approval first, apply only for low-risk classes later | `delivery/` | to build |
+| Delivery | Ranked recommendations via UI or API. Human approval first, apply only for low-risk classes later. Output contract: `delivery/schema/recommendation.schema.json` (ADR 0003); the GrowthFox MVP renders it ([mvp-integration.md](mvp-integration.md)) | `delivery/` | contract defined |
 | Evals | Golden accounts, replay tests, numeric accuracy, ranking quality | `evals/` | to build |
 | Research knowledge base | Transcripts, scenarios, principles, candidate actions with per-claim evidence | `knowledge-base/` | exists |
 

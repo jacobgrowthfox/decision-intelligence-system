@@ -23,7 +23,8 @@ Deterministic code measures and diagnoses. A reviewed, executable playbook says 
 - Build thin vertical slices (budget pacing, then search-term waste), not whole layers.
 - Every new detector or playbook action ships with eval cases in `evals/cases/`, including a normal case, a missing or stale data case, and a contradictory case.
 - Use ISO 8601 dates, stable IDs, repository-relative paths. Never reuse an ID.
-- Record significant decisions as short ADRs in `docs/decisions/`.
+- Record significant decisions as short ADRs in `docs/decisions/`. Read them before changing the gate, the playbook schema or the research workflow.
+- Research extraction is slice-driven: add knowledge-base records only for a planned slice (ADR 0001).
 - Secrets (Google Ads developer token, OAuth credentials, warehouse keys) come from the environment or a secret manager. Never commit them or place them in fixtures. Golden accounts are anonymized.
 - Per-client isolation: queries are always scoped to one account ID. No cross-tenant reads.
 

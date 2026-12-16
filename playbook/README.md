@@ -24,6 +24,7 @@ Planned contents (per [docs/PROPOSED_LAYOUT.md](../docs/PROPOSED_LAYOUT.md)):
   - `budget-pacing.example.yaml`, from `cand-PPDBldQMWc0-budget-pacing`.
   - `daily-budget-underspend.example.yaml`, from `cand-57dmkmi9vmE-daily-budget-not-spent`.
 - `validate.py`: the schema check plus cross-field rules (see below).
+- `policy/house_policy.yaml` and `policy.py`: GrowthFox house-policy values (operational policy, not expert claims), their loader, validator and ref resolver (ADR 0004). An unset value resolves to `None`, so the action emits `unknown`. Check with `python -m playbook.policy`.
 - `tests/`: validator tests, and a guard that no code references `knowledge-base/` except the future `promote.py`.
 
 ## Rules the schema and validator enforce

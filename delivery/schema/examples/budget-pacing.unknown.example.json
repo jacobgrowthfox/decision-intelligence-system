@@ -1,0 +1,152 @@
+{
+  "schema_version": 1,
+  "account_id": "example-account",
+  "as_of": {
+    "generated_at": "2026-12-16T06:00:00Z",
+    "data_through": "2026-12-15",
+    "window": {
+      "from": "2026-12-01",
+      "to": "2026-12-15"
+    },
+    "conversions_settled": false,
+    "settlement_note": "Pacing uses spend only. Conversions for this window can still arrive and are not used here."
+  },
+  "review": {
+    "shown": 0,
+    "rejected": 0,
+    "often_rejected": false
+  },
+  "safeguards": {
+    "requires_approval": true,
+    "auto_apply": false
+  },
+  "decision": null,
+  "id": "rec-example-account-budget-pacing",
+  "state": "unknown",
+  "reasons": [
+    {
+      "code": "unresolved_parameter",
+      "ref": "alert_tolerance",
+      "detail": "No house policy value, account calibration or client override sets the alert tolerance."
+    }
+  ],
+  "action": {
+    "id": "act-budget-pacing",
+    "version": "0.1.0",
+    "category": "spend",
+    "platform": "google_ads",
+    "output_kind": "review_task",
+    "change_type": "investigate"
+  },
+  "target": {
+    "level": "account",
+    "entity_id": "0000000000",
+    "name": "Example account"
+  },
+  "text": {
+    "title": "Pacing can't be judged yet: no alert tolerance is set",
+    "observe": "Spend this month is DKK 41,200 against DKK 34,800 planned by today. The forecast month-end spend of DKK 66,000 is within the approved ceiling of DKK 70,000.",
+    "means": "Spend is ahead of plan, but without an alert tolerance the system does not decide whether the gap needs a review.",
+    "action": "Set an alert tolerance for this client in the client profile, or wait for the house policy value.",
+    "success": "The next run judges pacing and states where its tolerance came from."
+  },
+  "figures": [
+    {
+      "id": "mtd_spend",
+      "label": "Spend this month to date",
+      "value": 41200,
+      "unit": "DKK",
+      "display": "DKK 41,200",
+      "source": {
+        "kind": "warehouse",
+        "ref": "mart_account_daily_spend",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "planned_spend_to_date",
+      "label": "Planned spend by today",
+      "value": 34800,
+      "unit": "DKK",
+      "display": "DKK 34,800",
+      "source": {
+        "kind": "engine",
+        "ref": "budget_pacing.planned_spend_to_date",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "forecast_period_spend",
+      "label": "Forecast month-end spend",
+      "value": 66000,
+      "unit": "DKK",
+      "display": "DKK 66,000",
+      "source": {
+        "kind": "engine",
+        "ref": "budget_pacing.forecast_period_spend",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "approved_spend_ceiling",
+      "label": "Approved monthly ceiling",
+      "value": 70000,
+      "unit": "DKK",
+      "display": "DKK 70,000",
+      "source": {
+        "kind": "client_profile",
+        "ref": "budget.approved_monthly_ceiling",
+        "as_of": "2026-12-15"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "ahead_of_schedule",
+      "expression": "mtd_spend > planned_spend_to_date * (1 + alert_tolerance)",
+      "result": "unknown",
+      "figures": [
+        "mtd_spend",
+        "planned_spend_to_date"
+      ]
+    },
+    {
+      "id": "forecast_exceeds_ceiling",
+      "expression": "forecast_period_spend > approved_spend_ceiling",
+      "result": false,
+      "figures": [
+        "forecast_period_spend",
+        "approved_spend_ceiling"
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "name": "alert_tolerance",
+      "figure": null,
+      "resolved_from": null,
+      "basis": "Tried house policy, account calibration and client override; none has a value."
+    }
+  ],
+  "prerequisites": [],
+  "impact": null,
+  "provenance": {
+    "candidate_id": "cand-PPDBldQMWc0-budget-pacing",
+    "source_ids": [
+      "src-PPDBldQMWc0"
+    ],
+    "independent_source_count": 1,
+    "evidence": [
+      {
+        "source_id": "src-PPDBldQMWc0",
+        "excerpt": "all I'm looking at is am I pacing to my budget?",
+        "timestamp_url": null
+      },
+      {
+        "source_id": "src-PPDBldQMWc0",
+        "excerpt": "Not all of them. Some of them just have performance goals and they have basically infinite budget.",
+        "timestamp_url": null
+      }
+    ]
+  }
+}

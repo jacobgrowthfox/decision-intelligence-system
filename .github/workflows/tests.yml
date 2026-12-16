@@ -22,3 +22,7 @@ jobs:
       - run: pytest
       - name: Validate playbook files
         run: python -m playbook.validate playbook/schema/examples/*.yaml $(find playbook/actions -name '*.yaml' 2>/dev/null)
+      - name: Validate recommendation examples
+        run: |
+          python -m delivery.validate delivery/schema/examples/budget-pacing.*.json --action playbook/schema/examples/budget-pacing.example.yaml
+          python -m delivery.validate delivery/schema/examples/daily-budget-underspend.*.json --action playbook/schema/examples/daily-budget-underspend.example.yaml

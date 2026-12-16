@@ -24,5 +24,5 @@ pythonpath = ["."]
 packages = ["playbook", "delivery"]
 
 [tool.setuptools.package-data]
-playbook = ["schema/*.json"]
+playbook = ["schema/*.json", "policy/*.yaml"]
 delivery = ["schema/*.json"]

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "account_id": "example-account",
+  "as_of": {
+    "generated_at": "2026-12-16T06:00:00Z",
+    "data_through": "2026-12-15",
+    "window": {
+      "from": "2026-12-01",
+      "to": "2026-12-15"
+    },
+    "conversions_settled": false,
+    "settlement_note": "Pacing uses spend only. Conversions for this window can still arrive and are not used here."
+  },
+  "review": {
+    "shown": 0,
+    "rejected": 0,
+    "often_rejected": false
+  },
+  "safeguards": {
+    "requires_approval": true,
+    "auto_apply": false
+  },
+  "decision": null,
+  "id": "rec-example-account-budget-pacing",
+  "state": "fired",
+  "action": {
+    "id": "act-budget-pacing",
+    "version": "0.1.0",
+    "category": "spend",
+    "platform": "google_ads",
+    "output_kind": "review_task",
+    "change_type": "budget_change"
+  },
+  "target": {
+    "level": "account",
+    "entity_id": "0000000000",
+    "name": "Example account"
+  },
+  "text": {
+    "title": "Spend is 18% ahead of plan and forecast to pass the approved ceiling by DKK 4,600",
+    "headline": "Bring this month's spend back under the approved ceiling",
+    "observe": "Spend this month is DKK 41,200 against DKK 34,800 planned by today. At this pace the month ends at DKK 74,600, above the approved ceiling of DKK 70,000.",
+    "means": "Without a change the account will spend more this month than the client approved.",
+    "action": "In Google Ads, sort campaigns by cost for this month, find where the extra spend went, and lower daily budgets so the month ends at or below DKK 70,000.",
+    "expect": "Month-end spend at or below the approved ceiling.",
+    "success": "The forecast month-end spend is at or below DKK 70,000 at the next check."
+  },
+  "figures": [
+    {
+      "id": "mtd_spend",
+      "label": "Spend this month to date",
+      "value": 41200,
+      "unit": "DKK",
+      "display": "DKK 41,200",
+      "source": {
+        "kind": "warehouse",
+        "ref": "mart_account_daily_spend",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "planned_spend_to_date",
+      "label": "Planned spend by today",
+      "value": 34800,
+      "unit": "DKK",
+      "display": "DKK 34,800",
+      "source": {
+        "kind": "engine",
+        "ref": "budget_pacing.planned_spend_to_date",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "ahead_of_plan",
+      "label": "Spend ahead of plan",
+      "value": 0.184,
+      "unit": "ratio",
+      "display": "18%",
+      "source": {
+        "kind": "engine",
+        "ref": "budget_pacing.ahead_of_plan",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "forecast_period_spend",
+      "label": "Forecast month-end spend",
+      "value": 74600,
+      "unit": "DKK",
+      "display": "DKK 74,600",
+      "source": {
+        "kind": "engine",
+        "ref": "budget_pacing.forecast_period_spend",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "approved_spend_ceiling",
+      "label": "Approved monthly ceiling",
+      "value": 70000,
+      "unit": "DKK",
+      "display": "DKK 70,000",
+      "source": {
+        "kind": "client_profile",
+        "ref": "budget.approved_monthly_ceiling",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "forecast_over_ceiling",
+      "label": "Forecast spend above the ceiling",
+      "value": 4600,
+      "unit": "DKK",
+      "display": "DKK 4,600",
+      "source": {
+        "kind": "engine",
+        "ref": "budget_pacing.forecast_over_ceiling",
+        "as_of": "2026-12-15"
+      }
+    },
+    {
+      "id": "alert_tolerance",
+      "label": "Alert tolerance",
+      "value": 0.1,
+      "unit": "ratio",
+      "display": "10%",
+      "source": {
+        "kind": "client_profile",
+        "ref": "overrides.budget_pacing.alert_tolerance",
+        "as_of": "2026-12-15"
+      }
+    }
+  ],
+  "conditions": [
+    {
+      "id": "ahead_of_schedule",
+      "expression": "mtd_spend > planned_spend_to_date * (1 + alert_tolerance)",
+      "result": true,
+      "figures": [
+        "mtd_spend",
+        "planned_spend_to_date",
+        "alert_tolerance"
+      ]
+    },
+    {
+      "id": "forecast_exceeds_ceiling",
+      "expression": "forecast_period_spend > approved_spend_ceiling",
+      "result": true,
+      "figures": [
+        "forecast_period_spend",
+        "approved_spend_ceiling"
+      ]
+    }
+  ],
+  "parameters": [
+    {
+      "name": "alert_tolerance",
+      "figure": "alert_tolerance",
+      "resolved_from": "client_profile",
+      "basis": "Client override in the client profile. It sets when spend ahead of plan is flagged; it never permits spending past the approved ceiling."
+    }
+  ],
+  "prerequisites": [],
+  "impact": {
+    "direction": "protect",
+    "low": "forecast_over_ceiling",
+    "high": "forecast_over_ceiling",
+    "basis": "Spend above the approved ceiling that lower budgets would avoid at the current pace."
+  },
+  "confidence": {
+    "level": "high",
+    "basis": "Spend is complete through the as-of date and the plan comes from the client's agreed budget."
+  },
+  "effort_minutes": 15,
+  "verification": {
+    "after_days": 3,
+    "check": "Forecast month-end spend is at or below the approved ceiling."
+  },
+  "provenance": {
+    "candidate_id": "cand-PPDBldQMWc0-budget-pacing",
+    "source_ids": [
+      "src-PPDBldQMWc0"
+    ],
+    "independent_source_count": 1,
+    "evidence": [
+      {
+        "source_id": "src-PPDBldQMWc0",
+        "excerpt": "all I'm looking at is am I pacing to my budget?",
+        "timestamp_url": null
+      },
+      {
+        "source_id": "src-PPDBldQMWc0",
+        "excerpt": "Not all of them. Some of them just have performance goals and they have basically infinite budget.",
+        "timestamp_url": null
+      }
+    ]
+  }
+}

@@ -21,7 +21,8 @@ addopts = "-ra --strict-markers"
 pythonpath = ["."]
 
 [tool.setuptools]
-packages = ["playbook"]
+packages = ["playbook", "delivery"]
 
 [tool.setuptools.package-data]
 playbook = ["schema/*.json"]
+delivery = ["schema/*.json"]

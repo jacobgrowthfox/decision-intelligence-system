@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://decision-intelligence-system/delivery/schema/recommendation.schema.json",
+  "title": "Recommendation",
+  "description": "What the system hands to the app for one account: one playbook action evaluated against one target. Numbers appear only as figures; the text may quote them but never introduce new ones. Cross-field rules (state consistency, number tracing, references) live in delivery/validate.py. See docs/decisions/0003-recommendation-output-contract.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "account_id", "as_of", "state", "action", "target", "text", "figures", "conditions", "parameters", "prerequisites", "provenance", "review", "safeguards"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "id": {
+      "description": "Stable per account, action and target, so a decision and its outcome attach to the same recommendation across runs.",
+      "type": "string",
+      "pattern": "^rec-[a-z0-9][a-z0-9-]*$"
+    },
+    "account_id": {
+      "description": "The one account this recommendation is scoped to. No cross-tenant content.",
+      "type": "string",
+      "minLength": 1
+    },
+    "as_of": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["generated_at", "data_through", "window", "conversions_settled"],
+      "properties": {
+        "generated_at": {"type": "string", "format": "date-time"},
+        "data_through": {"type": "string", "format": "date"},
+        "window": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["from", "to"],
+          "properties": {
+            "from": {"type": "string", "format": "date"},
+            "to": {"type": "string", "format": "date"}
+          }
+        },
+        "conversions_settled": {
+          "description": "False while backdated conversions can still arrive for part of the window.",
+          "type": "boolean"
+        },
+        "settlement_note": {"type": "string", "minLength": 1}
+      }
+    },
+    "state": {
+      "description": "fired: the trigger's conditions hold. blocked: a prerequisite is unsatisfied or unknown, so the action waits. unknown: an input or parameter is missing or stale. insufficient_data: below the minimum-sample gate.",
+      "enum": ["fired", "blocked", "unknown", "insufficient_data"]
+    },
+    "reasons": {
+      "description": "Required unless the state is fired: why the system cannot or will not judge yet.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code", "detail"],
+        "properties": {
+          "code": {"enum": ["missing_input", "stale_data", "unresolved_parameter", "below_sample_gate", "prerequisite_unsatisfied", "prerequisite_unknown", "excluded"]},
+          "ref": {"description": "The input, parameter, figure or prerequisite this reason is about.", "type": "string"},
+          "detail": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "action": {
+      "description": "The promoted playbook action that produced this recommendation.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version", "category", "platform", "output_kind"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^act-[a-z0-9][a-z0-9-]*$"},
+        "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+        "category": {"enum": ["setup", "spend", "creative", "audiences"]},
+        "platform": {"enum": ["google_ads", "meta_ads"]},
+        "output_kind": {"enum": ["review_task", "proposed_change"]},
+        "change_type": {
+          "description": "What kind of change the user is asked to approve; drives the card's icon and wording.",
+          "enum": ["investigate", "pause", "budget_change", "bid_target_change", "negative_keyword", "targeting_change", "creative_change", "tracking_fix", "setup_fix", "reallocate"]
+        }
+      }
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "entity_id", "name"],
+      "properties": {
+        "level": {"enum": ["account", "campaign", "ad_group", "keyword", "ad", "asset", "segment", "search_term", "conversion_action"]},
+        "entity_id": {"description": "Platform ID; guardrails drop the recommendation if it does not exist in the account.", "type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "parent_ids": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "text": {
+      "description": "Written by the LLM from the tool results. Every number in these strings must match a figure's display.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "observe", "means", "action", "success"],
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "headline": {"type": "string", "minLength": 1},
+        "observe": {"description": "What the data shows.", "type": "string", "minLength": 1},
+        "means": {"description": "What it means for the business.", "type": "string", "minLength": 1},
+        "action": {"description": "What to do, in the platform's own terms.", "type": "string", "minLength": 1},
+        "expect": {"type": "string", "minLength": 1},
+        "hypothesis": {"type": "string", "minLength": 1},
+        "success": {"description": "How the user will know it worked.", "type": "string", "minLength": 1}
+      }
+    },
+    "figures": {
+      "description": "Every number the recommendation shows, each traced to the tool result or profile it came from.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "label", "value", "unit", "display", "source"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+          "label": {"type": "string", "minLength": 1},
+          "value": {"type": ["number", "null"]},
+          "unit": {
+            "description": "An ISO 4217 code for money, or one of the listed units.",
+            "type": "string",
+            "pattern": "^([A-Z]{3}|count|ratio|percent|days|clicks|impressions|conversions)$"
+          },
+          "display": {"description": "How the app prints it. Null values print as 'unknown'.", "type": "string", "minLength": 1},
+          "source": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["kind", "ref"],
+            "properties": {
+              "kind": {"enum": ["warehouse", "engine", "client_profile", "house_policy", "account_calibrated", "calendar"]},
+              "ref": {"description": "Tool call, model or profile key that produced the value.", "type": "string", "minLength": 1},
+              "as_of": {"type": "string", "format": "date"}
+            }
+          }
+        }
+      }
+    },
+    "conditions": {
+      "description": "The action's trigger conditions as evaluated for this target.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "expression", "result", "figures"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+          "expression": {"type": "string", "minLength": 1},
+          "result": {"enum": [true, false, "unknown"]},
+          "figures": {"description": "Figure IDs used to evaluate it.", "type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "parameters": {
+      "description": "How each tolerance was resolved (show_parameter_basis).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "figure", "resolved_from", "basis"],
+        "properties": {
+          "name": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+          "figure": {"description": "Figure holding the value, or null when unresolved.", "type": ["string", "null"]},
+          "resolved_from": {"enum": ["house_policy", "account_calibrated", "client_profile", null]},
+          "basis": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "prerequisites": {
+      "description": "Diagnose-before-change edges from playbook/dependencies/ that apply to this target.",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["action_id", "label", "status", "detail"],
+        "properties": {
+          "action_id": {"type": "string", "pattern": "^act-[a-z0-9][a-z0-9-]*$"},
+          "label": {"type": "string", "minLength": 1},
+          "status": {"enum": ["satisfied", "unsatisfied", "unknown"]},
+          "detail": {"type": "string", "minLength": 1},
+          "recommendation_id": {"description": "The recommendation that resolves it, when one exists.", "type": "string", "pattern": "^rec-[a-z0-9][a-z0-9-]*$"}
+        }
+      }
+    },
+    "impact": {
+      "description": "Estimated effect, or null when it cannot be computed. Bounds are figure IDs.",
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["direction", "low", "high", "basis"],
+      "properties": {
+        "direction": {"enum": ["save", "gain", "protect", "none"]},
+        "low": {"type": ["string", "null"]},
+        "high": {"type": ["string", "null"]},
+        "basis": {"type": "string", "minLength": 1}
+      }
+    },
+    "confidence": {
+      "description": "Set by deterministic code from the data quality and agreement checks, never by the LLM.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["level", "basis"],
+      "properties": {
+        "level": {"enum": ["high", "medium", "low"]},
+        "basis": {"type": "string", "minLength": 1}
+      }
+    },
+    "effort_minutes": {"type": "integer", "minimum": 1},
+    "verification": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["after_days", "check"],
+      "properties": {
+        "after_days": {"type": "integer", "minimum": 1},
+        "check": {"type": "string", "minLength": 1}
+      }
+    },
+    "data_table": {
+      "description": "Optional rows behind the finding, as pulled. Shown as-is, not quoted in text.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["columns", "rows"],
+      "properties": {
+        "caption": {"type": "string"},
+        "columns": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "rows": {"type": "array", "items": {"type": "array", "items": {"type": ["string", "number", "null"]}}}
+      }
+    },
+    "provenance": {
+      "description": "Where the action's advice comes from, shown so the user can judge it (ADR 0001).",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["candidate_id", "source_ids", "independent_source_count", "evidence"],
+      "properties": {
+        "candidate_id": {"type": "string", "pattern": "^cand-[A-Za-z0-9_-]+$"},
+        "source_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^src-[A-Za-z0-9_-]+$"}},
+        "independent_source_count": {"type": "integer", "minimum": 1},
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["source_id", "excerpt"],
+            "properties": {
+              "source_id": {"type": "string", "pattern": "^src-[A-Za-z0-9_-]+$"},
+              "excerpt": {"type": "string", "minLength": 1},
+              "timestamp_url": {"type": ["string", "null"], "format": "uri"}
+            }
+          }
+        }
+      }
+    },
+    "review": {
+      "description": "Track record of this action, from outcome memory. Null counts before any decisions exist.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["shown", "rejected", "often_rejected"],
+      "properties": {
+        "shown": {"type": "integer", "minimum": 0},
+        "rejected": {"type": "integer", "minimum": 0},
+        "often_rejected": {"type": "boolean"}
+      }
+    },
+    "safeguards": {
+      "description": "Nothing is applied to the ad account by the system.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["requires_approval", "auto_apply"],
+      "properties": {
+        "requires_approval": {"const": true},
+        "auto_apply": {"const": false},
+        "cooldown_days": {"type": "integer", "minimum": 1}
+      }
+    },
+    "decision": {
+      "description": "Written by the app when the user decides; feeds outcome memory.",
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["status", "at"],
+      "properties": {
+        "status": {"enum": ["approved", "rejected", "deferred"]},
+        "at": {"type": "string", "format": "date-time"},
+        "by": {"type": "string", "minLength": 1},
+        "reason": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}
